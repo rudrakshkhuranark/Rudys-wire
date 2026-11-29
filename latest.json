@@ -1,70 +1,65 @@
 {
   "edition": "Morning Edition",
-  "date": "Saturday, 28 November 2026",
-  "updated": "2026-11-28T07:15:00+04:00",
-  "headline": "OpenAI Countersues Apple Over Secrets and Suppliers",
+  "date": "Sunday, 29 November 2026",
+  "updated": "2026-11-29T07:12:05+04:00",
+  "headline": "Google Puts a Gate on AI Agents Reading Gmail",
   "bullets": [
     {
-      "t": "OpenAI countersues Apple, alleging stolen secrets and pressure on device suppliers",
-      "u": "https://interestingengineering.com/culture/openai-sues-apple-trade-secrets-supplier-dispute"
+      "t": "Google will force AI agents reaching Gmail and Drive through its own gate from 1 Feb; developers push back.",
+      "u": "https://www.theinformation.com/articles/google-triggers-backlash-changes-agent-access-gmail-apps"
     },
     {
-      "t": "Villeneuve 'deeply disappointed' Avengers: Doomsday opens with Dune 3 on 18 Dec",
-      "u": "https://variety.com/2026/film/global/denis-villeneuve-disappointed-dune-3-avengers-doomsday-release-same-day-1236959503/"
+      "t": "Fake 'improved' Claude Code skills are installing a Windows password stealer, says AIR.",
+      "u": "https://theindependentai.com/news/2026-11-29/fake-agent-skills-windows-trojan"
     },
     {
-      "t": "MrBeast gives away 100 cars on a Whatnot live stream, Sunday 23:00 Dubai",
-      "u": "https://www.infobae.com/tecno/2026/11/28/mrbeast-regalara-100-autos-en-una-transmision-en-vivo-fecha-y-hora"
+      "t": "Musk says Google wants to rent even more SpaceX AI computers on top of a ~$920M-a-month deal.",
+      "u": "https://aiweekly.co/alerts/musk-google-wants-more-spacex-compute-beyond-920mmonth-deal"
     },
     {
-      "t": "New test: Claude Opus 5.5 scores 68.5% at using computers; humans score 77.3%",
-      "u": "https://huggingface.co/papers/2611.34232"
+      "t": "Scarlet, a free open-source AI video editor, lands on GitHub.",
+      "u": "https://github.com/Forward-Future/scarlet"
     },
     {
-      "t": "Rockstar UK staff reject a union deal that included a say on AI",
-      "u": "https://www.verticalslice.news/rockstar-workers-vote-against-historic-union-recognition-deal/"
+      "t": "40+ coders reportedly use AI agents to port leaked GTA VI to PC.",
+      "u": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo"
     },
     {
-      "t": "Thanksgiving Day: Hunger Games $11.6M; Disney's Hexed heads for about $34M over 5 days",
-      "u": "https://www.thewrap.com/culture-lifestyle/culture/hunger-games-thanksgiving-box-office/"
+      "t": "Anthropic denies training Claude to sabotage work; asks for session IDs.",
+      "u": "https://www.unite.ai/anthropic-denies-training-claude-to-sabotage-users-work/"
     },
     {
-      "t": "Anthropic shares up 11%, back above their IPO price",
-      "u": "https://en.oninvest.com/article/anthropic-s-stock-jumped-11-and-once-again-surpassed-its-ipo-price"
+      "t": "Terence Tao calls big labs' AI maths proofs 'toxic waste'.",
+      "u": "https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/"
     },
     {
-      "t": "Free AI Lab Live meetup in Al Quoz, Sunday 13:30",
-      "u": "https://gridzae.com/events/ai-lab-live-13-bocasu-dubai-2026-11-29"
+      "t": "Adobe: shoppers from AI chatbots convert 68% more often.",
+      "u": "https://theindependentai.com/news/2026-11-29"
     },
     {
-      "t": "Monday: OpenAI Agent Builder shuts and Claude Sonnet 4.5 leaves the API",
-      "u": "https://9to5ai.tech/coming-soon-in-ai-november-december-2026"
+      "t": "AI booking bots, including Meta's Muse, swamp UK restaurants.",
+      "u": "https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse"
     },
     {
-      "t": "Tuesday: Gemini 4 Argon API prices double",
-      "u": "https://www.buildmvpfast.com/blog/gemini-4-argon-pricing-intro-rates-2026"
+      "t": "Radar: Spotify Wrapped expected Wednesday 2 Dec.",
+      "u": "https://www.officialcharts.com/chart-news/spotify-wrapped-2026-release-date/"
     }
   ],
   "radar": [
     {
-      "t": "Watch for: Apple's first public reply to OpenAI's countersuit",
+      "t": "Watch for: Spotify Wrapped 2026, expected Wednesday",
       "tag": "LIKELY",
-      "when": "Mon evening Dubai"
+      "when": "Wed 2 Dec, time TBC"
     },
     {
-      "t": "Watch for: free AI Lab Live #13 meetup in Al Quoz",
+      "t": "Watch for: Anthropic's reply to UK MPs on the unredacted METR safety report",
       "tag": "CONFIRMED",
-      "when": "Sun 13:30 Dubai"
+      "when": "by Fri 4 Dec"
     },
     {
-      "t": "Watch for: OpenAI Agent Builder and Claude Sonnet 4.5 API switched off",
-      "tag": "CONFIRMED",
-      "when": "Mon 30 Nov"
-    },
-    {
-      "t": "Watch for: Gemini 4 Argon API prices double to $4/$20 per million tokens",
-      "tag": "CONFIRMED",
-      "when": "Tue 1 Dec"
+      "t": "Watch for: a Claude Opus 5.6 or bigger Google model (X posts only)",
+      "tag": "RUMOUR",
+      "when": ""
     }
   ],
   "url": "https://claude.ai/artifact/Xa6hy1UNwMXwSHAtHpgYW5"

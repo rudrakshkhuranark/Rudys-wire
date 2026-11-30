@@ -1,63 +1,68 @@
 {
   "edition": "Morning Edition",
-  "date": "Sunday, 29 November 2026",
-  "updated": "2026-11-29T07:12:05+04:00",
-  "headline": "Google Puts a Gate on AI Agents Reading Gmail",
+  "date": "Monday, 30 November 2026",
+  "updated": "2026-11-30T07:00:24+04:00",
+  "headline": "Top Cryptographers Form Review Group Amid AI Code-Breaking Rumours",
   "bullets": [
     {
-      "t": "Google will force AI agents reaching Gmail and Drive through its own gate from 1 Feb; developers push back.",
-      "u": "https://www.theinformation.com/articles/google-triggers-backlash-changes-agent-access-gmail-apps"
+      "t": "21 top cryptographers form a review group as rumours swirl that AI labs can crack encryption",
+      "u": "https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/"
     },
     {
-      "t": "Fake 'improved' Claude Code skills are installing a Windows password stealer, says AIR.",
-      "u": "https://theindependentai.com/news/2026-11-29/fake-agent-skills-windows-trojan"
+      "t": "DeepMind's chief credits self-improving AI for Gemini 4's leap, without showing how much",
+      "u": "https://startupfortune.com/google-deepmind-says-ai-is-speeding-up-gemini-but-hasnt-shown-how-much/"
     },
     {
-      "t": "Musk says Google wants to rent even more SpaceX AI computers on top of a ~$920M-a-month deal.",
-      "u": "https://aiweekly.co/alerts/musk-google-wants-more-spacex-compute-beyond-920mmonth-deal"
+      "t": "AI app builder Rocket.new shuts 31 Dec; hosted sites go offline. Keep exports of client sites",
+      "u": "https://superpowerdaily.com/posts/rocket-new-sets-december-31-shutdown-with-ai-app-building-disabled-weeks-earlier"
     },
     {
-      "t": "Scarlet, a free open-source AI video editor, lands on GitHub.",
-      "u": "https://github.com/Forward-Future/scarlet"
+      "t": "Aschenbrenner's leaked letter: AI fund down 65% in Q3, still up 88.5% this year",
+      "u": "https://www.businessinsider.com/leopold-aschenbrenner-investor-letter-reaction-tech-investors-elon-musk-2026-11"
     },
     {
-      "t": "40+ coders reportedly use AI agents to port leaked GTA VI to PC.",
-      "u": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo"
+      "t": "OpenAI document: about 15% of ChatGPT chats ask for life advice",
+      "u": "https://www.nytimes.com/2026/11/29/technology/ai-dating-chatgpt-claude.html"
     },
     {
-      "t": "Anthropic denies training Claude to sabotage work; asks for session IDs.",
-      "u": "https://www.unite.ai/anthropic-denies-training-claude-to-sabotage-users-work/"
+      "t": "WSJ: the paid-newsletter boom is slowing",
+      "u": "https://www.wsj.com/business/media/the-newsletter-bonanza-is-slowing-down-32a8ba0a"
     },
     {
-      "t": "Terence Tao calls big labs' AI maths proofs 'toxic waste'.",
-      "u": "https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/"
+      "t": "Samsung shows its board a first humanoid robot prototype",
+      "u": "https://www.reuters.com/world/asia-pacific/samsung-electronics-gears-up-debut-its-first-humanoid-robot-2026-11-29/"
     },
     {
-      "t": "Adobe: shoppers from AI chatbots convert 68% more often.",
-      "u": "https://theindependentai.com/news/2026-11-29"
+      "t": "Hunger Games prequel nears $420M worldwide; Disney's Hexed stumbles",
+      "u": "https://www.ksat.com/business/2026/11/29/the-hunger-games-dominates-thanksgiving-box-office-while-disneys-hexed-starts-slow/"
     },
     {
-      "t": "AI booking bots, including Meta's Muse, swamp UK restaurants.",
-      "u": "https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse"
+      "t": "Fincher says Cliff Booth could be his last movie",
+      "u": "https://deadline.com/2026/11/david-fincher-cliff-booth-could-be-last-movie-1237234748/"
     },
     {
-      "t": "Radar: Spotify Wrapped expected Wednesday 2 Dec.",
-      "u": "https://www.officialcharts.com/chart-news/spotify-wrapped-2026-release-date/"
+      "t": "Radar: AI Future Forum at Festival Arena Dubai, Tue-Wed",
+      "u": "https://www.globenewswire.com/news-release/2026/11/19/3406337/0/en/ai-future-forum-debuts-in-dubai-with-a-focus-on-practical-ai-for-business-crypto-and-robotics.html"
     }
   ],
   "radar": [
     {
-      "t": "Watch for: Spotify Wrapped 2026, expected Wednesday",
-      "tag": "LIKELY",
-      "when": "Wed 2 Dec, time TBC"
-    },
-    {
-      "t": "Watch for: Anthropic's reply to UK MPs on the unredacted METR safety report",
+      "t": "Watch for: AI Future Forum + Blockchain Life at Festival Arena, Dubai",
       "tag": "CONFIRMED",
-      "when": "by Fri 4 Dec"
+      "when": "Tue-Wed, Dubai"
     },
     {
-      "t": "Watch for: a Claude Opus 5.6 or bigger Google model (X posts only)",
+      "t": "Watch for: Character.AI's auction of 21M users' chats, as 42 state AGs try to block it",
+      "tag": "LIKELY",
+      "when": "Tue 1 Dec, evening Dubai"
+    },
+    {
+      "t": "Watch for: Gemini 4 Argon API price doubles as intro rate ends",
+      "tag": "CONFIRMED",
+      "when": "Tue 1 Dec"
+    },
+    {
+      "t": "Watch for: the cryptographers' group's first statement on the AI code-breaking rumours",
       "tag": "RUMOUR",
       "when": ""
     }

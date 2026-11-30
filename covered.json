@@ -2,72 +2,6 @@
   "note": "Rolling log of stories already given to Rudy (morning, evening, alerts). Keep 7 days. A story listed here may only run again as a one-line UPDATE with a genuinely new fact.",
   "items": [
     {
-      "date": "2026-11-22",
-      "edition": "morning",
-      "key": "nvidia-sec-probe-worst-week",
-      "headline": "Nvidia worst week since 2008, SEC inquiry"
-    },
-    {
-      "date": "2026-11-22",
-      "edition": "morning",
-      "key": "hunger-games-sunrise-opening",
-      "headline": "Hunger Games prequel heads for $120M+ opening"
-    },
-    {
-      "date": "2026-11-22",
-      "edition": "morning",
-      "key": "chatgpt-outage-21-nov",
-      "headline": "ChatGPT down 3.5 hours"
-    },
-    {
-      "date": "2026-11-22",
-      "edition": "morning",
-      "key": "claude-mobile-app-redesign",
-      "headline": "Claude phone app redesign"
-    },
-    {
-      "date": "2026-11-22",
-      "edition": "morning",
-      "key": "cursor-chinese-models",
-      "headline": "Cursor may drop Chinese AI models"
-    },
-    {
-      "date": "2026-11-22",
-      "edition": "morning",
-      "key": "instagram-amazon-affiliate-links",
-      "headline": "Instagram adds Amazon affiliate links"
-    },
-    {
-      "date": "2026-11-22",
-      "edition": "morning",
-      "key": "youtube-creator-premieres-netflix",
-      "headline": "YouTube creator series vs Netflix"
-    },
-    {
-      "date": "2026-11-22",
-      "edition": "morning",
-      "key": "hexed-thanksgiving-tracking",
-      "headline": "Disney's Hexed tracking soft"
-    },
-    {
-      "date": "2026-11-22",
-      "edition": "morning",
-      "key": "ai-future-forum-dubai-dec",
-      "headline": "AI Future Forum Dubai 1-2 Dec"
-    },
-    {
-      "date": "2026-11-22",
-      "edition": "morning",
-      "key": "dell-hp-workday-earnings",
-      "headline": "Dell, HP, Workday earnings (radar)"
-    },
-    {
-      "date": "2026-11-22",
-      "edition": "morning",
-      "key": "amazon-decart-deal",
-      "headline": "Amazon near ~$7.5bn Decart deal"
-    },
-    {
       "date": "2026-11-23",
       "edition": "morning",
       "key": "riemann-proof-claude-lean",
@@ -822,6 +756,84 @@
       "edition": "morning",
       "key": "claude-opus-5-6-rumour",
       "headline": "Radar: Claude Opus 5.6 / bigger Google model rumour"
+    },
+    {
+      "date": "2026-11-30",
+      "edition": "morning",
+      "key": "cirg-ai-encryption-rumours",
+      "headline": "Cryptographers form review group amid AI code-breaking rumours"
+    },
+    {
+      "date": "2026-11-30",
+      "edition": "morning",
+      "key": "deepmind-rsi-gemini4",
+      "headline": "DeepMind chief credits self-improving AI for Gemini 4 leap"
+    },
+    {
+      "date": "2026-11-30",
+      "edition": "morning",
+      "key": "rocket-new-shutdown",
+      "headline": "AI app builder Rocket.new shuts down 31 Dec"
+    },
+    {
+      "date": "2026-11-30",
+      "edition": "morning",
+      "key": "aschenbrenner-leaked-letter",
+      "headline": "Aschenbrenner's leaked investor letter"
+    },
+    {
+      "date": "2026-11-30",
+      "edition": "morning",
+      "key": "openai-chatgpt-life-advice-doc",
+      "headline": "OpenAI doc: 15% of ChatGPT chats seek life advice"
+    },
+    {
+      "date": "2026-11-30",
+      "edition": "morning",
+      "key": "wsj-newsletter-boom-slowing",
+      "headline": "Paid-newsletter boom slowing (WSJ)"
+    },
+    {
+      "date": "2026-11-30",
+      "edition": "morning",
+      "key": "samsung-humanoid-robot",
+      "headline": "Samsung readies first humanoid robot"
+    },
+    {
+      "date": "2026-11-30",
+      "edition": "morning",
+      "key": "hexed-thanksgiving-tracking",
+      "headline": "UPDATE: HG $56.8M 2nd weekend, ~$419M global; Hexed $32M 5-day"
+    },
+    {
+      "date": "2026-11-30",
+      "edition": "morning",
+      "key": "cliff-booth-fincher-imax",
+      "headline": "UPDATE: Fincher says Cliff Booth could be his last movie"
+    },
+    {
+      "date": "2026-11-30",
+      "edition": "morning",
+      "key": "ai-future-forum-dubai-dec",
+      "headline": "Radar: AI Future Forum Dubai 1-2 Dec"
+    },
+    {
+      "date": "2026-11-30",
+      "edition": "morning",
+      "key": "character-ai-data-sale",
+      "headline": "Radar: Character.AI chat auction 1 Dec"
+    },
+    {
+      "date": "2026-11-30",
+      "edition": "morning",
+      "key": "gemini-4-argon-price-dec1",
+      "headline": "Radar: Gemini 4 Argon API price doubles 1 Dec"
+    },
+    {
+      "date": "2026-11-30",
+      "edition": "morning",
+      "key": "cirg-ai-encryption-rumours",
+      "headline": "Radar: CIRG first statement"
     }
   ]
 }

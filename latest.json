@@ -1,70 +1,57 @@
 {
-  "edition": "Morning Edition",
+  "edition": "Evening Edition",
   "date": "Monday, 30 November 2026",
-  "updated": "2026-11-30T07:00:24+04:00",
-  "headline": "Top Cryptographers Form Review Group Amid AI Code-Breaking Rumours",
+  "updated": "2026-11-30T18:57:18+04:00",
+  "headline": "SpaceX and Tesla Near $3.4 Trillion Merger",
   "bullets": [
     {
-      "t": "21 top cryptographers form a review group as rumours swirl that AI labs can crack encryption",
-      "u": "https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/"
+      "t": "WSJ: SpaceX and Tesla near a $3.4tn all-stock merger, possibly by year-end",
+      "u": "https://meridian.news/p/7778073646964105945/"
     },
     {
-      "t": "DeepMind's chief credits self-improving AI for Gemini 4's leap, without showing how much",
-      "u": "https://startupfortune.com/google-deepmind-says-ai-is-speeding-up-gemini-but-hasnt-shown-how-much/"
+      "t": "Apple signs AP, BBC, CNN and others to feed Siri AI answers with links",
+      "u": "https://www.macrumors.com/2026/11/30/news-deals-to-improve-siri-ai/"
     },
     {
-      "t": "AI app builder Rocket.new shuts 31 Dec; hosted sites go offline. Keep exports of client sites",
-      "u": "https://superpowerdaily.com/posts/rocket-new-sets-december-31-shutdown-with-ai-app-building-disabled-weeks-earlier"
+      "t": "Google adds SMS unlock after a developer was locked out while using Antigravity",
+      "u": "https://techcrunch.com/2026/11/30/google-to-roll-out-sms-verification-to-resolve-automated-account-locks/"
     },
     {
-      "t": "Aschenbrenner's leaked letter: AI fund down 65% in Q3, still up 88.5% this year",
-      "u": "https://www.businessinsider.com/leopold-aschenbrenner-investor-letter-reaction-tech-investors-elon-musk-2026-11"
+      "t": "Street Fighter stalls at $102.5M worldwide and goes digital on Tuesday",
+      "u": "https://www.forbes.com/sites/timlammers/2026/11/30/street-fighter-hits-wall-at-box-office-begins-round-2-on-digital-this-week/"
     },
     {
-      "t": "OpenAI document: about 15% of ChatGPT chats ask for life advice",
-      "u": "https://www.nytimes.com/2026/11/29/technology/ai-dating-chatgpt-claude.html"
+      "t": "Dubai payments app Ziina raises $52M at a valuation above $500M",
+      "u": "https://www.semafor.com/article/11/30/2026/uae-fintech-ziina-raises-52-million-in-silicon-valley-vc-led-round"
     },
     {
-      "t": "WSJ: the paid-newsletter boom is slowing",
-      "u": "https://www.wsj.com/business/media/the-newsletter-bonanza-is-slowing-down-32a8ba0a"
+      "t": "Radar: Altman at the AWS re:Invent keynote, Tue 20:30 Dubai",
+      "u": "https://wisevoter.com/world/us/2026/11/30/aws-reinvent-keynote-sam-altman-openai"
     },
     {
-      "t": "Samsung shows its board a first humanoid robot prototype",
-      "u": "https://www.reuters.com/world/asia-pacific/samsung-electronics-gears-up-debut-its-first-humanoid-robot-2026-11-29/"
+      "t": "Radar: EU grace period for labelling AI output ends Wed 2 Dec",
+      "u": "https://aitoolsrecap.com/Blog/eu-ai-act-marking-deadline-december-2"
     },
     {
-      "t": "Hunger Games prequel nears $420M worldwide; Disney's Hexed stumbles",
-      "u": "https://www.ksat.com/business/2026/11/29/the-hunger-games-dominates-thanksgiving-box-office-while-disneys-hexed-starts-slow/"
-    },
-    {
-      "t": "Fincher says Cliff Booth could be his last movie",
-      "u": "https://deadline.com/2026/11/david-fincher-cliff-booth-could-be-last-movie-1237234748/"
-    },
-    {
-      "t": "Radar: AI Future Forum at Festival Arena Dubai, Tue-Wed",
-      "u": "https://www.globenewswire.com/news-release/2026/11/19/3406337/0/en/ai-future-forum-debuts-in-dubai-with-a-focus-on-practical-ai-for-business-crypto-and-robotics.html"
+      "t": "Radar: Tesla annual meeting Thu 3 Dec",
+      "u": "https://meridian.news/p/7778073646964105945/"
     }
   ],
   "radar": [
     {
-      "t": "Watch for: AI Future Forum + Blockchain Life at Festival Arena, Dubai",
-      "tag": "CONFIRMED",
-      "when": "Tue-Wed, Dubai"
-    },
-    {
-      "t": "Watch for: Character.AI's auction of 21M users' chats, as 42 state AGs try to block it",
+      "t": "Watch for: Sam Altman on stage at AWS CEO Matt Garman's re:Invent keynote",
       "tag": "LIKELY",
-      "when": "Tue 1 Dec, evening Dubai"
+      "when": "Tue 1 Dec, 20:30 Dubai"
     },
     {
-      "t": "Watch for: Gemini 4 Argon API price doubles as intro rate ends",
+      "t": "Watch for: EU AI Act grace period for machine-readable AI labels ends",
       "tag": "CONFIRMED",
-      "when": "Tue 1 Dec"
+      "when": "Wed 2 Dec"
     },
     {
-      "t": "Watch for: the cryptographers' group's first statement on the AI code-breaking rumours",
-      "tag": "RUMOUR",
-      "when": ""
+      "t": "Watch for: merger news at Tesla's annual meeting",
+      "tag": "LIKELY",
+      "when": "Thu 3 Dec"
     }
   ],
   "url": "https://claude.ai/artifact/Xa6hy1UNwMXwSHAtHpgYW5"

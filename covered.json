@@ -2,78 +2,6 @@
   "note": "Rolling log of stories already given to Rudy (morning, evening, alerts). Keep 7 days. A story listed here may only run again as a one-line UPDATE with a genuinely new fact.",
   "items": [
     {
-      "date": "2026-11-23",
-      "edition": "morning",
-      "key": "riemann-proof-claude-lean",
-      "headline": "Claude-assisted Riemann proof passes Lean check"
-    },
-    {
-      "date": "2026-11-23",
-      "edition": "morning",
-      "key": "hunger-games-sunrise-opening",
-      "headline": "Hunger Games opens $120M (REPEAT - should not have run)"
-    },
-    {
-      "date": "2026-11-23",
-      "edition": "morning",
-      "key": "ai-selloff-markets",
-      "headline": "AI sell-off, Kospi, Nasdaq"
-    },
-    {
-      "date": "2026-11-23",
-      "edition": "morning",
-      "key": "gta6-streaming-records",
-      "headline": "GTA VI streaming records"
-    },
-    {
-      "date": "2026-11-23",
-      "edition": "morning",
-      "key": "instagram-repost-protection-reels",
-      "headline": "Instagram tool targets reposted/AI-altered Reels"
-    },
-    {
-      "date": "2026-11-23",
-      "edition": "morning",
-      "key": "gemini-mac-computer-use",
-      "headline": "Gemini on Mac computer use"
-    },
-    {
-      "date": "2026-11-23",
-      "edition": "morning",
-      "key": "amazon-decart-deal",
-      "headline": "Amazon near ~$7.5bn Decart deal (REPEAT)"
-    },
-    {
-      "date": "2026-11-23",
-      "edition": "morning",
-      "key": "nvidia-board-huang",
-      "headline": "Nvidia board won't reinstate Huang (since reversed)"
-    },
-    {
-      "date": "2026-11-23",
-      "edition": "morning",
-      "key": "dubai-future-week-2026-close",
-      "headline": "Dubai Future Week closes, 2027 dates"
-    },
-    {
-      "date": "2026-11-23",
-      "edition": "morning",
-      "key": "godaddy-cloudways-ai-builders",
-      "headline": "GoDaddy Airo and Cloudways AI builders"
-    },
-    {
-      "date": "2026-11-23",
-      "edition": "morning",
-      "key": "i-play-rocky-breakout",
-      "headline": "I Play Rocky weekend breakout"
-    },
-    {
-      "date": "2026-11-23",
-      "edition": "morning",
-      "key": "cliff-booth-fincher-imax",
-      "headline": "Fincher/Pitt Cliff Booth IMAX-only"
-    },
-    {
       "date": "2026-11-24",
       "edition": "morning",
       "key": "nvidia-board-huang",
@@ -882,6 +810,78 @@
       "edition": "evening",
       "key": "spacex-tesla-merger",
       "headline": "Radar: Tesla annual meeting 3 Dec"
+    },
+    {
+      "date": "2026-12-01",
+      "edition": "morning",
+      "key": "anthropic-pace-frontier-delay",
+      "headline": "Anthropic delays next model; OpenAI proposes superintelligence limits"
+    },
+    {
+      "date": "2026-12-01",
+      "edition": "morning",
+      "key": "openai-superintelligence-limits",
+      "headline": "OpenAI proposes shared limits, reveals September training pause"
+    },
+    {
+      "date": "2026-12-01",
+      "edition": "morning",
+      "key": "cursor-grok-build",
+      "headline": "Cursor renamed Grok Build under SpaceX"
+    },
+    {
+      "date": "2026-12-01",
+      "edition": "morning",
+      "key": "nvidia-gpu-location-tracking",
+      "headline": "Nvidia will track where its AI chips are"
+    },
+    {
+      "date": "2026-12-01",
+      "edition": "morning",
+      "key": "mistral-clipstral",
+      "headline": "Mistral free video-search model Clipstral"
+    },
+    {
+      "date": "2026-12-01",
+      "edition": "morning",
+      "key": "gitex-global-2026-dec",
+      "headline": "GITEX Global 7-11 Dec at Expo City"
+    },
+    {
+      "date": "2026-12-01",
+      "edition": "morning",
+      "key": "du-55gb-eid-al-etihad",
+      "headline": "du 55GB free data until 4 Dec"
+    },
+    {
+      "date": "2026-12-01",
+      "edition": "morning",
+      "key": "cirg-ai-encryption-rumours",
+      "headline": "UPDATE: Anthropic lattice papers not an encryption break"
+    },
+    {
+      "date": "2026-12-01",
+      "edition": "morning",
+      "key": "nvidia-board-huang",
+      "headline": "UPDATE: Huang faces three House committees behind closed doors"
+    },
+    {
+      "date": "2026-12-01",
+      "edition": "morning",
+      "key": "aws-reinvent-2026",
+      "headline": "Radar: AWS keynote with Altman Tue 20:30 Dubai"
+    },
+    {
+      "date": "2026-12-01",
+      "edition": "morning",
+      "key": "character-ai-data-sale",
+      "headline": "Radar: Character.AI auction opens Tue 19:00 Dubai"
+    },
+    {
+      "date": "2026-12-01",
+      "edition": "morning",
+      "key": "eu-ai-act-marking-deadline",
+      "headline": "Radar: EU AI Act marking grace period ends 2 Dec"
     }
   ]
 }

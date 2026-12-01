@@ -882,6 +882,54 @@
       "edition": "morning",
       "key": "eu-ai-act-marking-deadline",
       "headline": "Radar: EU AI Act marking grace period ends 2 Dec"
+    },
+    {
+      "date": "2026-12-01",
+      "edition": "evening",
+      "key": "aws-claude-on-premises",
+      "headline": "Companies can run Claude in their own data centres via AWS"
+    },
+    {
+      "date": "2026-12-01",
+      "edition": "evening",
+      "key": "youtube-recap-2026",
+      "headline": "YouTube Recap live with top-fan badges"
+    },
+    {
+      "date": "2026-12-01",
+      "edition": "evening",
+      "key": "nvidia-agent-skills-openshell",
+      "headline": "Nvidia agent skills for Claude, Cursor, ChatGPT"
+    },
+    {
+      "date": "2026-12-01",
+      "edition": "evening",
+      "key": "voltron-trailer-cavill",
+      "headline": "First Voltron trailer, Prime Video 5 May 2027"
+    },
+    {
+      "date": "2026-12-01",
+      "edition": "evening",
+      "key": "dubai-residency-whatsapp",
+      "headline": "Dubai residency renewals via WhatsApp from 7 Dec"
+    },
+    {
+      "date": "2026-12-01",
+      "edition": "evening",
+      "key": "aws-reinvent-2026",
+      "headline": "Radar: Altman at AWS keynote Tue 20:30 Dubai"
+    },
+    {
+      "date": "2026-12-01",
+      "edition": "evening",
+      "key": "aws-reinvent-2026",
+      "headline": "Radar: AWS agentic-AI keynote Wed 2 Dec"
+    },
+    {
+      "date": "2026-12-01",
+      "edition": "evening",
+      "key": "spider-man-bnd-extended-cut",
+      "headline": "Radar: Spider-Man BND extended cut in cinemas 4 Dec"
     }
   ]
 }

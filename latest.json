@@ -1,65 +1,61 @@
 {
-  "edition": "Morning Edition",
+  "edition": "Evening Edition",
   "date": "Tuesday, 1 December 2026",
-  "updated": "2026-12-01T07:20:00+04:00",
-  "headline": "Anthropic and OpenAI Both Tap the Brakes on AI",
+  "updated": "2026-12-01T19:05:00+04:00",
+  "headline": "Companies Can Now Run Claude Inside Their Own Data Centres",
   "bullets": [
     {
-      "t": "Anthropic delays training its next top model by six weeks and asks for AI laws",
-      "u": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+      "t": "Companies can now run Claude in their own data centres through AWS",
+      "u": "https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
     },
     {
-      "t": "OpenAI proposes shared limits on superintelligence and reveals a September training pause",
-      "u": "https://thenextweb.com/news/openai-superintelligence-limits-human-control-altman-brockman"
+      "t": "YouTube Recap is live, with badges for a creator's top 5,000 fans",
+      "u": "https://techcrunch.com/2026/12/01/youtube-launches-year-end-recaps-for-videos-and-music/"
     },
     {
-      "t": "Cursor is renamed Grok Build under SpaceX; @Cursor becomes @Build from 7 Dec",
-      "u": "https://9to5mac.com/2026/11/30/spacex-gives-cursor-a-new-name-and-faster-interface/"
+      "t": "Nvidia releases agent skills for Claude, Cursor and ChatGPT",
+      "u": "https://www.globenewswire.com/news-release/2026/12/01/3412681/0/en/nvidia-and-us-technology-leaders-make-agents-faster-and-safer.html"
     },
     {
-      "t": "Nvidia will make overseas chip renters prove where its GPUs are",
-      "u": "https://www.theregister.com/public-sector/2026/11/30/nvidia-cracks-down-on-chinese-chip-smuggling-with-new-gpu-tracking-mandate/5313464"
+      "t": "First Voltron trailer: Henry Cavill, Prime Video on 5 May 2027",
+      "u": "https://www.yahoo.com/entertainment/movies/trailers/articles/henry-cavill-voltron-trailer-reveals-143607648.html"
     },
     {
-      "t": "Mistral releases a free open model that finds video moments from text",
-      "u": "https://theindependentai.com/news/2026-12-01/mistral-clipstral-video-search-model"
+      "t": "Dubai residency renewals via WhatsApp from 7 December",
+      "u": "https://gulfnews.com/living-in-uae/ask-us/uae-december-2026-guide-events-and-public-holidays-1.500767320"
     },
     {
-      "t": "GITEX Global opens 7 Dec in Dubai, expo 8 to 11 Dec at Expo City",
-      "u": "https://gulfnews.com/business/gitex-2026-who-controls-the-data-behind-ai-1.500766025"
+      "t": "Eid Al Etihad tomorrow: two paid days off for private sector",
+      "u": "https://gulfnews.com/living-in-uae/ask-us/uae-december-2026-guide-events-and-public-holidays-1.500767320"
     },
     {
-      "t": "du customers can claim 55GB free national data until 4 Dec",
-      "u": "https://gulfnews.com/technology/du-offers-uae-customers-55gb-of-free-mobile-data-for-eid-al-etihad-celebrations-1.500762936"
+      "t": "Altman joins the AWS CEO keynote tonight, 20:30 Dubai",
+      "u": "https://www.techtimes.com/articles/331811/20261130/aws-reinvent-2026-starts-monday-sam-altman-joins-ceo-keynote-openai-holds-2-gw-aws-chip-deal.htm"
     },
     {
-      "t": "Anthropic's lattice research is not a break of today's encryption",
-      "u": "https://theindependentai.com/news/2026-12-01/anthropic-quantum-attack-not-encryption-break"
+      "t": "AWS agentic-AI keynote on Wednesday",
+      "u": "https://en.sedaily.com/business/2026/12/01/aws-unveils-ai-strategy-from-chips-to-agents-at-reinvent"
     },
     {
-      "t": "Character.AI chat auction opens tonight, 19:00 Dubai, $10M opening bid",
-      "u": "https://www.techtimes.com/articles/331804/20261130/characterai-chat-auction-opens-tuesday-10m-contract-puts-no-privacy-duty-buyer.htm"
-    },
-    {
-      "t": "AWS keynote with Sam Altman streams free tonight at 20:30 Dubai",
-      "u": "https://tbreak.com/aws-reinvent-2026-keynote-sam-altman-uae-time/"
+      "t": "Spider-Man: Brand New Day extended cut in cinemas Friday",
+      "u": "https://www.laughingplace.com/disney-entertainment/spider-man-brand-new-day-rerelease-december-4/"
     }
   ],
   "radar": [
     {
-      "t": "Watch for: AWS re:Invent keynote with Sam Altman, free stream",
+      "t": "Watch for: Sam Altman at the AWS re:Invent CEO keynote, free stream",
       "tag": "CONFIRMED",
       "when": "Tue 20:30 Dubai"
     },
     {
-      "t": "Watch for: Character.AI auction of 21M users' chats opens, $10M opening bid",
-      "tag": "CONFIRMED",
-      "when": "Tue 19:00 Dubai"
-    },
-    {
-      "t": "Watch for: EU AI Act grace period on labelling AI-made media ends",
+      "t": "Watch for: AWS agentic-AI keynote by Swami Sivasubramanian",
       "tag": "CONFIRMED",
       "when": "Wed 2 Dec"
+    },
+    {
+      "t": "Watch for: Spider-Man: Brand New Day extended cut back in cinemas",
+      "tag": "CONFIRMED",
+      "when": "Fri 4 Dec"
     }
   ],
   "url": "https://claude.ai/artifact/Xa6hy1UNwMXwSHAtHpgYW5"

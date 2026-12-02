@@ -1,44 +1,40 @@
 {
-  "edition": "Morning Edition",
+  "edition": "Evening Edition",
   "date": "Wednesday, 2 December 2026",
-  "updated": "2026-12-02T07:05:00+04:00",
-  "headline": "Warren Buffett, the World's Most Famous Investor, Dies at 96",
+  "updated": "2026-12-02T19:15:00+04:00",
+  "headline": "ChatGPT's Dots Agent Arrives on the $20 Plus Plan",
   "bullets": [
     {
-      "t": "Warren Buffett dies at 96; Berkshire passes to Greg Abel",
-      "u": "https://www.foxbusiness.com/business-leaders/warren-buffett-billionaire-investor-who-built-berkshire-hathaway-dies-96"
+      "t": "OpenAI's Dots agent now included with $20 ChatGPT Plus",
+      "u": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/"
     },
     {
-      "t": "OpenAI to burn ~$45B this year, 80% over plan (report)",
-      "u": "https://www.pymnts.com/news/artificial-intelligence/2026/openai-raises-2026-cash-burn-projection-80percent-45-billion-dollars/"
+      "t": "Google Photos video maker cuts your clips to the beat",
+      "u": "https://www.fonearena.com/blog/497841/android-december-drop-2026-features.html"
     },
     {
-      "t": "Claude lands on Apple Watch, free on every plan",
-      "u": "https://www.iclarified.com/104004/anthropic-launches-claude-for-apple-watch"
+      "t": "Gemini in Android Auto now reads and summarises Gmail",
+      "u": "https://9to5google.com/2026/12/02/gemini-android-auto-gmail-email-integration/"
     },
     {
-      "t": "iOS 27.3 beta cuts Siri AI daily limits by up to 94%",
-      "u": "https://appleinsider.com/articles/26/12/01/siri-ai-limits-are-severely-cut-for-iphone-users-without-icloud"
+      "t": "Spotify Wrapped 2026 live, with Audio Twins and trading cards",
+      "u": "https://techcrunch.com/2026/12/02/spotify-wrapped-2026-introduces-audio-twins-artist-trading-cards-and-a-time-machine/"
     },
     {
-      "t": "Nvidia unveils space supercomputer as Huang faces Congress",
-      "u": "https://www.asiaone.com/money/nvidia-debuts-supercomputer-space-data-centres-amid-lawmakers-scrutiny-ceo"
+      "t": "Bad Bunny is Spotify's top global artist for a record fifth year",
+      "u": "https://deadline.com/2026/12/spotify-wrapped-top-artistst-music-streams-2026-1237237902/"
     },
     {
-      "t": "Amazon releases Ergo open coding model; OpenAI brings GPT-6.2 Cyber to AWS",
-      "u": "https://www.techmeme.com/261201/p39"
+      "t": "Tencent, Alibaba, ByteDance shift some Nvidia budgets to local chips (report)",
+      "u": "https://www.reuters.com/business/retail-consumer/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-2026-12-02/"
     },
     {
-      "t": "Google Search Console now shows clicks from AI answers",
-      "u": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/"
+      "t": "Huang admitted some chips were diverted to China, lawmaker says",
+      "u": "https://www.malaymail.com/news/world/2026/12/02/nvidias-jensen-huang-admits-some-chips-were-diverted-to-china-says-us-lawmaker/245676"
     },
     {
-      "t": "Disney+ and Hulu merge into one app",
-      "u": "https://techcrunch.com/2026/12/01/disney-and-hulu-officially-merge-into-one-streaming-app/"
-    },
-    {
-      "t": "Meta's $299 Muse Charm AI gadget on sale",
-      "u": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/"
+      "t": "Radar: AWS data and AI keynote, tonight 20:30 Dubai",
+      "u": "https://aws.amazon.com/events/reinvent/livestream/"
     },
     {
       "t": "Radar: Huang's public Senate hearing, Thu 19:00 Dubai",
@@ -47,24 +43,14 @@
   ],
   "radar": [
     {
-      "t": "Watch for: Jensen Huang's public Senate hearing on chip exports",
+      "t": "Watch for: AWS data and AI keynote on getting AI agents into real use",
+      "tag": "CONFIRMED",
+      "when": "Wed 20:30 Dubai"
+    },
+    {
+      "t": "Watch for: Jensen Huang's public Senate Banking hearing",
       "tag": "CONFIRMED",
       "when": "Thu 19:00 Dubai"
-    },
-    {
-      "t": "Watch for: Spotify Wrapped 2026, expected this week",
-      "tag": "LIKELY",
-      "when": "Wed-Thu"
-    },
-    {
-      "t": "Watch for: VC Button Pitch or Pass, free live show at Dubai Internet City",
-      "tag": "CONFIRMED",
-      "when": "Wed 17:00 Dubai"
-    },
-    {
-      "t": "Watch for: Dubai AI Meetup, free networking at Gate Avenue DIFC",
-      "tag": "CONFIRMED",
-      "when": "Sat 19:30 Dubai"
     }
   ],
   "url": "https://claude.ai/artifact/Xa6hy1UNwMXwSHAtHpgYW5"

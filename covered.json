@@ -894,6 +894,48 @@
       "edition": "alert",
       "key": "michael-caine-death",
       "headline": "Michael Caine dies at 93"
+    },
+    {
+      "date": "2026-12-02",
+      "edition": "evening",
+      "key": "chatgpt-dots-plus",
+      "headline": "ChatGPT's Dots agent arrives on the $20 Plus plan"
+    },
+    {
+      "date": "2026-12-02",
+      "edition": "evening",
+      "key": "android-december-drop-2026",
+      "headline": "Android update: Photos video maker, Tap to Share, Gemini Gmail in Auto"
+    },
+    {
+      "date": "2026-12-02",
+      "edition": "evening",
+      "key": "spotify-wrapped-2026",
+      "headline": "Spotify Wrapped 2026 live; Bad Bunny top for 5th year"
+    },
+    {
+      "date": "2026-12-02",
+      "edition": "evening",
+      "key": "china-giants-shift-nvidia-budgets",
+      "headline": "China's tech giants move chip budgets away from Nvidia"
+    },
+    {
+      "date": "2026-12-02",
+      "edition": "evening",
+      "key": "nvidia-board-huang",
+      "headline": "UPDATE: Huang admitted some chips diverted to China, says Meeks"
+    },
+    {
+      "date": "2026-12-02",
+      "edition": "evening",
+      "key": "aws-reinvent-2026",
+      "headline": "Radar: AWS data & AI keynote Wed 20:30 Dubai"
+    },
+    {
+      "date": "2026-12-02",
+      "edition": "evening",
+      "key": "nvidia-board-huang",
+      "headline": "Radar: Huang public Senate hearing Thu 19:00 Dubai"
     }
   ]
 }

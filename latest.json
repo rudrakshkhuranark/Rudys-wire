@@ -1,61 +1,70 @@
 {
-  "edition": "Evening Edition",
-  "date": "Tuesday, 1 December 2026",
-  "updated": "2026-12-01T19:05:00+04:00",
-  "headline": "Companies Can Now Run Claude Inside Their Own Data Centres",
+  "edition": "Morning Edition",
+  "date": "Wednesday, 2 December 2026",
+  "updated": "2026-12-02T07:05:00+04:00",
+  "headline": "Warren Buffett, the World's Most Famous Investor, Dies at 96",
   "bullets": [
     {
-      "t": "Companies can now run Claude in their own data centres through AWS",
-      "u": "https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
+      "t": "Warren Buffett dies at 96; Berkshire passes to Greg Abel",
+      "u": "https://www.foxbusiness.com/business-leaders/warren-buffett-billionaire-investor-who-built-berkshire-hathaway-dies-96"
     },
     {
-      "t": "YouTube Recap is live, with badges for a creator's top 5,000 fans",
-      "u": "https://techcrunch.com/2026/12/01/youtube-launches-year-end-recaps-for-videos-and-music/"
+      "t": "OpenAI to burn ~$45B this year, 80% over plan (report)",
+      "u": "https://www.pymnts.com/news/artificial-intelligence/2026/openai-raises-2026-cash-burn-projection-80percent-45-billion-dollars/"
     },
     {
-      "t": "Nvidia releases agent skills for Claude, Cursor and ChatGPT",
-      "u": "https://www.globenewswire.com/news-release/2026/12/01/3412681/0/en/nvidia-and-us-technology-leaders-make-agents-faster-and-safer.html"
+      "t": "Claude lands on Apple Watch, free on every plan",
+      "u": "https://www.iclarified.com/104004/anthropic-launches-claude-for-apple-watch"
     },
     {
-      "t": "First Voltron trailer: Henry Cavill, Prime Video on 5 May 2027",
-      "u": "https://www.yahoo.com/entertainment/movies/trailers/articles/henry-cavill-voltron-trailer-reveals-143607648.html"
+      "t": "iOS 27.3 beta cuts Siri AI daily limits by up to 94%",
+      "u": "https://appleinsider.com/articles/26/12/01/siri-ai-limits-are-severely-cut-for-iphone-users-without-icloud"
     },
     {
-      "t": "Dubai residency renewals via WhatsApp from 7 December",
-      "u": "https://gulfnews.com/living-in-uae/ask-us/uae-december-2026-guide-events-and-public-holidays-1.500767320"
+      "t": "Nvidia unveils space supercomputer as Huang faces Congress",
+      "u": "https://www.asiaone.com/money/nvidia-debuts-supercomputer-space-data-centres-amid-lawmakers-scrutiny-ceo"
     },
     {
-      "t": "Eid Al Etihad tomorrow: two paid days off for private sector",
-      "u": "https://gulfnews.com/living-in-uae/ask-us/uae-december-2026-guide-events-and-public-holidays-1.500767320"
+      "t": "Amazon releases Ergo open coding model; OpenAI brings GPT-6.2 Cyber to AWS",
+      "u": "https://www.techmeme.com/261201/p39"
     },
     {
-      "t": "Altman joins the AWS CEO keynote tonight, 20:30 Dubai",
-      "u": "https://www.techtimes.com/articles/331811/20261130/aws-reinvent-2026-starts-monday-sam-altman-joins-ceo-keynote-openai-holds-2-gw-aws-chip-deal.htm"
+      "t": "Google Search Console now shows clicks from AI answers",
+      "u": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/"
     },
     {
-      "t": "AWS agentic-AI keynote on Wednesday",
-      "u": "https://en.sedaily.com/business/2026/12/01/aws-unveils-ai-strategy-from-chips-to-agents-at-reinvent"
+      "t": "Disney+ and Hulu merge into one app",
+      "u": "https://techcrunch.com/2026/12/01/disney-and-hulu-officially-merge-into-one-streaming-app/"
     },
     {
-      "t": "Spider-Man: Brand New Day extended cut in cinemas Friday",
-      "u": "https://www.laughingplace.com/disney-entertainment/spider-man-brand-new-day-rerelease-december-4/"
+      "t": "Meta's $299 Muse Charm AI gadget on sale",
+      "u": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/"
+    },
+    {
+      "t": "Radar: Huang's public Senate hearing, Thu 19:00 Dubai",
+      "u": "https://justthenews.com/government/congress/senate-banking-committee-schedules-jensen-huang-testimony-december-3"
     }
   ],
   "radar": [
     {
-      "t": "Watch for: Sam Altman at the AWS re:Invent CEO keynote, free stream",
+      "t": "Watch for: Jensen Huang's public Senate hearing on chip exports",
       "tag": "CONFIRMED",
-      "when": "Tue 20:30 Dubai"
+      "when": "Thu 19:00 Dubai"
     },
     {
-      "t": "Watch for: AWS agentic-AI keynote by Swami Sivasubramanian",
-      "tag": "CONFIRMED",
-      "when": "Wed 2 Dec"
+      "t": "Watch for: Spotify Wrapped 2026, expected this week",
+      "tag": "LIKELY",
+      "when": "Wed-Thu"
     },
     {
-      "t": "Watch for: Spider-Man: Brand New Day extended cut back in cinemas",
+      "t": "Watch for: VC Button Pitch or Pass, free live show at Dubai Internet City",
       "tag": "CONFIRMED",
-      "when": "Fri 4 Dec"
+      "when": "Wed 17:00 Dubai"
+    },
+    {
+      "t": "Watch for: Dubai AI Meetup, free networking at Gate Avenue DIFC",
+      "tag": "CONFIRMED",
+      "when": "Sat 19:30 Dubai"
     }
   ],
   "url": "https://claude.ai/artifact/Xa6hy1UNwMXwSHAtHpgYW5"

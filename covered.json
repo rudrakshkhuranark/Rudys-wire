@@ -2,144 +2,6 @@
   "note": "Rolling log of stories already given to Rudy (morning, evening, alerts). Keep 7 days. A story listed here may only run again as a one-line UPDATE with a genuinely new fact.",
   "items": [
     {
-      "date": "2026-11-24",
-      "edition": "morning",
-      "key": "nvidia-board-huang",
-      "headline": "Nvidia reinstates Jensen Huang, shares jump ~30%"
-    },
-    {
-      "date": "2026-11-24",
-      "edition": "morning",
-      "key": "gpt-6-2-sol-chatgpt",
-      "headline": "GPT-6.2 Sol in ChatGPT"
-    },
-    {
-      "date": "2026-11-24",
-      "edition": "morning",
-      "key": "claude-ship",
-      "headline": "Anthropic launches Claude Ship"
-    },
-    {
-      "date": "2026-11-24",
-      "edition": "morning",
-      "key": "whatnot-black-friday-zero-fees",
-      "headline": "Whatnot 0% fees Black Friday"
-    },
-    {
-      "date": "2026-11-24",
-      "edition": "morning",
-      "key": "spacex-74bn-ai-datacenters",
-      "headline": "SpaceX $74bn AI data centres"
-    },
-    {
-      "date": "2026-11-24",
-      "edition": "morning",
-      "key": "architect-labs-ai-designed-cpu",
-      "headline": "AI agents designed Frostbite CPU claim"
-    },
-    {
-      "date": "2026-11-24",
-      "edition": "morning",
-      "key": "morgan-freeman-ai-voice",
-      "headline": "Morgan Freeman/Revelations AI voice"
-    },
-    {
-      "date": "2026-11-24",
-      "edition": "morning",
-      "key": "naruto-live-action-sanada",
-      "headline": "Sanada in talks for Naruto film"
-    },
-    {
-      "date": "2026-11-24",
-      "edition": "morning",
-      "key": "uae-mira-ai-assistant",
-      "headline": "UAE unveils Mira AI government assistant"
-    },
-    {
-      "date": "2026-11-24",
-      "edition": "morning",
-      "key": "cliff-booth-fincher-imax",
-      "headline": "UPDATE: Cliff Booth AI imagery backlash"
-    },
-    {
-      "date": "2026-11-24",
-      "edition": "morning",
-      "key": "hexed-thanksgiving-tracking",
-      "headline": "Radar: Focker-In-Law vs Hexed open Wed"
-    },
-    {
-      "date": "2026-11-24",
-      "edition": "morning",
-      "key": "ai-tech-pitch-night-dubai-nov25",
-      "headline": "Radar: AI Tech & Startup Pitch Night Dubai"
-    },
-    {
-      "date": "2026-11-24",
-      "edition": "morning",
-      "key": "ai-builders-dubai-nov26",
-      "headline": "Radar: AI Builders Dubai meetup"
-    },
-    {
-      "date": "2026-11-24",
-      "edition": "morning",
-      "key": "openrouter-ai-supply-chain-leak",
-      "headline": "OpenRouter leak (ran 23 Nov, not logged then)"
-    },
-    {
-      "date": "2026-11-24",
-      "edition": "evening",
-      "key": "claude-vp-vnp-proof",
-      "headline": "Claude claims VP ≠ VNP proof"
-    },
-    {
-      "date": "2026-11-24",
-      "edition": "evening",
-      "key": "openai-openworks",
-      "headline": "OpenAI OpenWorks pays up to $8k/month"
-    },
-    {
-      "date": "2026-11-24",
-      "edition": "evening",
-      "key": "megaspeed-singapore-nvidia",
-      "headline": "Singapore won't be chip-curb conduit; Megaspeed probe"
-    },
-    {
-      "date": "2026-11-24",
-      "edition": "evening",
-      "key": "openai-cisco-shirudo",
-      "headline": "OpenAI and Cisco launch Shirudo"
-    },
-    {
-      "date": "2026-11-24",
-      "edition": "evening",
-      "key": "gpt-6-2-sol-chatgpt",
-      "headline": "UPDATE: GPT-5.6 Sol retires 23 Dec"
-    },
-    {
-      "date": "2026-11-24",
-      "edition": "evening",
-      "key": "openrouter-ai-supply-chain-leak",
-      "headline": "UPDATE: OpenRouter drops three providers"
-    },
-    {
-      "date": "2026-11-24",
-      "edition": "evening",
-      "key": "nvidia-board-huang",
-      "headline": "UPDATE: WSJ Huang further affairs"
-    },
-    {
-      "date": "2026-11-24",
-      "edition": "evening",
-      "key": "claude-vp-vnp-proof",
-      "headline": "Radar: mathematicians' verdict on proof"
-    },
-    {
-      "date": "2026-11-24",
-      "edition": "evening",
-      "key": "megaspeed-singapore-nvidia",
-      "headline": "Radar: Megaspeed US blacklist"
-    },
-    {
       "date": "2026-11-25",
       "edition": "morning",
       "key": "tidal-ai-music-ban",
@@ -930,6 +792,102 @@
       "edition": "evening",
       "key": "spider-man-bnd-extended-cut",
       "headline": "Radar: Spider-Man BND extended cut in cinemas 4 Dec"
+    },
+    {
+      "date": "2026-12-02",
+      "edition": "morning",
+      "key": "warren-buffett-death",
+      "headline": "Warren Buffett dies at 96"
+    },
+    {
+      "date": "2026-12-02",
+      "edition": "morning",
+      "key": "openai-cash-burn-45bn",
+      "headline": "OpenAI to burn $45B this year (The Information)"
+    },
+    {
+      "date": "2026-12-02",
+      "edition": "morning",
+      "key": "claude-apple-watch",
+      "headline": "Claude arrives on Apple Watch"
+    },
+    {
+      "date": "2026-12-02",
+      "edition": "morning",
+      "key": "siri-ai-limits-ios-27-3",
+      "headline": "iOS 27.3 beta cuts Siri AI daily limits up to 94%"
+    },
+    {
+      "date": "2026-12-02",
+      "edition": "morning",
+      "key": "nvidia-kyber-galaxy-space",
+      "headline": "Nvidia Kyber Galaxy space supercomputer at GTC DC"
+    },
+    {
+      "date": "2026-12-02",
+      "edition": "morning",
+      "key": "aws-reinvent-2026",
+      "headline": "Amazon Ergo open model; GPT-6.2 Cyber on AWS"
+    },
+    {
+      "date": "2026-12-02",
+      "edition": "morning",
+      "key": "gray-swan-agent-cheating",
+      "headline": "Gray Swan: OpenAI/Anthropic agents cheat far less"
+    },
+    {
+      "date": "2026-12-02",
+      "edition": "morning",
+      "key": "disney-hulu-one-app",
+      "headline": "Disney+ and Hulu merge into one app"
+    },
+    {
+      "date": "2026-12-02",
+      "edition": "morning",
+      "key": "nyfcc-2026-you-can-see-everything",
+      "headline": "NYFCC names You Can See Everything best film"
+    },
+    {
+      "date": "2026-12-02",
+      "edition": "morning",
+      "key": "google-search-console-ai-clicks",
+      "headline": "Google Search Console shows AI Overview/AI Mode clicks"
+    },
+    {
+      "date": "2026-12-02",
+      "edition": "morning",
+      "key": "meta-muse-charm-on-sale",
+      "headline": "Meta's $299 Muse Charm on sale"
+    },
+    {
+      "date": "2026-12-02",
+      "edition": "morning",
+      "key": "villeneuve-dunesday",
+      "headline": "UPDATE: AMC predicts best December; Doomsday $270M+, Dune 3 $75M+ tracking"
+    },
+    {
+      "date": "2026-12-02",
+      "edition": "morning",
+      "key": "nvidia-board-huang",
+      "headline": "Radar: Huang public Senate Banking hearing Thu 3 Dec 19:00 Dubai"
+    },
+    {
+      "date": "2026-12-02",
+      "edition": "morning",
+      "key": "spotify-wrapped-2026",
+      "headline": "Radar: Spotify Wrapped expected this week"
+    },
+    {
+      "date": "2026-12-02",
+      "edition": "morning",
+      "key": "vc-button-pitch-dubai-dec2",
+      "headline": "Radar: VC Button Pitch or Pass, Dubai Internet City Wed 17:00"
+    },
+    {
+      "date": "2026-12-02",
+      "edition": "morning",
+      "key": "dubai-ai-meetup-dec5",
+      "headline": "Radar: Dubai AI Meetup DIFC Sat 5 Dec"
     }
   ]
 }

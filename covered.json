@@ -936,6 +936,12 @@
       "edition": "evening",
       "key": "nvidia-board-huang",
       "headline": "Radar: Huang public Senate hearing Thu 19:00 Dubai"
+    },
+    {
+      "date": "2026-12-02",
+      "edition": "alert",
+      "key": "instagram-ai-label-recommendations",
+      "headline": "Instagram stops recommending unlabelled realistic AI posts"
     }
   ]
 }

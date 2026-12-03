@@ -1,56 +1,65 @@
 {
-  "edition": "Evening Edition",
-  "date": "Wednesday, 2 December 2026",
-  "updated": "2026-12-02T19:15:00+04:00",
-  "headline": "ChatGPT's Dots Agent Arrives on the $20 Plus Plan",
+  "edition": "Morning Edition",
+  "date": "Thursday, 3 December 2026",
+  "updated": "2026-12-03T07:20:00+04:00",
+  "headline": "Google's New Gemini Voice Replies Three Times Faster",
   "bullets": [
     {
-      "t": "OpenAI's Dots agent now included with $20 ChatGPT Plus",
-      "u": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/"
+      "t": "Gemini 4 Live replies 3x faster; Live Translate covers 70+ languages via any headphones",
+      "u": "https://venturebeat.com/technology/google-unveils-gemini-4-live-and-live-translate-undercutting-elevenlabs-and-flagship-openai-voice-models-by-3x"
     },
     {
-      "t": "Google Photos video maker cuts your clips to the beat",
-      "u": "https://www.fonearena.com/blog/497841/android-december-drop-2026-features.html"
+      "t": "Jeff Dean's Discovery Loop raises a $1.2B seed with no product yet",
+      "u": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/"
     },
     {
-      "t": "Gemini in Android Auto now reads and summarises Gmail",
-      "u": "https://9to5google.com/2026/12/02/gemini-android-auto-gmail-email-integration/"
+      "t": "CapCut now edits videos inside ChatGPT, US desktop first",
+      "u": "https://dataconomy.com/2026/12/01/capcut-launches-chatgpt-plugin-for-ai-video-editing-in-the/"
     },
     {
-      "t": "Spotify Wrapped 2026 live, with Audio Twins and trading cards",
-      "u": "https://techcrunch.com/2026/12/02/spotify-wrapped-2026-introduces-audio-twins-artist-trading-cards-and-a-time-machine/"
+      "t": "Higgsfield Genjutsu swaps people and products in finished clips, about $2-16 per 15s",
+      "u": "https://prnewswire.com/news-releases/higgsfield-genjutsu-changes-characters-products-and-outfits-and-transfers-motion-in-finished-videos-without-a-reshoot-302954974.html"
     },
     {
-      "t": "Bad Bunny is Spotify's top global artist for a record fifth year",
-      "u": "https://deadline.com/2026/12/spotify-wrapped-top-artistst-music-streams-2026-1237237902/"
+      "t": "Berkeley test: Claude Code tops AI agents, still fails 4 in 10 hard tasks",
+      "u": "https://bair.berkeley.edu/blog/2026/12/02/fcs2/"
     },
     {
-      "t": "Tencent, Alibaba, ByteDance shift some Nvidia budgets to local chips (report)",
-      "u": "https://www.reuters.com/business/retail-consumer/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-2026-12-02/"
+      "t": "Twitch CEO Dan Clancy is stepping down; no successor named",
+      "u": "https://finance.yahoo.com/media-advertising/articles/twitch-ceo-dan-clancy-stepping-193641689.html"
     },
     {
-      "t": "Huang admitted some chips were diverted to China, lawmaker says",
-      "u": "https://www.malaymail.com/news/world/2026/12/02/nvidias-jensen-huang-admits-some-chips-were-diverted-to-china-says-us-lawmaker/245676"
+      "t": "GTA VI among YouTube's top 10 topics of 2026; LouisAyy grew fastest",
+      "u": "https://www.socialmediatoday.com/news/youtube-reveals-top-trends-of-2026/876084/"
     },
     {
-      "t": "Radar: AWS data and AI keynote, tonight 20:30 Dubai",
-      "u": "https://aws.amazon.com/events/reinvent/livestream/"
+      "t": "National Board of Review names Project Hail Mary best film",
+      "u": "https://deadline.com/2026/12/national-board-of-review-2026-winners-list-1237237806/"
     },
     {
-      "t": "Radar: Huang's public Senate hearing, Thu 19:00 Dubai",
-      "u": "https://justthenews.com/government/congress/senate-banking-committee-schedules-jensen-huang-testimony-december-3"
+      "t": "Huang told lawmakers VP Vance called Nvidia's board for his return",
+      "u": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/"
+    },
+    {
+      "t": "Huang's public Senate hearing today, 19:00 Dubai",
+      "u": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
     }
   ],
   "radar": [
     {
-      "t": "Watch for: AWS data and AI keynote on getting AI agents into real use",
-      "tag": "CONFIRMED",
-      "when": "Wed 20:30 Dubai"
-    },
-    {
-      "t": "Watch for: Jensen Huang's public Senate Banking hearing",
+      "t": "Watch for: Jensen Huang's public Senate Banking hearing on Nvidia chips reaching China",
       "tag": "CONFIRMED",
       "when": "Thu 19:00 Dubai"
+    },
+    {
+      "t": "Watch for: Google's December core update to start shaking up search rankings",
+      "tag": "LIKELY",
+      "when": "Any day in December"
+    },
+    {
+      "t": "Watch for: Gemini 4 Live powering a faster, global Search Live with spoken answers",
+      "tag": "LIKELY",
+      "when": "Coming weeks"
     }
   ],
   "url": "https://claude.ai/artifact/Xa6hy1UNwMXwSHAtHpgYW5"

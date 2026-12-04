@@ -2,144 +2,6 @@
   "note": "Rolling log of stories already given to Rudy (morning, evening, alerts). Keep 7 days. A story listed here may only run again as a one-line UPDATE with a genuinely new fact.",
   "items": [
     {
-      "date": "2026-11-27",
-      "edition": "morning",
-      "key": "sap-10000-job-cuts",
-      "headline": "SAP weighs cutting 10,000 jobs in AI overhaul"
-    },
-    {
-      "date": "2026-11-27",
-      "edition": "morning",
-      "key": "nvidia-sea-server-halt",
-      "headline": "Nvidia halts AI server shipments to four SE Asian countries"
-    },
-    {
-      "date": "2026-11-27",
-      "edition": "morning",
-      "key": "musk-spacex-shares-children",
-      "headline": "Musk doubles pledge: two SpaceX shares per US child"
-    },
-    {
-      "date": "2026-11-27",
-      "edition": "morning",
-      "key": "instagram-edits-copyright-check",
-      "headline": "Instagram Edits adds pre-post copyright check"
-    },
-    {
-      "date": "2026-11-27",
-      "edition": "morning",
-      "key": "tiktok-ai-live-highlights",
-      "headline": "TikTok tests AI clipping of LIVE streams"
-    },
-    {
-      "date": "2026-11-27",
-      "edition": "morning",
-      "key": "apple-pulls-minimax-talkie",
-      "headline": "Apple pulls MiniMax's Talkie app over child safety"
-    },
-    {
-      "date": "2026-11-27",
-      "edition": "morning",
-      "key": "openai-matrix-math-aaronson",
-      "headline": "OpenAI maths claim; Aaronson on hidden lab breakthroughs"
-    },
-    {
-      "date": "2026-11-27",
-      "edition": "morning",
-      "key": "chatgpt-shopping-coupons",
-      "headline": "ChatGPT shopping shows coupon codes"
-    },
-    {
-      "date": "2026-11-27",
-      "edition": "morning",
-      "key": "uae-smart-glasses-privacy-law",
-      "headline": "Filming strangers with smart glasses can break UAE law"
-    },
-    {
-      "date": "2026-11-27",
-      "edition": "morning",
-      "key": "1bf-summit-ai-film-award-2027",
-      "headline": "$1M AI Film Award at 1 Billion Followers Summit, 8-10 Jan"
-    },
-    {
-      "date": "2026-11-27",
-      "edition": "morning",
-      "key": "hexed-thanksgiving-tracking",
-      "headline": "UPDATE: Thanksgiving Eve actuals, Hexed $7.6M, Focker $5.3M, HG $15M"
-    },
-    {
-      "date": "2026-11-27",
-      "edition": "morning",
-      "key": "cliff-booth-fincher-imax",
-      "headline": "UPDATE: Cliff Booth $910K Wednesday from 252 IMAX screens"
-    },
-    {
-      "date": "2026-11-27",
-      "edition": "morning",
-      "key": "salish-netflix-12-games",
-      "headline": "Radar: Salish's 12 Games of Christmas on Netflix Sat"
-    },
-    {
-      "date": "2026-11-27",
-      "edition": "morning",
-      "key": "aws-reinvent-2026",
-      "headline": "Radar: AWS re:Invent 30 Nov-4 Dec"
-    },
-    {
-      "date": "2026-11-27",
-      "edition": "morning",
-      "key": "aitok-launch-dubai-nov30",
-      "headline": "Radar: AITOK launch Downtown Dubai Mon 30 Nov"
-    },
-    {
-      "date": "2026-11-27",
-      "edition": "evening",
-      "key": "swiss-ai-agent-cyberattacks",
-      "headline": "Swiss confirm AI agents broke into critical infrastructure firms"
-    },
-    {
-      "date": "2026-11-27",
-      "edition": "evening",
-      "key": "black-friday-ai-deals-2026",
-      "headline": "Only Google and Adobe have real AI Black Friday deals"
-    },
-    {
-      "date": "2026-11-27",
-      "edition": "evening",
-      "key": "hub-claude-code-dispatcher",
-      "headline": "Hub runs several Claude Code agents at once"
-    },
-    {
-      "date": "2026-11-27",
-      "edition": "evening",
-      "key": "moat-5-dollar-ai-models",
-      "headline": "Moat $5 'unlimited' AI models, fine print"
-    },
-    {
-      "date": "2026-11-27",
-      "edition": "evening",
-      "key": "nvidia-nemotron-35-parse",
-      "headline": "Nvidia releases Nemotron 3.5 Parse document model"
-    },
-    {
-      "date": "2026-11-27",
-      "edition": "evening",
-      "key": "openchat-cloudflare-live-chat",
-      "headline": "OpenChat free live chat on Cloudflare"
-    },
-    {
-      "date": "2026-11-27",
-      "edition": "evening",
-      "key": "uae-mira-ai-assistant",
-      "headline": "UPDATE: FedAI signs up 17 partners"
-    },
-    {
-      "date": "2026-11-27",
-      "edition": "evening",
-      "key": "hexed-thanksgiving-tracking",
-      "headline": "Radar: Thanksgiving weekend box office actuals"
-    },
-    {
       "date": "2026-11-28",
       "edition": "morning",
       "key": "openai-apple-countersuit",
@@ -894,6 +756,60 @@
       "edition": "morning",
       "key": "gdg-dubai-gitex-lead-catcher",
       "headline": "Radar: GDG Dubai AI workshop Sun 6 Dec"
+    },
+    {
+      "date": "2026-12-04",
+      "edition": "evening",
+      "key": "openai-revenue-miss",
+      "headline": "OpenAI misses its own revenue target by about 20%"
+    },
+    {
+      "date": "2026-12-04",
+      "edition": "evening",
+      "key": "anthropic-nasdaq-100",
+      "headline": "Anthropic joins the Nasdaq-100 on 21 December"
+    },
+    {
+      "date": "2026-12-04",
+      "edition": "evening",
+      "key": "dumfries-house-ai-principles",
+      "headline": "Nvidia, Google and Microsoft sign King Charles's AI rules"
+    },
+    {
+      "date": "2026-12-04",
+      "edition": "evening",
+      "key": "tiktok-shop-bfcm-2026",
+      "headline": "TikTok says creators drove $1B+ in Black Friday sales"
+    },
+    {
+      "date": "2026-12-04",
+      "edition": "evening",
+      "key": "linkedin-synthetic-survey",
+      "headline": "LinkedIn's startup survey asked no real people"
+    },
+    {
+      "date": "2026-12-04",
+      "edition": "evening",
+      "key": "nvidia-board-huang",
+      "headline": "UPDATE: Nvidia reportedly delays quarterly filing again; shares -7%"
+    },
+    {
+      "date": "2026-12-04",
+      "edition": "evening",
+      "key": "uae-rain-dec5",
+      "headline": "Radar: UAE rain Saturday, lows near 12C"
+    },
+    {
+      "date": "2026-12-04",
+      "edition": "evening",
+      "key": "anthropic-nasdaq-100",
+      "headline": "Radar: Anthropic lock-up expiry 15 Dec"
+    },
+    {
+      "date": "2026-12-04",
+      "edition": "evening",
+      "key": "openai-revenue-miss",
+      "headline": "Radar: OpenAI response to revenue report"
     }
   ]
 }

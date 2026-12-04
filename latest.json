@@ -1,70 +1,53 @@
 {
-  "edition": "Morning Edition",
+  "edition": "Evening Edition",
   "date": "Friday, 4 December 2026",
-  "updated": "2026-12-04T07:01:34+04:00",
-  "headline": "Huang Admits Nvidia Chips Were Smuggled Into China",
+  "updated": "2026-12-04T19:07:20+04:00",
+  "headline": "OpenAI Misses Its Own Revenue Target by About 20%",
   "bullets": [
     {
-      "t": "Huang tells Senate Nvidia chips were smuggled into China; Warren accuses him of lying",
-      "u": "https://www.cbsnews.com/news/nvidia-jensen-huang-senate-hearing-takeaways/"
+      "t": "WSJ: OpenAI is ~20% below its own Q4 revenue target, flat at ~$50B a year",
+      "u": "https://aol.com/articles/openai-revenue-worries-rattle-ai-132809000.html"
     },
     {
-      "t": "YouTube is paying $415M for exclusive Oscars rights, 2029 to 2033",
-      "u": "https://www.hollywoodreporter.com/business/business-news/youtube-oscars-deal-revealed-film-academy-1236768855/"
+      "t": "Anthropic joins the Nasdaq-100 on 21 Dec, a month after its IPO",
+      "u": "https://en.oninvest.com/article/top-stories-this-morning-anthropic-to-join-the-nasdaq-100-openai-falls-short-of-revenue-target"
     },
     {
-      "t": "DeepSeek will stop freely releasing its most dangerous-level models",
-      "u": "https://www.investing.com/news/economy-news/chinas-deepseek-sets-limits-on-opensource-models-as-global-ai-safety-fears-mount-5064966"
+      "t": "Nvidia, Google and Microsoft sign King Charles's 10 AI principles; nothing enforces them",
+      "u": "https://www.aiaffairs.com/government/tech-firms-dumfries-house-ai-principles/"
     },
     {
-      "t": "Google Flow retires Veo 3.1 Fast and Quality Saturday: export your clips",
-      "u": "https://kenerateai.com/blogs/google-flow-veo-3-1-retirement"
+      "t": "TikTok: 2.5M creators drove $1B+ in Black Friday sales (TikTok's own numbers)",
+      "u": "https://www.socialmediatoday.com/news/tiktok-shop-drove-more-than-1b-in-early-holiday-sales-in-the-us/876379/"
     },
     {
-      "t": "EU finds Meta failed to stop deepfake scam ads; fine of up to 6% possible",
-      "u": "https://www.aiaffairs.com/government/eu-meta-preliminary-dsa-finding-scam-ads/"
+      "t": "LinkedIn's startup report surveyed 7,088 AI personas, not people",
+      "u": "https://www.socialmediatoday.com/news/linkedin-report-sourced-from-ai-generated-personas/876362/"
     },
     {
-      "t": "Dune: Part Three first reactions are split; reviews land 9 Dec",
-      "u": "https://uk.news.yahoo.com/dune-part-three-first-reactions-053131279.html"
+      "t": "Nvidia reportedly delays its quarterly filing again; shares fell 7%",
+      "u": "https://aol.com/articles/openai-revenue-worries-rattle-ai-132809000.html"
     },
     {
-      "t": "Kick sets watch-time records as GTA VI becomes its No. 2 category",
-      "u": "https://win.gg/kick-viewership-records-november-2026/"
-    },
-    {
-      "t": "Beast Games: World Champions, 196 nations and $5M, starts 16 Dec on Prime",
-      "u": "https://www.thewrap.com/creative-content/tv-shows/mr-beast-games-world-champions-season-3-trailer-prime-video/"
-    },
-    {
-      "t": "Dubai Shopping Festival starts today, drone shows 20:00 and 22:00",
-      "u": "https://gulfnews.com/uae/dubai/dubai-shopping-festival-kicks-off-today-45-days-of-deals-drone-shows-and-events-1.500770782"
-    },
-    {
-      "t": "Critics Choice nominations tonight 21:00 Dubai; Golden Globes Monday",
-      "u": "https://www.showbizjunkies.com/movies/2027-critics-choice-awards-below-the-line-shortlists/"
+      "t": "Rain expected across the UAE Saturday, lows near 12°C",
+      "u": "https://www.khaleejtimes.com/uae/uae-weather-december-5-2026-rain"
     }
   ],
   "radar": [
     {
-      "t": "Watch for: Critics Choice Awards nominations, the first big awards list of the season",
-      "tag": "CONFIRMED",
-      "when": "Fri 21:00 Dubai"
-    },
-    {
-      "t": "Watch for: Golden Globe nominations, first under the AI-performance ban",
-      "tag": "CONFIRMED",
-      "when": "Mon 17:00 Dubai"
-    },
-    {
-      "t": "Watch for: Violent Night 2 opening weekend ($10-12M projected) vs Hunger Games",
+      "t": "Watch for: rain across the UAE Saturday, lows near 12°C; plan outdoor shoots around it",
       "tag": "LIKELY",
-      "when": "Sun night-Mon Dubai"
+      "when": "Sat 5 Dec"
     },
     {
-      "t": "Watch for: first Spider-Man: Beyond the Spider-Verse trailer, reported for 7 Dec",
-      "tag": "LIKELY",
-      "when": "Mon 7 Dec"
+      "t": "Watch for: up to 303M Anthropic shares that early holders can sell from 15 Dec",
+      "tag": "CONFIRMED",
+      "when": "Tue 15 Dec"
+    },
+    {
+      "t": "Watch for: whether OpenAI answers the revenue report or rushes out a product",
+      "tag": "RUMOUR",
+      "when": ""
     }
   ],
   "url": "https://claude.ai/artifact/Xa6hy1UNwMXwSHAtHpgYW5"

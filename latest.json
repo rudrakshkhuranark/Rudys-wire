@@ -1,65 +1,70 @@
 {
   "edition": "Morning Edition",
-  "date": "Thursday, 3 December 2026",
-  "updated": "2026-12-03T07:20:00+04:00",
-  "headline": "Google's New Gemini Voice Replies Three Times Faster",
+  "date": "Friday, 4 December 2026",
+  "updated": "2026-12-04T07:01:34+04:00",
+  "headline": "Huang Admits Nvidia Chips Were Smuggled Into China",
   "bullets": [
     {
-      "t": "Gemini 4 Live replies 3x faster; Live Translate covers 70+ languages via any headphones",
-      "u": "https://venturebeat.com/technology/google-unveils-gemini-4-live-and-live-translate-undercutting-elevenlabs-and-flagship-openai-voice-models-by-3x"
+      "t": "Huang tells Senate Nvidia chips were smuggled into China; Warren accuses him of lying",
+      "u": "https://www.cbsnews.com/news/nvidia-jensen-huang-senate-hearing-takeaways/"
     },
     {
-      "t": "Jeff Dean's Discovery Loop raises a $1.2B seed with no product yet",
-      "u": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/"
+      "t": "YouTube is paying $415M for exclusive Oscars rights, 2029 to 2033",
+      "u": "https://www.hollywoodreporter.com/business/business-news/youtube-oscars-deal-revealed-film-academy-1236768855/"
     },
     {
-      "t": "CapCut now edits videos inside ChatGPT, US desktop first",
-      "u": "https://dataconomy.com/2026/12/01/capcut-launches-chatgpt-plugin-for-ai-video-editing-in-the/"
+      "t": "DeepSeek will stop freely releasing its most dangerous-level models",
+      "u": "https://www.investing.com/news/economy-news/chinas-deepseek-sets-limits-on-opensource-models-as-global-ai-safety-fears-mount-5064966"
     },
     {
-      "t": "Higgsfield Genjutsu swaps people and products in finished clips, about $2-16 per 15s",
-      "u": "https://prnewswire.com/news-releases/higgsfield-genjutsu-changes-characters-products-and-outfits-and-transfers-motion-in-finished-videos-without-a-reshoot-302954974.html"
+      "t": "Google Flow retires Veo 3.1 Fast and Quality Saturday: export your clips",
+      "u": "https://kenerateai.com/blogs/google-flow-veo-3-1-retirement"
     },
     {
-      "t": "Berkeley test: Claude Code tops AI agents, still fails 4 in 10 hard tasks",
-      "u": "https://bair.berkeley.edu/blog/2026/12/02/fcs2/"
+      "t": "EU finds Meta failed to stop deepfake scam ads; fine of up to 6% possible",
+      "u": "https://www.aiaffairs.com/government/eu-meta-preliminary-dsa-finding-scam-ads/"
     },
     {
-      "t": "Twitch CEO Dan Clancy is stepping down; no successor named",
-      "u": "https://finance.yahoo.com/media-advertising/articles/twitch-ceo-dan-clancy-stepping-193641689.html"
+      "t": "Dune: Part Three first reactions are split; reviews land 9 Dec",
+      "u": "https://uk.news.yahoo.com/dune-part-three-first-reactions-053131279.html"
     },
     {
-      "t": "GTA VI among YouTube's top 10 topics of 2026; LouisAyy grew fastest",
-      "u": "https://www.socialmediatoday.com/news/youtube-reveals-top-trends-of-2026/876084/"
+      "t": "Kick sets watch-time records as GTA VI becomes its No. 2 category",
+      "u": "https://win.gg/kick-viewership-records-november-2026/"
     },
     {
-      "t": "National Board of Review names Project Hail Mary best film",
-      "u": "https://deadline.com/2026/12/national-board-of-review-2026-winners-list-1237237806/"
+      "t": "Beast Games: World Champions, 196 nations and $5M, starts 16 Dec on Prime",
+      "u": "https://www.thewrap.com/creative-content/tv-shows/mr-beast-games-world-champions-season-3-trailer-prime-video/"
     },
     {
-      "t": "Huang told lawmakers VP Vance called Nvidia's board for his return",
-      "u": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/"
+      "t": "Dubai Shopping Festival starts today, drone shows 20:00 and 22:00",
+      "u": "https://gulfnews.com/uae/dubai/dubai-shopping-festival-kicks-off-today-45-days-of-deals-drone-shows-and-events-1.500770782"
     },
     {
-      "t": "Huang's public Senate hearing today, 19:00 Dubai",
-      "u": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
+      "t": "Critics Choice nominations tonight 21:00 Dubai; Golden Globes Monday",
+      "u": "https://www.showbizjunkies.com/movies/2027-critics-choice-awards-below-the-line-shortlists/"
     }
   ],
   "radar": [
     {
-      "t": "Watch for: Jensen Huang's public Senate Banking hearing on Nvidia chips reaching China",
+      "t": "Watch for: Critics Choice Awards nominations, the first big awards list of the season",
       "tag": "CONFIRMED",
-      "when": "Thu 19:00 Dubai"
+      "when": "Fri 21:00 Dubai"
     },
     {
-      "t": "Watch for: Google's December core update to start shaking up search rankings",
-      "tag": "LIKELY",
-      "when": "Any day in December"
+      "t": "Watch for: Golden Globe nominations, first under the AI-performance ban",
+      "tag": "CONFIRMED",
+      "when": "Mon 17:00 Dubai"
     },
     {
-      "t": "Watch for: Gemini 4 Live powering a faster, global Search Live with spoken answers",
+      "t": "Watch for: Violent Night 2 opening weekend ($10-12M projected) vs Hunger Games",
       "tag": "LIKELY",
-      "when": "Coming weeks"
+      "when": "Sun night-Mon Dubai"
+    },
+    {
+      "t": "Watch for: first Spider-Man: Beyond the Spider-Verse trailer, reported for 7 Dec",
+      "tag": "LIKELY",
+      "when": "Mon 7 Dec"
     }
   ],
   "url": "https://claude.ai/artifact/Xa6hy1UNwMXwSHAtHpgYW5"

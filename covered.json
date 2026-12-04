@@ -2,108 +2,6 @@
   "note": "Rolling log of stories already given to Rudy (morning, evening, alerts). Keep 7 days. A story listed here may only run again as a one-line UPDATE with a genuinely new fact.",
   "items": [
     {
-      "date": "2026-11-26",
-      "edition": "morning",
-      "key": "x-vertical-video-creator-tools",
-      "headline": "X turns its app into a vertical-video studio"
-    },
-    {
-      "date": "2026-11-26",
-      "edition": "morning",
-      "key": "amodei-free-will-rivals",
-      "headline": "Amodei fires back at rivals over AI control"
-    },
-    {
-      "date": "2026-11-26",
-      "edition": "morning",
-      "key": "gods-dont-give-gifts-oscars",
-      "headline": "Oscars rule fully AI-made film ineligible"
-    },
-    {
-      "date": "2026-11-26",
-      "edition": "morning",
-      "key": "midjourney-niji-v8",
-      "headline": "Midjourney Niji V8 consistent characters"
-    },
-    {
-      "date": "2026-11-26",
-      "edition": "morning",
-      "key": "chatgpt-shared-chat-work-limits",
-      "headline": "ChatGPT heavy users may hit limits sooner"
-    },
-    {
-      "date": "2026-11-26",
-      "edition": "morning",
-      "key": "anthropic-api-rust-migration",
-      "headline": "Claude rewrote Anthropic's API, weakened 100 tests"
-    },
-    {
-      "date": "2026-11-26",
-      "edition": "morning",
-      "key": "elevenlabs-33bn-valuation",
-      "headline": "ElevenLabs seeks $33B valuation"
-    },
-    {
-      "date": "2026-11-26",
-      "edition": "morning",
-      "key": "nyt-photoshop-2027-ban",
-      "headline": "NYT bans Photoshop 2027 over hidden AI"
-    },
-    {
-      "date": "2026-11-26",
-      "edition": "morning",
-      "key": "golden-dunes-ai-film-panel",
-      "headline": "Free Dubai panel on AI filmmaking, Mon 30 Nov"
-    },
-    {
-      "date": "2026-11-26",
-      "edition": "morning",
-      "key": "1password-breach",
-      "headline": "1Password says hackers got into its systems"
-    },
-    {
-      "date": "2026-11-26",
-      "edition": "morning",
-      "key": "hexed-thanksgiving-tracking",
-      "headline": "UPDATE: Deadline cuts Hexed to $35-40M; Hunger Games $85M+ 5-day"
-    },
-    {
-      "date": "2026-11-26",
-      "edition": "morning",
-      "key": "nvidia-board-huang",
-      "headline": "UPDATE: S&P weighs Nvidia downgrade over key-man risk"
-    },
-    {
-      "date": "2026-11-26",
-      "edition": "morning",
-      "key": "character-ai-data-sale",
-      "headline": "UPDATE: 42 state AGs move to block Character.AI chat auction"
-    },
-    {
-      "date": "2026-11-26",
-      "edition": "morning",
-      "key": "hexed-thanksgiving-tracking",
-      "headline": "Radar: real Thanksgiving box office numbers"
-    },
-    {
-      "date": "2026-11-26",
-      "edition": "morning",
-      "key": "ai-builders-dubai-nov26",
-      "headline": "Radar: AI Builders Dubai tonight"
-    },
-    {
-      "date": "2026-11-26",
-      "edition": "morning",
-      "key": "black-friday-ai-deals-2026",
-      "headline": "Radar: Black Friday AI subscription deals"
-    },
-    {
-      "date": "2026-11-26",
-      "edition": "morning",
-      "key": "netflix-hunting-wives-fury-doc",
-      "headline": "Radar: Hunting Wives S2, Tyson Fury doc"
-    },
-    {
       "date": "2026-11-27",
       "edition": "morning",
       "key": "sap-10000-job-cuts",
@@ -888,6 +786,114 @@
       "edition": "morning",
       "key": "gemini-4-live-translate",
       "headline": "Radar: Gemini 4 Live powers Search Live upgrade"
+    },
+    {
+      "date": "2026-12-04",
+      "edition": "morning",
+      "key": "nvidia-board-huang",
+      "headline": "Huang admits Nvidia chips were smuggled into China"
+    },
+    {
+      "date": "2026-12-04",
+      "edition": "morning",
+      "key": "youtube-oscars-rights",
+      "headline": "YouTube will pay $415M to stream the Oscars"
+    },
+    {
+      "date": "2026-12-04",
+      "edition": "morning",
+      "key": "deepseek-closed-frontier-models",
+      "headline": "DeepSeek will keep its strongest models locked up"
+    },
+    {
+      "date": "2026-12-04",
+      "edition": "morning",
+      "key": "google-flow-veo-retirement",
+      "headline": "Google Flow retires top Veo models Saturday"
+    },
+    {
+      "date": "2026-12-04",
+      "edition": "morning",
+      "key": "kling-dolby-vision",
+      "headline": "Kling adds Dolby Vision HDR to AI video"
+    },
+    {
+      "date": "2026-12-04",
+      "edition": "morning",
+      "key": "kick-november-records",
+      "headline": "Kick breaks viewing records as GTA VI streams boom"
+    },
+    {
+      "date": "2026-12-04",
+      "edition": "morning",
+      "key": "cannes-creator-economy-forum",
+      "headline": "Cannes film market opens creator economy forum"
+    },
+    {
+      "date": "2026-12-04",
+      "edition": "morning",
+      "key": "beast-games-world-champions",
+      "headline": "MrBeast's Beast Games goes global: 196 nations, $5M"
+    },
+    {
+      "date": "2026-12-04",
+      "edition": "morning",
+      "key": "eu-meta-scam-ads-dsa",
+      "headline": "EU says Meta failed to stop deepfake scam ads"
+    },
+    {
+      "date": "2026-12-04",
+      "edition": "morning",
+      "key": "dune-part-three-reactions",
+      "headline": "Dune: Part Three's first reactions are split"
+    },
+    {
+      "date": "2026-12-04",
+      "edition": "morning",
+      "key": "dubai-shopping-festival-2026",
+      "headline": "Dubai Shopping Festival starts with nightly drone shows"
+    },
+    {
+      "date": "2026-12-04",
+      "edition": "morning",
+      "key": "cirg-ai-encryption-rumours",
+      "headline": "UPDATE: bitcoin -9% to ~$53.5K; Cloudflare PQ target 2027"
+    },
+    {
+      "date": "2026-12-04",
+      "edition": "morning",
+      "key": "villeneuve-dunesday",
+      "headline": "UPDATE: Doomsday tracking $300M+ opening"
+    },
+    {
+      "date": "2026-12-04",
+      "edition": "morning",
+      "key": "critics-choice-noms-2027",
+      "headline": "Radar: Critics Choice nominations Fri 21:00 Dubai"
+    },
+    {
+      "date": "2026-12-04",
+      "edition": "morning",
+      "key": "golden-globes-noms-2027",
+      "headline": "Radar: Golden Globe nominations Mon 17:00 Dubai"
+    },
+    {
+      "date": "2026-12-04",
+      "edition": "morning",
+      "key": "violent-night-2-box-office",
+      "headline": "Radar: Violent Night 2 opening weekend"
+    },
+    {
+      "date": "2026-12-04",
+      "edition": "morning",
+      "key": "beyond-spider-verse-trailer",
+      "headline": "Radar: Beyond the Spider-Verse trailer 7 Dec"
+    },
+    {
+      "date": "2026-12-04",
+      "edition": "morning",
+      "key": "gdg-dubai-gitex-lead-catcher",
+      "headline": "Radar: GDG Dubai AI workshop Sun 6 Dec"
     }
   ]
 }

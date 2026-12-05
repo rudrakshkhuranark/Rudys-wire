@@ -810,6 +810,96 @@
       "edition": "evening",
       "key": "openai-revenue-miss",
       "headline": "Radar: OpenAI response to revenue report"
+    },
+    {
+      "date": "2026-12-05",
+      "edition": "morning",
+      "key": "youtube-ai-music-demonetize",
+      "headline": "YouTube stops paying for fully AI-made music"
+    },
+    {
+      "date": "2026-12-05",
+      "edition": "morning",
+      "key": "critics-choice-noms-2027",
+      "headline": "The Odyssey sets a Critics Choice record: 19 nominations"
+    },
+    {
+      "date": "2026-12-05",
+      "edition": "morning",
+      "key": "google-pillowfort",
+      "headline": "Google's Pillowfort turns a sentence into a playable game"
+    },
+    {
+      "date": "2026-12-05",
+      "edition": "morning",
+      "key": "magicpath-juice-1",
+      "headline": "Juice-1: an AI designer your coding assistant can call"
+    },
+    {
+      "date": "2026-12-05",
+      "edition": "morning",
+      "key": "claude-web-redesign",
+      "headline": "Claude tests a new look on the web"
+    },
+    {
+      "date": "2026-12-05",
+      "edition": "morning",
+      "key": "fake-mcp-servers-crypto",
+      "headline": "Fake MCP tools on GitHub steal crypto"
+    },
+    {
+      "date": "2026-12-05",
+      "edition": "morning",
+      "key": "tiktok-year-in-review-2026",
+      "headline": "TikTok: 94% of 2026's hit songs went viral there first"
+    },
+    {
+      "date": "2026-12-05",
+      "edition": "morning",
+      "key": "gptzero-linkedin-ai-posts",
+      "headline": "42% of LinkedIn posts fully AI-written, detector says"
+    },
+    {
+      "date": "2026-12-05",
+      "edition": "morning",
+      "key": "cognition-78bn-raise",
+      "headline": "Devin maker Cognition triples its value to $78B"
+    },
+    {
+      "date": "2026-12-05",
+      "edition": "morning",
+      "key": "violent-night-2-box-office",
+      "headline": "Violent Night 2 stumbles; Hunger Games nears half a billion"
+    },
+    {
+      "date": "2026-12-05",
+      "edition": "morning",
+      "key": "openai-revenue-miss",
+      "headline": "UPDATE: Brockman memo makes revenue the North Star"
+    },
+    {
+      "date": "2026-12-05",
+      "edition": "morning",
+      "key": "nvidia-board-huang",
+      "headline": "UPDATE: CNBC: Nvidia A800 chips trained AI for satellites used by Iran"
+    },
+    {
+      "date": "2026-12-05",
+      "edition": "morning",
+      "key": "violent-night-2-box-office",
+      "headline": "Radar: Violent Night 2 opening, Hunger Games $500M WW"
+    },
+    {
+      "date": "2026-12-05",
+      "edition": "morning",
+      "key": "abu-dhabi-gp-2026",
+      "headline": "Radar: Abu Dhabi Grand Prix and Yasalam Sun 6 Dec"
+    },
+    {
+      "date": "2026-12-05",
+      "edition": "morning",
+      "key": "claude-web-redesign",
+      "headline": "Radar: Claude web redesign wider rollout"
     }
   ]
 }

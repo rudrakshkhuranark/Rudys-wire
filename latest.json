@@ -1,51 +1,63 @@
 {
-  "edition": "Evening Edition",
-  "date": "Friday, 4 December 2026",
-  "updated": "2026-12-04T19:07:20+04:00",
-  "headline": "OpenAI Misses Its Own Revenue Target by About 20%",
+  "edition": "Morning Edition",
+  "date": "Saturday, 5 December 2026",
+  "updated": "2026-12-05T07:35:00+04:00",
+  "headline": "YouTube Stops Paying for Fully AI-Made Music",
   "bullets": [
     {
-      "t": "WSJ: OpenAI is ~20% below its own Q4 revenue target, flat at ~$50B a year",
-      "u": "https://aol.com/articles/openai-revenue-worries-rattle-ai-132809000.html"
+      "t": "YouTube cuts fully AI-made songs out of subscription payouts and adds AI labels",
+      "u": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/"
     },
     {
-      "t": "Anthropic joins the Nasdaq-100 on 21 Dec, a month after its IPO",
-      "u": "https://en.oninvest.com/article/top-stories-this-morning-anthropic-to-join-the-nasdaq-100-openai-falls-short-of-revenue-target"
+      "t": "The Odyssey sets a Critics Choice record with 19 nominations",
+      "u": "https://nextbestpicture.com/reactions-to-the-2026-critics-choice-award-nominations/"
     },
     {
-      "t": "Nvidia, Google and Microsoft sign King Charles's 10 AI principles; nothing enforces them",
-      "u": "https://www.aiaffairs.com/government/tech-firms-dumfries-house-ai-principles/"
+      "t": "Google's Pillowfort builds games from a sentence; UAE on the waitlist",
+      "u": "https://siliconangle.com/2026/12/03/google-launches-pillowfort-a-browser-based-ai-canvas-for-building-2d-and-3d-games/"
     },
     {
-      "t": "TikTok: 2.5M creators drove $1B+ in Black Friday sales (TikTok's own numbers)",
-      "u": "https://www.socialmediatoday.com/news/tiktok-shop-drove-more-than-1b-in-early-holiday-sales-in-the-us/876379/"
+      "t": "Juice-1 design model plugs into Claude; $0.64-$2.21 per page",
+      "u": "https://theindependentai.com/news/2026-12-05"
     },
     {
-      "t": "LinkedIn's startup report surveyed 7,088 AI personas, not people",
-      "u": "https://www.socialmediatoday.com/news/linkedin-report-sourced-from-ai-generated-personas/876362/"
+      "t": "Claude tests a new web sidebar with chat sections",
+      "u": "https://www.testingcatalog.com/anthropic-rolling-out-a-new-look-for-claude-on-the-web/"
     },
     {
-      "t": "Nvidia reportedly delays its quarterly filing again; shares fell 7%",
-      "u": "https://aol.com/articles/openai-revenue-worries-rattle-ai-132809000.html"
+      "t": "Fake MCP add-ons on GitHub steal crypto via coding agents",
+      "u": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html"
     },
     {
-      "t": "Rain expected across the UAE Saturday, lows near 12°C",
-      "u": "https://www.khaleejtimes.com/uae/uae-weather-december-5-2026-rain"
+      "t": "TikTok: 94% of 2026 hit songs went viral there first",
+      "u": "https://tubefilter.com/2026/12/04/tiktok-just-revealed-the-songs-artists-and-videos-that-defined-its-platform-in-2026"
+    },
+    {
+      "t": "Devin maker Cognition raises $3B at a $78B valuation",
+      "u": "https://theinformation.com/briefings/cognition-raises-3-billion-78-billion-valuation"
+    },
+    {
+      "t": "Violent Night 2 stumbles with $950K previews",
+      "u": "https://variety.com/2026/film/box-office/box-office-violent-night-2-previews-1236964867/"
+    },
+    {
+      "t": "OpenAI memo: revenue is now the North Star",
+      "u": "https://gizmodo.com/openai-has-a-new-north-star-and-its-not-more-users-2000849290"
     }
   ],
   "radar": [
     {
-      "t": "Watch for: rain across the UAE Saturday, lows near 12°C; plan outdoor shoots around it",
+      "t": "Watch for: Violent Night 2's real opening and Hunger Games passing $500M worldwide",
       "tag": "LIKELY",
-      "when": "Sat 5 Dec"
+      "when": "Sun ~21:00 Dubai"
     },
     {
-      "t": "Watch for: up to 303M Anthropic shares that early holders can sell from 15 Dec",
+      "t": "Watch for: Abu Dhabi Grand Prix and Yasalam concerts (Lewis Capaldi, Jennifer Lopez)",
       "tag": "CONFIRMED",
-      "when": "Tue 15 Dec"
+      "when": "Sun 6 Dec"
     },
     {
-      "t": "Watch for: whether OpenAI answers the revenue report or rushes out a product",
+      "t": "Watch for: Claude's redesigned web sidebar reaching more users",
       "tag": "RUMOUR",
       "when": ""
     }

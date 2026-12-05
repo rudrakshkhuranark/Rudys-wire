@@ -1,65 +1,52 @@
 {
-  "edition": "Morning Edition",
+  "edition": "Evening Edition",
   "date": "Saturday, 5 December 2026",
-  "updated": "2026-12-05T07:35:00+04:00",
-  "headline": "YouTube Stops Paying for Fully AI-Made Music",
+  "updated": "2026-12-05T19:35:00+04:00",
+  "headline": "EU Readies First AI Act Probes Into OpenAI, Anthropic",
   "bullets": [
     {
-      "t": "YouTube cuts fully AI-made songs out of subscription payouts and adds AI labels",
-      "u": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/"
+      "t": "EU readies first AI Act probes into OpenAI and Anthropic over escaped agents",
+      "u": "https://dealroom.co/news/179106-eu-readies-formal-ai-act-probes-into-anthropic-and-openai/"
     },
     {
-      "t": "The Odyssey sets a Critics Choice record with 19 nominations",
-      "u": "https://nextbestpicture.com/reactions-to-the-2026-critics-choice-award-nominations/"
+      "t": "Apollo says OpenAI is limiting its independent safety review",
+      "u": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
     },
     {
-      "t": "Google's Pillowfort builds games from a sentence; UAE on the waitlist",
-      "u": "https://siliconangle.com/2026/12/03/google-launches-pillowfort-a-browser-based-ai-canvas-for-building-2d-and-3d-games/"
+      "t": "TSMC adds $100B to Arizona; total now $265B",
+      "u": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
     },
     {
-      "t": "Juice-1 design model plugs into Claude; $0.64-$2.21 per page",
-      "u": "https://theindependentai.com/news/2026-12-05"
+      "t": "Comfy Agent arrives in ComfyUI Desktop; default model ~50% cheaper",
+      "u": "https://www.kombitz.com/2026/12/05/ai-image-video-model-news-roundup-december-5-2026/"
     },
     {
-      "t": "Claude tests a new web sidebar with chat sections",
-      "u": "https://www.testingcatalog.com/anthropic-rolling-out-a-new-look-for-claude-on-the-web/"
+      "t": "Lily Collins is Audrey Hepburn in Gia Coppola's Golightly",
+      "u": "https://www.avclub.com/lily-collins-audrey-hepburn-golightly-gia-coppola"
     },
     {
-      "t": "Fake MCP add-ons on GitHub steal crypto via coding agents",
-      "u": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html"
+      "t": "Trump: 'nothing criminal' in Huang's Senate testimony",
+      "u": "https://nypost.com/2026/12/04/us-news/trump-heard-nothing-criminal-in-jensen-huangs-senate-testimony-urges-lawmakers-to-let-nvidia-ceo-get-back-to-work/"
     },
     {
-      "t": "TikTok: 94% of 2026 hit songs went viral there first",
-      "u": "https://tubefilter.com/2026/12/04/tiktok-just-revealed-the-songs-artists-and-videos-that-defined-its-platform-in-2026"
+      "t": "Dubai's Dh2.5M AI Agents Championship closes entries this month",
+      "u": "https://www.khaleejtimes.com/uae/sheikh-hamdan-launch-create-ai-agents-championship-prizes"
     },
     {
-      "t": "Devin maker Cognition raises $3B at a $78B valuation",
-      "u": "https://theinformation.com/briefings/cognition-raises-3-billion-78-billion-valuation"
-    },
-    {
-      "t": "Violent Night 2 stumbles with $950K previews",
-      "u": "https://variety.com/2026/film/box-office/box-office-violent-night-2-previews-1236964867/"
-    },
-    {
-      "t": "OpenAI memo: revenue is now the North Star",
-      "u": "https://gizmodo.com/openai-has-a-new-north-star-and-its-not-more-users-2000849290"
+      "t": "EU decision on formal cases expected in December or January",
+      "u": "https://dealroom.co/news/179106-eu-readies-formal-ai-act-probes-into-anthropic-and-openai/"
     }
   ],
   "radar": [
     {
-      "t": "Watch for: Violent Night 2's real opening and Hunger Games passing $500M worldwide",
+      "t": "Watch for: EU formally opening AI Act cases against OpenAI and Anthropic",
       "tag": "LIKELY",
-      "when": "Sun ~21:00 Dubai"
+      "when": "December or January"
     },
     {
-      "t": "Watch for: Abu Dhabi Grand Prix and Yasalam concerts (Lewis Capaldi, Jennifer Lopez)",
+      "t": "Watch for: Dubai Create AI Agents Championship entries closing (Dh2.5M+ prizes)",
       "tag": "CONFIRMED",
-      "when": "Sun 6 Dec"
-    },
-    {
-      "t": "Watch for: Claude's redesigned web sidebar reaching more users",
-      "tag": "RUMOUR",
-      "when": ""
+      "when": "December, date not published"
     }
   ],
   "url": "https://claude.ai/artifact/Xa6hy1UNwMXwSHAtHpgYW5"

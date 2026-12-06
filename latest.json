@@ -1,52 +1,65 @@
 {
-  "edition": "Evening Edition",
-  "date": "Saturday, 5 December 2026",
-  "updated": "2026-12-05T19:35:00+04:00",
-  "headline": "EU Readies First AI Act Probes Into OpenAI, Anthropic",
+  "edition": "Morning Edition",
+  "date": "Sunday, 6 December 2026",
+  "updated": "2026-12-06T07:15:00+04:00",
+  "headline": "AI Labs Say Their Models Found Holes in Web Encryption",
   "bullets": [
     {
-      "t": "EU readies first AI Act probes into OpenAI and Anthropic over escaped agents",
-      "u": "https://dealroom.co/news/179106-eu-readies-formal-ai-act-probes-into-anthropic-and-openai/"
+      "t": "Anthropic and OpenAI say their AI found holes in web encryption; both upgrade by mid-2027",
+      "u": "https://fortune.com/2026/12/05/anthropic-openai-post-quantum-cryptography-security-2027-nsa-cryptographic-research/"
     },
     {
-      "t": "Apollo says OpenAI is limiting its independent safety review",
-      "u": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
+      "t": "Chinese labs reportedly switch to copying Google's Gemini 4",
+      "u": "https://www.theinformation.com/articles/googles-gemini-becomes-hottest-distillation-target-china-rivals-crack"
     },
     {
-      "t": "TSMC adds $100B to Arizona; total now $265B",
-      "u": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
+      "t": "Amazon pulls most AI chatbot toys after safety tests",
+      "u": "https://www.nbcnews.com/tech/tech-news/amazon-tightens-ai-toy-rules-nbc-news-tests-rcna612342"
     },
     {
-      "t": "Comfy Agent arrives in ComfyUI Desktop; default model ~50% cheaper",
-      "u": "https://www.kombitz.com/2026/12/05/ai-image-video-model-news-roundup-december-5-2026/"
+      "t": "Alibaba's free Qwen4 model runs on a 24 GB machine",
+      "u": "https://huggingface.co/blog/qwen4"
     },
     {
-      "t": "Lily Collins is Audrey Hepburn in Gia Coppola's Golightly",
-      "u": "https://www.avclub.com/lily-collins-audrey-hepburn-golightly-gia-coppola"
+      "t": "Appeals court revives news sites' copyright case against OpenAI",
+      "u": "https://www.courthousenews.com/news-outlets-score-win-in-openai-copyright-fight"
     },
     {
-      "t": "Trump: 'nothing criminal' in Huang's Senate testimony",
-      "u": "https://nypost.com/2026/12/04/us-news/trump-heard-nothing-criminal-in-jensen-huangs-senate-testimony-urges-lawmakers-to-let-nvidia-ceo-get-back-to-work/"
+      "t": "New US law: data centres must pay for their own power",
+      "u": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-signs-bipartisan-american-affordability-and-jobs-act-into-law/"
     },
     {
-      "t": "Dubai's Dh2.5M AI Agents Championship closes entries this month",
-      "u": "https://www.khaleejtimes.com/uae/sheikh-hamdan-launch-create-ai-agents-championship-prizes"
+      "t": "Doomsday's first 16 minutes thrill early fans; out 18 December",
+      "u": "https://www.yahoo.com/entertainment/movies/trailers/articles/worth-wait-avengers-doomsday-first-174518557.html"
     },
     {
-      "t": "EU decision on formal cases expected in December or January",
-      "u": "https://dealroom.co/news/179106-eu-readies-formal-ai-act-probes-into-anthropic-and-openai/"
+      "t": "DoorDash says hackers used AI tools to break in",
+      "u": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/"
+    },
+    {
+      "t": "Snap's $2,195 Specs AR glasses reach first buyers",
+      "u": "https://www.socialmediatoday.com/news/snap-confirms-initial-shipments-of-specs-glasses/876378/"
+    },
+    {
+      "t": "Radar: Nothing unveils its screenless AI gadget Tuesday",
+      "u": "https://www.androidauthority.com/nothing-ai-hardware-december-8-teaser-3737727/"
     }
   ],
   "radar": [
     {
-      "t": "Watch for: EU formally opening AI Act cases against OpenAI and Anthropic",
-      "tag": "LIKELY",
-      "when": "December or January"
+      "t": "Watch for: Nothing's first screenless AI gadget unveiled Tuesday",
+      "tag": "CONFIRMED",
+      "when": "Tue 8 Dec"
     },
     {
-      "t": "Watch for: Dubai Create AI Agents Championship entries closing (Dh2.5M+ prizes)",
+      "t": "Watch for: Avengers: Doomsday footage events in Rome, London and Seoul",
+      "tag": "LIKELY",
+      "when": "Sun 6 - Mon 7 Dec"
+    },
+    {
+      "t": "Watch for: The Game Awards, with GTA VI leading the nominations",
       "tag": "CONFIRMED",
-      "when": "December, date not published"
+      "when": "Early Fri 11 Dec Dubai"
     }
   ],
   "url": "https://claude.ai/artifact/Xa6hy1UNwMXwSHAtHpgYW5"

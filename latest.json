@@ -1,65 +1,70 @@
 {
   "edition": "Morning Edition",
-  "date": "Sunday, 6 December 2026",
-  "updated": "2026-12-06T07:15:00+04:00",
-  "headline": "AI Labs Say Their Models Found Holes in Web Encryption",
+  "date": "Monday, 7 December 2026",
+  "updated": "2026-12-07T07:45:00+04:00",
+  "headline": "OpenAI Says Its AI Disproved a Famous Maths Puzzle",
   "bullets": [
     {
-      "t": "Anthropic and OpenAI say their AI found holes in web encryption; both upgrade by mid-2027",
-      "u": "https://fortune.com/2026/12/05/anthropic-openai-post-quantum-cryptography-security-2027-nsa-cryptographic-research/"
+      "t": "OpenAI says its AI disproved the smooth 4D Poincaré conjecture; no outside expert has checked it",
+      "u": "https://startupfortune.com/openai-says-its-ai-disproved-the-smooth-4d-poincar-conjecture-and-nobody-has-checked-it/"
     },
     {
-      "t": "Chinese labs reportedly switch to copying Google's Gemini 4",
-      "u": "https://www.theinformation.com/articles/googles-gemini-becomes-hottest-distillation-target-china-rivals-crack"
+      "t": "Apple has discussed an App Store for AI agents, Gurman reports; nothing announced",
+      "u": "https://www.bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement"
     },
     {
-      "t": "Amazon pulls most AI chatbot toys after safety tests",
-      "u": "https://www.nbcnews.com/tech/tech-news/amazon-tightens-ai-toy-rules-nbc-news-tests-rcna612342"
+      "t": "Chrome will warn visitors off sites using older P-256 certificates from 15 March 2027",
+      "u": "https://blog.google/security/keeping-https-connections-safe-in-chrome/"
     },
     {
-      "t": "Alibaba's free Qwen4 model runs on a 24 GB machine",
-      "u": "https://huggingface.co/blog/qwen4"
+      "t": "Higgsfield Arena ranks AI video models via blind comparisons, judged by its own panel",
+      "u": "https://higgsfield.ai/creator-hub/changelog"
     },
     {
-      "t": "Appeals court revives news sites' copyright case against OpenAI",
-      "u": "https://www.courthousenews.com/news-outlets-score-win-in-openai-copyright-fight"
+      "t": "Pangram CEO: its AI detector gets only ~65% right on mixed human-AI writing",
+      "u": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"
     },
     {
-      "t": "New US law: data centres must pay for their own power",
-      "u": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-signs-bipartisan-american-affordability-and-jobs-act-into-law/"
+      "t": "Higgsfield announces a $500K 48-hour AI video hackathon; rules still to come",
+      "u": "https://higgsfield.ai/creator-hub/changelog"
     },
     {
-      "t": "Doomsday's first 16 minutes thrill early fans; out 18 December",
-      "u": "https://www.yahoo.com/entertainment/movies/trailers/articles/worth-wait-avengers-doomsday-first-174518557.html"
+      "t": "Dubai RTA unveils 13 AI projects, incl. the Mahboub licensing agent, before GITEX",
+      "u": "https://gulfnews.com/uae/dubai/gitex-global-2026-dubai-rta-unveils-13-ai-initiatives-to-transform-dubai-transport-1.500772933"
     },
     {
-      "t": "DoorDash says hackers used AI tools to break in",
-      "u": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/"
+      "t": "Huang's House transcript: \"I do not recall\" 138 times",
+      "u": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall"
     },
     {
-      "t": "Snap's $2,195 Specs AR glasses reach first buyers",
-      "u": "https://www.socialmediatoday.com/news/snap-confirms-initial-shipments-of-specs-glasses/876378/"
+      "t": "Golden Globe nominations today at 17:15 Dubai, live on YouTube",
+      "u": "https://www.cbsnews.com/news/2027-golden-globes-nominations-what-to-know/"
     },
     {
-      "t": "Radar: Nothing unveils its screenless AI gadget Tuesday",
-      "u": "https://www.androidauthority.com/nothing-ai-hardware-december-8-teaser-3737727/"
+      "t": "Tidal deletes about 29 million fully AI-generated tracks on Wednesday",
+      "u": "https://www.engadget.com/2326812/tidal-is-banning-ai-generated-music/"
     }
   ],
   "radar": [
     {
-      "t": "Watch for: Nothing's first screenless AI gadget unveiled Tuesday",
+      "t": "Watch for: Golden Globe nominations on CBS Mornings, streamed on YouTube",
+      "tag": "CONFIRMED",
+      "when": "Mon 17:15 Dubai"
+    },
+    {
+      "t": "Watch for: GITEX Global opens at Expo City, runs to 11 Dec",
       "tag": "CONFIRMED",
       "when": "Tue 8 Dec"
     },
     {
-      "t": "Watch for: Avengers: Doomsday footage events in Rome, London and Seoul",
-      "tag": "LIKELY",
-      "when": "Sun 6 - Mon 7 Dec"
+      "t": "Watch for: first Beyond the Spider-Verse trailer, hinted by Sony site code",
+      "tag": "RUMOUR",
+      "when": "Mon, time unknown"
     },
     {
-      "t": "Watch for: The Game Awards, with GTA VI leading the nominations",
+      "t": "Watch for: Tidal removes ~29M fully AI-generated tracks",
       "tag": "CONFIRMED",
-      "when": "Early Fri 11 Dec Dubai"
+      "when": "Wed 9 Dec"
     }
   ],
   "url": "https://claude.ai/artifact/Xa6hy1UNwMXwSHAtHpgYW5"

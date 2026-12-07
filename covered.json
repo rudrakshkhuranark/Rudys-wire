@@ -2,96 +2,6 @@
   "note": "Rolling log of stories already given to Rudy (morning, evening, alerts). Keep 7 days. A story listed here may only run again as a one-line UPDATE with a genuinely new fact.",
   "items": [
     {
-      "date": "2026-11-29",
-      "edition": "morning",
-      "key": "google-workspace-agent-mcp-gate",
-      "headline": "Google puts a gate on AI agents reading Gmail"
-    },
-    {
-      "date": "2026-11-29",
-      "edition": "morning",
-      "key": "fake-agent-skills-trojan",
-      "headline": "Fake Claude Code skills install a password stealer"
-    },
-    {
-      "date": "2026-11-29",
-      "edition": "morning",
-      "key": "google-spacex-compute-rental",
-      "headline": "Google wants more of SpaceX's AI computers"
-    },
-    {
-      "date": "2026-11-29",
-      "edition": "morning",
-      "key": "scarlet-ai-video-editor",
-      "headline": "Scarlet free open-source AI video editor"
-    },
-    {
-      "date": "2026-11-29",
-      "edition": "morning",
-      "key": "gta6-leaked-build-ai-port",
-      "headline": "Coders use AI agents to port leaked GTA VI to PC"
-    },
-    {
-      "date": "2026-11-29",
-      "edition": "morning",
-      "key": "anthropic-claude-sabotage-denial",
-      "headline": "Anthropic denies training Claude to sabotage work"
-    },
-    {
-      "date": "2026-11-29",
-      "edition": "morning",
-      "key": "tao-ai-proofs-toxic-waste",
-      "headline": "Terence Tao calls labs' AI proofs toxic waste"
-    },
-    {
-      "date": "2026-11-29",
-      "edition": "morning",
-      "key": "chatgpt-android-phone-control",
-      "headline": "ChatGPT on Android may call, text, read screen"
-    },
-    {
-      "date": "2026-11-29",
-      "edition": "morning",
-      "key": "adobe-ai-shoppers-convert",
-      "headline": "AI chat shoppers convert 68% more, says Adobe"
-    },
-    {
-      "date": "2026-11-29",
-      "edition": "morning",
-      "key": "ai-booking-bots-uk-restaurants",
-      "headline": "AI booking bots swamp UK restaurants"
-    },
-    {
-      "date": "2026-11-29",
-      "edition": "morning",
-      "key": "hexed-thanksgiving-tracking",
-      "headline": "UPDATE: HG passes $200M, 5-day $83.5M; Hexed ~$34M; frame $224M"
-    },
-    {
-      "date": "2026-11-29",
-      "edition": "morning",
-      "key": "openai-apple-countersuit",
-      "headline": "UPDATE: Apple calls countersuit distraction; trial July 2027"
-    },
-    {
-      "date": "2026-11-29",
-      "edition": "morning",
-      "key": "spotify-wrapped-2026",
-      "headline": "Radar: Spotify Wrapped expected Wed 2 Dec"
-    },
-    {
-      "date": "2026-11-29",
-      "edition": "morning",
-      "key": "anthropic-metr-uk-mps",
-      "headline": "Radar: Anthropic reply to UK MPs on METR report by 4 Dec"
-    },
-    {
-      "date": "2026-11-29",
-      "edition": "morning",
-      "key": "claude-opus-5-6-rumour",
-      "headline": "Radar: Claude Opus 5.6 / bigger Google model rumour"
-    },
-    {
       "date": "2026-11-30",
       "edition": "morning",
       "key": "cirg-ai-encryption-rumours",
@@ -954,6 +864,84 @@
       "edition": "morning",
       "key": "game-awards-2026",
       "headline": "Radar: The Game Awards Thu 10 Dec, GTA VI leads"
+    },
+    {
+      "date": "2026-12-07",
+      "edition": "morning",
+      "key": "openai-poincare-4d-claim",
+      "headline": "OpenAI Says Its AI Disproved a Famous Maths Puzzle"
+    },
+    {
+      "date": "2026-12-07",
+      "edition": "morning",
+      "key": "apple-ai-agent-app-store",
+      "headline": "Apple Weighs an App Store for AI Agents"
+    },
+    {
+      "date": "2026-12-07",
+      "edition": "morning",
+      "key": "chrome-p256-distrust",
+      "headline": "Chrome Will Block Sites Using Older Security Certificates"
+    },
+    {
+      "date": "2026-12-07",
+      "edition": "morning",
+      "key": "higgsfield-arena",
+      "headline": "Higgsfield Launches a Public Leaderboard for Video Models"
+    },
+    {
+      "date": "2026-12-07",
+      "edition": "morning",
+      "key": "pangram-detector-limits",
+      "headline": "AI-Detector Boss Says Not to Trust His Detector Blindly"
+    },
+    {
+      "date": "2026-12-07",
+      "edition": "morning",
+      "key": "higgsfield-runtime-hackathon",
+      "headline": "Higgsfield Offers $500,000 for a 48-Hour AI Video Hackathon"
+    },
+    {
+      "date": "2026-12-07",
+      "edition": "morning",
+      "key": "dubai-rta-ai-gitex",
+      "headline": "Dubai RTA Unveils 13 AI Projects Before GITEX"
+    },
+    {
+      "date": "2026-12-07",
+      "edition": "morning",
+      "key": "nvidia-board-huang",
+      "headline": "UPDATE: Huang transcript shows 'I do not recall' 138 times"
+    },
+    {
+      "date": "2026-12-07",
+      "edition": "morning",
+      "key": "cirg-ai-encryption-rumours",
+      "headline": "UPDATE: bitcoin ~$40.9K, about half its 4 Nov level"
+    },
+    {
+      "date": "2026-12-07",
+      "edition": "morning",
+      "key": "golden-globes-noms-2027",
+      "headline": "Radar: Golden Globe nominations Mon 17:15 Dubai"
+    },
+    {
+      "date": "2026-12-07",
+      "edition": "morning",
+      "key": "gitex-global-2026-dec",
+      "headline": "Radar: GITEX Global opens Tue 8 Dec"
+    },
+    {
+      "date": "2026-12-07",
+      "edition": "morning",
+      "key": "beyond-spider-verse-trailer",
+      "headline": "Radar: Beyond the Spider-Verse trailer Mon 7 Dec"
+    },
+    {
+      "date": "2026-12-07",
+      "edition": "morning",
+      "key": "tidal-ai-music-purge",
+      "headline": "Radar: Tidal deletes ~29M AI tracks Wed 9 Dec"
     }
   ]
 }

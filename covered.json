@@ -942,6 +942,60 @@
       "edition": "morning",
       "key": "tidal-ai-music-purge",
       "headline": "Radar: Tidal deletes ~29M AI tracks Wed 9 Dec"
+    },
+    {
+      "date": "2026-12-07",
+      "edition": "evening",
+      "key": "nyt-letterboxd",
+      "headline": "New York Times Buys Letterboxd for $330 Million"
+    },
+    {
+      "date": "2026-12-07",
+      "edition": "evening",
+      "key": "golden-globes-noms-2027",
+      "headline": "Nolan's The Odyssey Leads Golden Globes With Nine Nods"
+    },
+    {
+      "date": "2026-12-07",
+      "edition": "evening",
+      "key": "beyond-spider-verse-trailer",
+      "headline": "First Beyond the Spider-Verse Trailer Is Out"
+    },
+    {
+      "date": "2026-12-07",
+      "edition": "evening",
+      "key": "cohere-transcribe-2",
+      "headline": "Cohere's Free Transcriber Gets a Laptop-Sized Version"
+    },
+    {
+      "date": "2026-12-07",
+      "edition": "evening",
+      "key": "gitex-global-2026-dec",
+      "headline": "GITEX Opened Today; the Big Show Moves to Expo City"
+    },
+    {
+      "date": "2026-12-07",
+      "edition": "evening",
+      "key": "doordash-ai-breach",
+      "headline": "UPDATE: HIBP counts 273M DoorDash customers exposed"
+    },
+    {
+      "date": "2026-12-07",
+      "edition": "evening",
+      "key": "gitex-global-2026-dec",
+      "headline": "Radar: GITEX exhibition opens Tue 8 Dec 10:00"
+    },
+    {
+      "date": "2026-12-07",
+      "edition": "evening",
+      "key": "nothing-ai-device-dec8",
+      "headline": "Radar: Nothing screenless AI device Tue 8 Dec"
+    },
+    {
+      "date": "2026-12-07",
+      "edition": "evening",
+      "key": "tidal-ai-music-purge",
+      "headline": "Radar: Tidal deletes ~29M AI tracks Wed 9 Dec"
     }
   ]
 }

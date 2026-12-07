@@ -1,71 +1,66 @@
 {
-  "edition": "Morning Edition",
-  "date": "Monday, 7 December 2026",
-  "updated": "2026-12-07T07:45:00+04:00",
-  "headline": "OpenAI Says Its AI Disproved a Famous Maths Puzzle",
-  "bullets": [
-    {
-      "t": "OpenAI says its AI disproved the smooth 4D Poincaré conjecture; no outside expert has checked it",
-      "u": "https://startupfortune.com/openai-says-its-ai-disproved-the-smooth-4d-poincar-conjecture-and-nobody-has-checked-it/"
-    },
-    {
-      "t": "Apple has discussed an App Store for AI agents, Gurman reports; nothing announced",
-      "u": "https://www.bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement"
-    },
-    {
-      "t": "Chrome will warn visitors off sites using older P-256 certificates from 15 March 2027",
-      "u": "https://blog.google/security/keeping-https-connections-safe-in-chrome/"
-    },
-    {
-      "t": "Higgsfield Arena ranks AI video models via blind comparisons, judged by its own panel",
-      "u": "https://higgsfield.ai/creator-hub/changelog"
-    },
-    {
-      "t": "Pangram CEO: its AI detector gets only ~65% right on mixed human-AI writing",
-      "u": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"
-    },
-    {
-      "t": "Higgsfield announces a $500K 48-hour AI video hackathon; rules still to come",
-      "u": "https://higgsfield.ai/creator-hub/changelog"
-    },
-    {
-      "t": "Dubai RTA unveils 13 AI projects, incl. the Mahboub licensing agent, before GITEX",
-      "u": "https://gulfnews.com/uae/dubai/gitex-global-2026-dubai-rta-unveils-13-ai-initiatives-to-transform-dubai-transport-1.500772933"
-    },
-    {
-      "t": "Huang's House transcript: \"I do not recall\" 138 times",
-      "u": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall"
-    },
-    {
-      "t": "Golden Globe nominations today at 17:15 Dubai, live on YouTube",
-      "u": "https://www.cbsnews.com/news/2027-golden-globes-nominations-what-to-know/"
-    },
-    {
-      "t": "Tidal deletes about 29 million fully AI-generated tracks on Wednesday",
-      "u": "https://www.engadget.com/2326812/tidal-is-banning-ai-generated-music/"
-    }
-  ],
-  "radar": [
-    {
-      "t": "Watch for: Golden Globe nominations on CBS Mornings, streamed on YouTube",
-      "tag": "CONFIRMED",
-      "when": "Mon 17:15 Dubai"
-    },
-    {
-      "t": "Watch for: GITEX Global opens at Expo City, runs to 11 Dec",
-      "tag": "CONFIRMED",
-      "when": "Tue 8 Dec"
-    },
-    {
-      "t": "Watch for: first Beyond the Spider-Verse trailer, hinted by Sony site code",
-      "tag": "RUMOUR",
-      "when": "Mon, time unknown"
-    },
-    {
-      "t": "Watch for: Tidal removes ~29M fully AI-generated tracks",
-      "tag": "CONFIRMED",
-      "when": "Wed 9 Dec"
-    }
-  ],
-  "url": "https://claude.ai/artifact/Xa6hy1UNwMXwSHAtHpgYW5"
+ "edition": "Evening Edition",
+ "date": "Monday, 7 December 2026",
+ "updated": "2026-12-07T19:05:00+04:00",
+ "headline": "New York Times Buys Letterboxd for $330 Million",
+ "bullets": [
+  {
+   "t": "NYT buys Letterboxd for $330M cash; app stays free and standalone",
+   "u": "https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m/"
+  },
+  {
+   "t": "The Odyssey leads Golden Globe nominations with 9",
+   "u": "https://www.forbes.com/sites/conormurray/2026/12/07/the-odyssey-leads-golden-globe-nominations-full-list/"
+  },
+  {
+   "t": "Altman-firing film Artificial gets 3 Globe nods incl. Andrew Garfield",
+   "u": "https://www.forbes.com/sites/conormurray/2026/12/07/the-odyssey-leads-golden-globe-nominations-full-list/"
+  },
+  {
+   "t": "First Beyond the Spider-Verse trailer out; film opens 18 June 2027",
+   "u": "https://yahoo.com/entertainment/movies/article/spider-man-beyond-the-spider-verse-1st-trailer-teases-an-emotional-end-to-the-trilogy-090508163.html"
+  },
+  {
+   "t": "Cohere Transcribe 2 + on-device Nano: free speech-to-text with word timestamps",
+   "u": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
+  },
+  {
+   "t": "GITEX Global 2026 opens in Dubai with the GITEX Summit",
+   "u": "https://www.emirates247.com/business/gitex-global-2026-opens-in-dubai-as-ai-leaders-explore-42-trillion-infrastructure-opportunity/8565"
+  },
+  {
+   "t": "DoorDash breach: HIBP counts 273M customers exposed",
+   "u": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/"
+  },
+  {
+   "t": "GITEX expo at Expo City Tue–Fri, 10:00–17:00",
+   "u": "https://adigitalboom.com/news/gitex-global-2026-dubai-dates-venues-hours/"
+  },
+  {
+   "t": "Nothing shows its screenless AI device Tuesday",
+   "u": "https://www.techloy.com/brief/nothings-first-ai-device-launches-december-8-h0uksd/"
+  },
+  {
+   "t": "Tidal deletes ~29M AI-generated tracks Wednesday",
+   "u": "https://www.engadget.com/2326812/tidal-is-banning-ai-generated-music/"
+  }
+ ],
+ "radar": [
+  {
+   "t": "Watch for: GITEX exhibition opens at Expo City, runs to Fri 11 Dec",
+   "tag": "CONFIRMED",
+   "when": "Tue 8 Dec, 10:00 Dubai"
+  },
+  {
+   "t": "Watch for: Nothing unveils its first screenless AI device",
+   "tag": "CONFIRMED",
+   "when": "Tue 8 Dec"
+  },
+  {
+   "t": "Watch for: Tidal removes about 29 million fully AI-made tracks",
+   "tag": "CONFIRMED",
+   "when": "Wed 9 Dec"
+  }
+ ],
+ "url": "https://claude.ai/artifact/Xa6hy1UNwMXwSHAtHpgYW5"
 }

@@ -1,66 +1,66 @@
 {
- "edition": "Evening Edition",
- "date": "Monday, 7 December 2026",
- "updated": "2026-12-07T19:05:00+04:00",
- "headline": "New York Times Buys Letterboxd for $330 Million",
- "bullets": [
-  {
-   "t": "NYT buys Letterboxd for $330M cash; app stays free and standalone",
-   "u": "https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m/"
-  },
-  {
-   "t": "The Odyssey leads Golden Globe nominations with 9",
-   "u": "https://www.forbes.com/sites/conormurray/2026/12/07/the-odyssey-leads-golden-globe-nominations-full-list/"
-  },
-  {
-   "t": "Altman-firing film Artificial gets 3 Globe nods incl. Andrew Garfield",
-   "u": "https://www.forbes.com/sites/conormurray/2026/12/07/the-odyssey-leads-golden-globe-nominations-full-list/"
-  },
-  {
-   "t": "First Beyond the Spider-Verse trailer out; film opens 18 June 2027",
-   "u": "https://yahoo.com/entertainment/movies/article/spider-man-beyond-the-spider-verse-1st-trailer-teases-an-emotional-end-to-the-trilogy-090508163.html"
-  },
-  {
-   "t": "Cohere Transcribe 2 + on-device Nano: free speech-to-text with word timestamps",
-   "u": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
-  },
-  {
-   "t": "GITEX Global 2026 opens in Dubai with the GITEX Summit",
-   "u": "https://www.emirates247.com/business/gitex-global-2026-opens-in-dubai-as-ai-leaders-explore-42-trillion-infrastructure-opportunity/8565"
-  },
-  {
-   "t": "DoorDash breach: HIBP counts 273M customers exposed",
-   "u": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/"
-  },
-  {
-   "t": "GITEX expo at Expo City Tue–Fri, 10:00–17:00",
-   "u": "https://adigitalboom.com/news/gitex-global-2026-dubai-dates-venues-hours/"
-  },
-  {
-   "t": "Nothing shows its screenless AI device Tuesday",
-   "u": "https://www.techloy.com/brief/nothings-first-ai-device-launches-december-8-h0uksd/"
-  },
-  {
-   "t": "Tidal deletes ~29M AI-generated tracks Wednesday",
-   "u": "https://www.engadget.com/2326812/tidal-is-banning-ai-generated-music/"
-  }
- ],
- "radar": [
-  {
-   "t": "Watch for: GITEX exhibition opens at Expo City, runs to Fri 11 Dec",
-   "tag": "CONFIRMED",
-   "when": "Tue 8 Dec, 10:00 Dubai"
-  },
-  {
-   "t": "Watch for: Nothing unveils its first screenless AI device",
-   "tag": "CONFIRMED",
-   "when": "Tue 8 Dec"
-  },
-  {
-   "t": "Watch for: Tidal removes about 29 million fully AI-made tracks",
-   "tag": "CONFIRMED",
-   "when": "Wed 9 Dec"
-  }
- ],
- "url": "https://claude.ai/artifact/Xa6hy1UNwMXwSHAtHpgYW5"
+  "edition": "Morning Edition",
+  "date": "Tuesday, 8 December 2026",
+  "updated": "2026-12-08T07:20:47+04:00",
+  "headline": "Tesla and SpaceX Call Off Their Trillion-Dollar Merger",
+  "bullets": [
+    {
+      "t": "Tesla and SpaceX end merger talks over valuation; Tesla shares fall about 10%.",
+      "u": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"
+    },
+    {
+      "t": "Amodei backs an AI pause only if China joins; OpenAI's chief scientist wants a 'stopping point'.",
+      "u": "https://www.bloomberg.com/news/articles/2026-12-07/anthropic-ceo-says-us-shouldn-t-pause-ai-unless-china-joins"
+    },
+    {
+      "t": "Higgsfield nears a $15B valuation, nearly triple August's.",
+      "u": "https://thenextweb.com/news/higgsfield-15bn-valuation-series-b-extension"
+    },
+    {
+      "t": "ElevenLabs Flows adds a timeline video editor and voice consistency.",
+      "u": "https://elevenlabs.io/blog/whats-new-in-flows"
+    },
+    {
+      "t": "AI app builder Anything shuts its editor 11 Dec, apps offline 4 Jan.",
+      "u": "https://www.anything.com/docs/closure"
+    },
+    {
+      "t": "Nvidia, OpenAI, Microsoft, Notion form a group to make AI agents portable.",
+      "u": "https://techstrong.ai/articles/nvidia-openai-and-microsoft-launch-ai-agent-interoperability-initiative/"
+    },
+    {
+      "t": "First ARC Prize grand prize won with 91.3% on ARC-AGI-2.",
+      "u": "https://arcprize.org/competitions/2026"
+    },
+    {
+      "t": "Dubai AI in the Dubai Now app can now complete government services.",
+      "u": "https://focus.hidubai.com/digital-dubai-brings-more-than-50-entities-to-gitex-global-2026-with-an-ai-native-government-vision/"
+    },
+    {
+      "t": "YouTuber-director Curry Barker casts David Harbour in Anything but Ghosts.",
+      "u": "https://deadline.com/2026/12/curry-barker-next-movie-anything-but-ghosts-david-harbour-1237242783/"
+    },
+    {
+      "t": "Radar: Nothing reveals its screenless AI device today.",
+      "u": "https://www.91mobiles.com/hub/nothing-ai-device-launch-december-8th/"
+    }
+  ],
+  "radar": [
+    {
+      "t": "Watch for: Nothing's first screenless AI gadget reveal",
+      "tag": "CONFIRMED",
+      "when": "Tue 8 Dec, time TBA"
+    },
+    {
+      "t": "Watch for: xAI's Grok 4.8 release; Wednesday date is fan speculation",
+      "tag": "RUMOUR",
+      "when": "Wed 9 Dec?"
+    },
+    {
+      "t": "Watch for: Claude Sonnet/Opus 5.6, possibly limited access or slipping to January",
+      "tag": "RUMOUR",
+      "when": ""
+    }
+  ],
+  "url": "https://claude.ai/artifact/Xa6hy1UNwMXwSHAtHpgYW5"
 }

@@ -2,132 +2,6 @@
   "note": "Rolling log of stories already given to Rudy (morning, evening, alerts). Keep 7 days. A story listed here may only run again as a one-line UPDATE with a genuinely new fact.",
   "items": [
     {
-      "date": "2026-11-30",
-      "edition": "morning",
-      "key": "cirg-ai-encryption-rumours",
-      "headline": "Cryptographers form review group amid AI code-breaking rumours"
-    },
-    {
-      "date": "2026-11-30",
-      "edition": "morning",
-      "key": "deepmind-rsi-gemini4",
-      "headline": "DeepMind chief credits self-improving AI for Gemini 4 leap"
-    },
-    {
-      "date": "2026-11-30",
-      "edition": "morning",
-      "key": "rocket-new-shutdown",
-      "headline": "AI app builder Rocket.new shuts down 31 Dec"
-    },
-    {
-      "date": "2026-11-30",
-      "edition": "morning",
-      "key": "aschenbrenner-leaked-letter",
-      "headline": "Aschenbrenner's leaked investor letter"
-    },
-    {
-      "date": "2026-11-30",
-      "edition": "morning",
-      "key": "openai-chatgpt-life-advice-doc",
-      "headline": "OpenAI doc: 15% of ChatGPT chats seek life advice"
-    },
-    {
-      "date": "2026-11-30",
-      "edition": "morning",
-      "key": "wsj-newsletter-boom-slowing",
-      "headline": "Paid-newsletter boom slowing (WSJ)"
-    },
-    {
-      "date": "2026-11-30",
-      "edition": "morning",
-      "key": "samsung-humanoid-robot",
-      "headline": "Samsung readies first humanoid robot"
-    },
-    {
-      "date": "2026-11-30",
-      "edition": "morning",
-      "key": "hexed-thanksgiving-tracking",
-      "headline": "UPDATE: HG $56.8M 2nd weekend, ~$419M global; Hexed $32M 5-day"
-    },
-    {
-      "date": "2026-11-30",
-      "edition": "morning",
-      "key": "cliff-booth-fincher-imax",
-      "headline": "UPDATE: Fincher says Cliff Booth could be his last movie"
-    },
-    {
-      "date": "2026-11-30",
-      "edition": "morning",
-      "key": "ai-future-forum-dubai-dec",
-      "headline": "Radar: AI Future Forum Dubai 1-2 Dec"
-    },
-    {
-      "date": "2026-11-30",
-      "edition": "morning",
-      "key": "character-ai-data-sale",
-      "headline": "Radar: Character.AI chat auction 1 Dec"
-    },
-    {
-      "date": "2026-11-30",
-      "edition": "morning",
-      "key": "gemini-4-argon-price-dec1",
-      "headline": "Radar: Gemini 4 Argon API price doubles 1 Dec"
-    },
-    {
-      "date": "2026-11-30",
-      "edition": "morning",
-      "key": "cirg-ai-encryption-rumours",
-      "headline": "Radar: CIRG first statement"
-    },
-    {
-      "date": "2026-11-30",
-      "edition": "evening",
-      "key": "spacex-tesla-merger",
-      "headline": "SpaceX and Tesla near $3.4tn all-stock merger (WSJ)"
-    },
-    {
-      "date": "2026-11-30",
-      "edition": "evening",
-      "key": "apple-siri-news-publisher-deals",
-      "headline": "Apple signs news publishers for Siri AI answers"
-    },
-    {
-      "date": "2026-11-30",
-      "edition": "evening",
-      "key": "google-account-lock-sms-antigravity",
-      "headline": "Google adds SMS unlock for auto-locked accounts"
-    },
-    {
-      "date": "2026-11-30",
-      "edition": "evening",
-      "key": "street-fighter-flop-pvod",
-      "headline": "Street Fighter stalls, PVOD 1 Dec"
-    },
-    {
-      "date": "2026-11-30",
-      "edition": "evening",
-      "key": "ziina-52m-raise",
-      "headline": "Dubai payments app Ziina raises $52M"
-    },
-    {
-      "date": "2026-11-30",
-      "edition": "evening",
-      "key": "aws-reinvent-2026",
-      "headline": "Radar: Altman at AWS re:Invent keynote Tue 1 Dec"
-    },
-    {
-      "date": "2026-11-30",
-      "edition": "evening",
-      "key": "eu-ai-act-marking-deadline",
-      "headline": "Radar: EU AI Act AI-output marking grace period ends 2 Dec"
-    },
-    {
-      "date": "2026-11-30",
-      "edition": "evening",
-      "key": "spacex-tesla-merger",
-      "headline": "Radar: Tesla annual meeting 3 Dec"
-    },
-    {
       "date": "2026-12-01",
       "edition": "morning",
       "key": "anthropic-pace-frontier-delay",
@@ -996,6 +870,96 @@
       "edition": "evening",
       "key": "tidal-ai-music-purge",
       "headline": "Radar: Tidal deletes ~29M AI tracks Wed 9 Dec"
+    },
+    {
+      "date": "2026-12-08",
+      "edition": "morning",
+      "key": "spacex-tesla-merger",
+      "headline": "Tesla and SpaceX Call Off Their Trillion-Dollar Merger"
+    },
+    {
+      "date": "2026-12-08",
+      "edition": "morning",
+      "key": "ai-pause-debate-amodei",
+      "headline": "AI Bosses Now Openly Debate Hitting Pause"
+    },
+    {
+      "date": "2026-12-08",
+      "edition": "morning",
+      "key": "higgsfield-15bn-valuation",
+      "headline": "Higgsfield Nears a $15 Billion Valuation"
+    },
+    {
+      "date": "2026-12-08",
+      "edition": "morning",
+      "key": "elevenlabs-flows-video-editor",
+      "headline": "ElevenLabs Flows Can Now Edit Whole Videos"
+    },
+    {
+      "date": "2026-12-08",
+      "edition": "morning",
+      "key": "claude-car-audio-diagnosis",
+      "headline": "Claude Diagnosed a Car Fault From a Recording"
+    },
+    {
+      "date": "2026-12-08",
+      "edition": "morning",
+      "key": "interoperable-context-consortium",
+      "headline": "Nvidia, OpenAI, Microsoft Want AI Agents to Share Notes"
+    },
+    {
+      "date": "2026-12-08",
+      "edition": "morning",
+      "key": "arc-prize-2026-results",
+      "headline": "First ARC Prize Grand Prize Finally Claimed"
+    },
+    {
+      "date": "2026-12-08",
+      "edition": "morning",
+      "key": "curry-barker-anything-but-ghosts",
+      "headline": "YouTuber-Turned-Director Curry Barker Adds David Harbour"
+    },
+    {
+      "date": "2026-12-08",
+      "edition": "morning",
+      "key": "anything-app-builder-shutdown",
+      "headline": "App Builder Anything Shuts Down, Second in a Month"
+    },
+    {
+      "date": "2026-12-08",
+      "edition": "morning",
+      "key": "dubai-ai-assistant-services",
+      "headline": "Dubai's AI Assistant Can Now Finish Services For You"
+    },
+    {
+      "date": "2026-12-08",
+      "edition": "morning",
+      "key": "nvidia-board-huang",
+      "headline": "UPDATE: Teter told Congress he informed Huang 'right away', contradicting Huang"
+    },
+    {
+      "date": "2026-12-08",
+      "edition": "morning",
+      "key": "cirg-ai-encryption-rumours",
+      "headline": "UPDATE: NSA weighs clearances for AI code-breaking work; MiniMax delays M4"
+    },
+    {
+      "date": "2026-12-08",
+      "edition": "morning",
+      "key": "nothing-ai-device-dec8",
+      "headline": "Radar: Nothing screenless AI device Tue 8 Dec"
+    },
+    {
+      "date": "2026-12-08",
+      "edition": "morning",
+      "key": "grok-4-8-release",
+      "headline": "Radar: Grok 4.8 release rumour Wed 9 Dec"
+    },
+    {
+      "date": "2026-12-08",
+      "edition": "morning",
+      "key": "claude-5-6-release",
+      "headline": "Radar: Claude Sonnet/Opus 5.6 rumour"
     }
   ]
 }

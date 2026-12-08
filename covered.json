@@ -2,126 +2,6 @@
   "note": "Rolling log of stories already given to Rudy (morning, evening, alerts). Keep 7 days. A story listed here may only run again as a one-line UPDATE with a genuinely new fact.",
   "items": [
     {
-      "date": "2026-12-01",
-      "edition": "morning",
-      "key": "anthropic-pace-frontier-delay",
-      "headline": "Anthropic delays next model; OpenAI proposes superintelligence limits"
-    },
-    {
-      "date": "2026-12-01",
-      "edition": "morning",
-      "key": "openai-superintelligence-limits",
-      "headline": "OpenAI proposes shared limits, reveals September training pause"
-    },
-    {
-      "date": "2026-12-01",
-      "edition": "morning",
-      "key": "cursor-grok-build",
-      "headline": "Cursor renamed Grok Build under SpaceX"
-    },
-    {
-      "date": "2026-12-01",
-      "edition": "morning",
-      "key": "nvidia-gpu-location-tracking",
-      "headline": "Nvidia will track where its AI chips are"
-    },
-    {
-      "date": "2026-12-01",
-      "edition": "morning",
-      "key": "mistral-clipstral",
-      "headline": "Mistral free video-search model Clipstral"
-    },
-    {
-      "date": "2026-12-01",
-      "edition": "morning",
-      "key": "gitex-global-2026-dec",
-      "headline": "GITEX Global 7-11 Dec at Expo City"
-    },
-    {
-      "date": "2026-12-01",
-      "edition": "morning",
-      "key": "du-55gb-eid-al-etihad",
-      "headline": "du 55GB free data until 4 Dec"
-    },
-    {
-      "date": "2026-12-01",
-      "edition": "morning",
-      "key": "cirg-ai-encryption-rumours",
-      "headline": "UPDATE: Anthropic lattice papers not an encryption break"
-    },
-    {
-      "date": "2026-12-01",
-      "edition": "morning",
-      "key": "nvidia-board-huang",
-      "headline": "UPDATE: Huang faces three House committees behind closed doors"
-    },
-    {
-      "date": "2026-12-01",
-      "edition": "morning",
-      "key": "aws-reinvent-2026",
-      "headline": "Radar: AWS keynote with Altman Tue 20:30 Dubai"
-    },
-    {
-      "date": "2026-12-01",
-      "edition": "morning",
-      "key": "character-ai-data-sale",
-      "headline": "Radar: Character.AI auction opens Tue 19:00 Dubai"
-    },
-    {
-      "date": "2026-12-01",
-      "edition": "morning",
-      "key": "eu-ai-act-marking-deadline",
-      "headline": "Radar: EU AI Act marking grace period ends 2 Dec"
-    },
-    {
-      "date": "2026-12-01",
-      "edition": "evening",
-      "key": "aws-claude-on-premises",
-      "headline": "Companies can run Claude in their own data centres via AWS"
-    },
-    {
-      "date": "2026-12-01",
-      "edition": "evening",
-      "key": "youtube-recap-2026",
-      "headline": "YouTube Recap live with top-fan badges"
-    },
-    {
-      "date": "2026-12-01",
-      "edition": "evening",
-      "key": "nvidia-agent-skills-openshell",
-      "headline": "Nvidia agent skills for Claude, Cursor, ChatGPT"
-    },
-    {
-      "date": "2026-12-01",
-      "edition": "evening",
-      "key": "voltron-trailer-cavill",
-      "headline": "First Voltron trailer, Prime Video 5 May 2027"
-    },
-    {
-      "date": "2026-12-01",
-      "edition": "evening",
-      "key": "dubai-residency-whatsapp",
-      "headline": "Dubai residency renewals via WhatsApp from 7 Dec"
-    },
-    {
-      "date": "2026-12-01",
-      "edition": "evening",
-      "key": "aws-reinvent-2026",
-      "headline": "Radar: Altman at AWS keynote Tue 20:30 Dubai"
-    },
-    {
-      "date": "2026-12-01",
-      "edition": "evening",
-      "key": "aws-reinvent-2026",
-      "headline": "Radar: AWS agentic-AI keynote Wed 2 Dec"
-    },
-    {
-      "date": "2026-12-01",
-      "edition": "evening",
-      "key": "spider-man-bnd-extended-cut",
-      "headline": "Radar: Spider-Man BND extended cut in cinemas 4 Dec"
-    },
-    {
       "date": "2026-12-02",
       "edition": "morning",
       "key": "warren-buffett-death",
@@ -960,6 +840,66 @@
       "edition": "morning",
       "key": "claude-5-6-release",
       "headline": "Radar: Claude Sonnet/Opus 5.6 rumour"
+    },
+    {
+      "date": "2026-12-08",
+      "edition": "evening",
+      "key": "rta-chatgpt-app",
+      "headline": "Dubai's RTA Now Answers Inside ChatGPT"
+    },
+    {
+      "date": "2026-12-08",
+      "edition": "evening",
+      "key": "roblox-build-ai",
+      "headline": "Roblox Lets Phone Users Build Games by Typing"
+    },
+    {
+      "date": "2026-12-08",
+      "edition": "evening",
+      "key": "avengers-secret-wars-filming",
+      "headline": "Marvel Says Secret Wars Is Filming, Date Holds"
+    },
+    {
+      "date": "2026-12-08",
+      "edition": "evening",
+      "key": "uae-mira-lab-gitex",
+      "headline": "Test the UAE's New AI Government Assistant"
+    },
+    {
+      "date": "2026-12-08",
+      "edition": "evening",
+      "key": "difc-courtx",
+      "headline": "DIFC Courts Unveil CourtX AI Assistant"
+    },
+    {
+      "date": "2026-12-08",
+      "edition": "evening",
+      "key": "ai-pause-debate-amodei",
+      "headline": "UPDATE: Slotkin calls for pause on frontier AI, data centres, chip sales to China"
+    },
+    {
+      "date": "2026-12-08",
+      "edition": "evening",
+      "key": "tiktok-shop-bfcm-2026",
+      "headline": "UPDATE: TikTok Shop US sales +84%, livestream +255%"
+    },
+    {
+      "date": "2026-12-08",
+      "edition": "evening",
+      "key": "nothing-ai-device-dec8",
+      "headline": "Radar: Nothing Ear (note) reveal Tue 8 Dec"
+    },
+    {
+      "date": "2026-12-08",
+      "edition": "evening",
+      "key": "tidal-ai-music-purge",
+      "headline": "Radar: Tidal deletes ~29M AI tracks Wed 9 Dec"
+    },
+    {
+      "date": "2026-12-08",
+      "edition": "evening",
+      "key": "game-awards-2026",
+      "headline": "Radar: The Game Awards early Fri 11 Dec Dubai"
     }
   ]
 }

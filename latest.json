@@ -1,65 +1,57 @@
 {
-  "edition": "Morning Edition",
+  "edition": "Evening Edition",
   "date": "Tuesday, 8 December 2026",
-  "updated": "2026-12-08T07:20:47+04:00",
-  "headline": "Tesla and SpaceX Call Off Their Trillion-Dollar Merger",
+  "updated": "2026-12-08T19:01:30+04:00",
+  "headline": "Dubai's RTA Now Answers Inside ChatGPT",
   "bullets": [
     {
-      "t": "Tesla and SpaceX end merger talks over valuation; Tesla shares fall about 10%.",
-      "u": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"
+      "t": "RTA Dubai app inside ChatGPT plans journeys and gives bus times.",
+      "u": "https://gulfnews.com/uae/dubai/rta-dubai-app-launches-on-chatgpt-for-bus-times-journeys-1.500775733"
     },
     {
-      "t": "Amodei backs an AI pause only if China joins; OpenAI's chief scientist wants a 'stopping point'.",
-      "u": "https://www.bloomberg.com/news/articles/2026-12-07/anthropic-ceo-says-us-shouldn-t-pause-ai-unless-china-joins"
+      "t": "Roblox rolls out Build, its type-to-make-a-game tool, across the US.",
+      "u": "https://www.theverge.com/games/1051753/roblox-build-ai-game-making-tool-us"
     },
     {
-      "t": "Higgsfield nears a $15B valuation, nearly triple August's.",
-      "u": "https://thenextweb.com/news/higgsfield-15bn-valuation-series-b-extension"
+      "t": "Feige: Secret Wars is underway and keeps its 17 Dec 2027 date.",
+      "u": "https://www.comingsoon.net/movies/news/2240044-avengers-secret-wars-filming-release-date-january-2027"
     },
     {
-      "t": "ElevenLabs Flows adds a timeline video editor and voice consistency.",
-      "u": "https://elevenlabs.io/blog/whats-new-in-flows"
+      "t": "UAE Mira Lab at GITEX lets the public test its AI government assistant.",
+      "u": "https://gulfnews.com/uae/government/uae-launches-mira-lab-invites-public-to-test-ai-powered-government-services-1.500775775"
     },
     {
-      "t": "AI app builder Anything shuts its editor 11 Dec, apps offline 4 Jan.",
-      "u": "https://www.anything.com/docs/closure"
+      "t": "DIFC Courts unveil CourtX, a Microsoft-backed AI filing assistant.",
+      "u": "https://www.thenationalnews.com/future/technology/2026/12/08/gitex-2026-difc-courts-unveils-courtx-digital-assistant-and-plans-ai-reviews-for-non-muslim-wills/"
     },
     {
-      "t": "Nvidia, OpenAI, Microsoft, Notion form a group to make AI agents portable.",
-      "u": "https://techstrong.ai/articles/nvidia-openai-and-microsoft-launch-ai-agent-interoperability-initiative/"
+      "t": "Senator Slotkin calls for a pause on frontier AI and a new AI agency.",
+      "u": "https://www.wilx.com/2026/12/07/slotkin-proposes-new-ai-regulatory-agency-pause-most-advanced-models/"
     },
     {
-      "t": "First ARC Prize grand prize won with 91.3% on ARC-AGI-2.",
-      "u": "https://arcprize.org/competitions/2026"
+      "t": "TikTok Shop: US Black Friday sales +84%, livestream sales +255%.",
+      "u": "https://globenewswire.com/news-release/2026/12/08/3416986/0/en/tiktok-shop-reports-84-year-over-year-sales-growth-for-u-s-businesses-during-black-friday-and-cyber-monday-event.html"
     },
     {
-      "t": "Dubai AI in the Dubai Now app can now complete government services.",
-      "u": "https://focus.hidubai.com/digital-dubai-brings-more-than-50-entities-to-gitex-global-2026-with-an-ai-native-government-vision/"
-    },
-    {
-      "t": "YouTuber-director Curry Barker casts David Harbour in Anything but Ghosts.",
-      "u": "https://deadline.com/2026/12/curry-barker-next-movie-anything-but-ghosts-david-harbour-1237242783/"
-    },
-    {
-      "t": "Radar: Nothing reveals its screenless AI device today.",
-      "u": "https://www.91mobiles.com/hub/nothing-ai-device-launch-december-8th/"
+      "t": "Radar: Nothing's Ear (note) AI-recording earbuds launch today.",
+      "u": "https://startupfortune.com/nothing-will-launch-ear-note-earbuds-with-ai-recording-on-december-8/"
     }
   ],
   "radar": [
     {
-      "t": "Watch for: Nothing's first screenless AI gadget reveal",
+      "t": "Watch for: Nothing's Ear (note) AI-recording earbuds reveal; price not yet set",
       "tag": "CONFIRMED",
       "when": "Tue 8 Dec, time TBA"
     },
     {
-      "t": "Watch for: xAI's Grok 4.8 release; Wednesday date is fan speculation",
-      "tag": "RUMOUR",
-      "when": "Wed 9 Dec?"
+      "t": "Watch for: Tidal's planned removal of about 29M AI-made tracks",
+      "tag": "LIKELY",
+      "when": "Wed 9 Dec"
     },
     {
-      "t": "Watch for: Claude Sonnet/Opus 5.6, possibly limited access or slipping to January",
-      "tag": "RUMOUR",
-      "when": ""
+      "t": "Watch for: The Game Awards, GTA VI leading",
+      "tag": "LIKELY",
+      "when": "Early Fri 11 Dec Dubai"
     }
   ],
   "url": "https://claude.ai/artifact/Xa6hy1UNwMXwSHAtHpgYW5"

@@ -1,57 +1,65 @@
 {
-  "edition": "Evening Edition",
-  "date": "Tuesday, 8 December 2026",
-  "updated": "2026-12-08T19:01:30+04:00",
-  "headline": "Dubai's RTA Now Answers Inside ChatGPT",
+  "edition": "Morning Edition",
+  "date": "Wednesday, 9 December 2026",
+  "updated": "2026-12-09T07:18:48+04:00",
+  "headline": "Google's Nano Banana 3 Lets You Edit One Object at a Time",
   "bullets": [
     {
-      "t": "RTA Dubai app inside ChatGPT plans journeys and gives bus times.",
-      "u": "https://gulfnews.com/uae/dubai/rta-dubai-app-launches-on-chatgpt-for-bus-times-journeys-1.500775733"
+      "t": "Google's Nano Banana 3 edits single objects, makes 4 images at once and is live in Gemini.",
+      "u": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/"
     },
     {
-      "t": "Roblox rolls out Build, its type-to-make-a-game tool, across the US.",
-      "u": "https://www.theverge.com/games/1051753/roblox-build-ai-game-making-tool-us"
+      "t": "Anthropic bars Claude from code-breaking work. NYT says the flaw is in elliptic-curve encryption.",
+      "u": "https://bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness"
     },
     {
-      "t": "Feige: Secret Wars is underway and keeps its 17 Dec 2027 date.",
-      "u": "https://www.comingsoon.net/movies/news/2240044-avengers-secret-wars-filming-release-date-january-2027"
+      "t": "Frank Miller, creator of Sin City, 300 and Dark Knight Returns, dies at 69.",
+      "u": "https://www.thewrap.com/culture-lifestyle/culture/frank-miller-dead-batman-daredevil-comic-books/"
     },
     {
-      "t": "UAE Mira Lab at GITEX lets the public test its AI government assistant.",
-      "u": "https://gulfnews.com/uae/government/uae-launches-mira-lab-invites-public-to-test-ai-powered-government-services-1.500775775"
+      "t": "Canva launches Cora, an AI assistant that builds decks, sites and posts from one prompt.",
+      "u": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/"
     },
     {
-      "t": "DIFC Courts unveil CourtX, a Microsoft-backed AI filing assistant.",
-      "u": "https://www.thenationalnews.com/future/technology/2026/12/08/gitex-2026-difc-courts-unveils-courtx-digital-assistant-and-plans-ai-reviews-for-non-muslim-wills/"
+      "t": "Vevo will shut down by early 2027. Universal and Sony take over its work.",
+      "u": "https://stereogum.com/2531671/vevo-shutting-down-after-17-years/news"
     },
     {
-      "t": "Senator Slotkin calls for a pause on frontier AI and a new AI agency.",
-      "u": "https://www.wilx.com/2026/12/07/slotkin-proposes-new-ai-regulatory-agency-pause-most-advanced-models/"
+      "t": "YouTube CEO asks Congress to give creator studios film tax credits.",
+      "u": "https://www.tubefilter.com/2026/12/08/neal-mohan-youtube-creator-tax-breaks/"
     },
     {
-      "t": "TikTok Shop: US Black Friday sales +84%, livestream sales +255%.",
-      "u": "https://globenewswire.com/news-release/2026/12/08/3416986/0/en/tiktok-shop-reports-84-year-over-year-sales-growth-for-u-s-businesses-during-black-friday-and-cyber-monday-event.html"
+      "t": "The New York Times sues SpaceX's AI unit, saying Grok was trained on its articles.",
+      "u": "https://www.claimsjournal.com/news/national/2026/12/08/341704.htm"
     },
     {
-      "t": "Radar: Nothing's Ear (note) AI-recording earbuds launch today.",
-      "u": "https://startupfortune.com/nothing-will-launch-ear-note-earbuds-with-ai-recording-on-december-8/"
+      "t": "Microsoft's Brad Smith urges Congress to pass AI safety laws in the first half of 2027.",
+      "u": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
+    },
+    {
+      "t": "Dubai GDRFA shows 14 AI tools. Visa renewals now work over WhatsApp.",
+      "u": "https://gulfnews.com/uae/dubai/dubai-gdrfa-unveils-14-ai-innovations-at-gitex-2026-1.500776194"
+    },
+    {
+      "t": "Radar: OpenAI retires custom GPTs on Fri 11 Dec. Back up your instructions.",
+      "u": "https://help.openai.com/articles/8554407"
     }
   ],
   "radar": [
     {
-      "t": "Watch for: Nothing's Ear (note) AI-recording earbuds reveal; price not yet set",
+      "t": "Watch for: Google/Samsung Gemini glasses on sale in US and Korea from $395",
       "tag": "CONFIRMED",
-      "when": "Tue 8 Dec, time TBA"
+      "when": "Thu 10 Dec"
     },
     {
-      "t": "Watch for: Tidal's planned removal of about 29M AI-made tracks",
-      "tag": "LIKELY",
-      "when": "Wed 9 Dec"
+      "t": "Watch for: OpenAI retires custom GPTs; they move to plugins and become read-only",
+      "tag": "CONFIRMED",
+      "when": "Fri 11 Dec"
     },
     {
-      "t": "Watch for: The Game Awards, GTA VI leading",
+      "t": "Watch for: Cognition AMA with Nader Dabit on AI coding in Dubai",
       "tag": "LIKELY",
-      "when": "Early Fri 11 Dec Dubai"
+      "when": "Fri 11 Dec · Dubai"
     }
   ],
   "url": "https://claude.ai/artifact/Xa6hy1UNwMXwSHAtHpgYW5"

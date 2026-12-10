@@ -1,65 +1,70 @@
 {
   "edition": "Morning Edition",
-  "date": "Wednesday, 9 December 2026",
-  "updated": "2026-12-09T07:18:48+04:00",
-  "headline": "Google's Nano Banana 3 Lets You Edit One Object at a Time",
+  "date": "Thursday, 10 December 2026",
+  "updated": "2026-12-10T07:20:00+04:00",
+  "headline": "Google's Gemini Agent Arrives in Workspace, With Claude Inside",
   "bullets": [
     {
-      "t": "Google's Nano Banana 3 edits single objects, makes 4 images at once and is live in Gemini.",
-      "u": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/"
+      "t": "Google's Gemini agent rolls out in Workspace, with AI \"minis\" and Claude models.",
+      "u": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent"
     },
     {
-      "t": "Anthropic bars Claude from code-breaking work. NYT says the flaw is in elliptic-curve encryption.",
-      "u": "https://bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness"
+      "t": "Kai Cenat signs a multi-year Amazon deal, reportedly worth up to $125M.",
+      "u": "https://deadline.com/2026/12/amazo-wide-ranging-deal-livestreamer-kai-cenat-1237243580/"
     },
     {
-      "t": "Frank Miller, creator of Sin City, 300 and Dark Knight Returns, dies at 69.",
-      "u": "https://www.thewrap.com/culture-lifestyle/culture/frank-miller-dead-batman-daredevil-comic-books/"
+      "t": "ChatGPT tops Apple's US free apps again; Gemini is second, Threads falls to sixth.",
+      "u": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/"
     },
     {
-      "t": "Canva launches Cora, an AI assistant that builds decks, sites and posts from one prompt.",
-      "u": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/"
+      "t": "Alibaba's HappyWan on Runway makes 45-second videos with sound in one go.",
+      "u": "https://runway.com/product/happywan"
     },
     {
-      "t": "Vevo will shut down by early 2027. Universal and Sony take over its work.",
-      "u": "https://stereogum.com/2531671/vevo-shutting-down-after-17-years/news"
+      "t": "OpenAI launches ChatGPT for Real Estate, with listings, follow-ups and virtual staging.",
+      "u": "https://openai.com/business/solutions/real-estate/"
     },
     {
-      "t": "YouTube CEO asks Congress to give creator studios film tax credits.",
-      "u": "https://www.tubefilter.com/2026/12/08/neal-mohan-youtube-creator-tax-breaks/"
+      "t": "UK opens a probe into Meta blocking rival AI assistants on WhatsApp.",
+      "u": "https://www.upi.com/Top_News/World-News/2026/12/09/cma-investigates-meta-ai-agents/5441796841613/"
     },
     {
-      "t": "The New York Times sues SpaceX's AI unit, saying Grok was trained on its articles.",
-      "u": "https://www.claimsjournal.com/news/national/2026/12/08/341704.htm"
+      "t": "Dubai Chamber deal gives up to 25 UAE startups Cognition credits.",
+      "u": "https://mena.entrepreneur.com/business-news/dubai-chamber-of-digital-economy-partners-with-cognition-ai-to-empower-ai-startups"
     },
     {
-      "t": "Microsoft's Brad Smith urges Congress to pass AI safety laws in the first half of 2027.",
-      "u": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
+      "t": "First Spaceballs: The New One trailer spoofs Dune and Avatar; out April 2027.",
+      "u": "https://deadline.com/2026/12/spaceballs-the-new-one-trailer-photos-1237245837/"
     },
     {
-      "t": "Dubai GDRFA shows 14 AI tools. Visa renewals now work over WhatsApp.",
-      "u": "https://gulfnews.com/uae/dubai/dubai-gdrfa-unveils-14-ai-innovations-at-gitex-2026-1.500776194"
+      "t": "Spotify cuts about 400 jobs, with up to 250 more possible in 2027.",
+      "u": "https://www.engadget.com/2340845/spotify-lays-off-400-workers-as-it-reduces-its-headcount-by-5-percent/"
     },
     {
-      "t": "Radar: OpenAI retires custom GPTs on Fri 11 Dec. Back up your instructions.",
-      "u": "https://help.openai.com/articles/8554407"
+      "t": "Radar: The Game Awards, Fri 04:30 Dubai. GTA VI leads with eight nominations.",
+      "u": "https://www.digitalcitizen.life/the-game-awards-2026-time-how-to-watch-game-of-the-year-nominees/"
     }
   ],
   "radar": [
     {
-      "t": "Watch for: Google/Samsung Gemini glasses on sale in US and Korea from $395",
+      "t": "Watch for: The Game Awards; GTA VI leads with 8 nominations, streaming free on YouTube and Twitch",
+      "tag": "CONFIRMED",
+      "when": "Fri 04:30 Dubai"
+    },
+    {
+      "t": "Watch for: TIME's 2026 Person of the Year; markets favour Zohran Mamdani",
       "tag": "CONFIRMED",
       "when": "Thu 10 Dec"
     },
     {
-      "t": "Watch for: OpenAI retires custom GPTs; they move to plugins and become read-only",
+      "t": "Watch for: OpenAI retires custom GPTs; copy your instructions out today",
       "tag": "CONFIRMED",
       "when": "Fri 11 Dec"
     },
     {
-      "t": "Watch for: Cognition AMA with Nader Dabit on AI coding in Dubai",
+      "t": "Watch for: OpenAI models arrive inside Google's Gemini agent in preview",
       "tag": "LIKELY",
-      "when": "Fri 11 Dec · Dubai"
+      "when": "Next week"
     }
   ],
   "url": "https://claude.ai/artifact/Xa6hy1UNwMXwSHAtHpgYW5"

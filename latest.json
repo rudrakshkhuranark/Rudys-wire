@@ -1,70 +1,70 @@
 {
   "edition": "Morning Edition",
-  "date": "Thursday, 10 December 2026",
-  "updated": "2026-12-10T07:20:00+04:00",
-  "headline": "Google's Gemini Agent Arrives in Workspace, With Claude Inside",
+  "date": "Friday, 11 December 2026",
+  "updated": "2026-12-11T07:11:19+04:00",
+  "headline": "TIME Names Anthropic's Dario Amodei Person of the Year",
   "bullets": [
     {
-      "t": "Google's Gemini agent rolls out in Workspace, with AI \"minis\" and Claude models.",
-      "u": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent"
+      "t": "TIME makes Anthropic's Dario Amodei its 2026 Person of the Year.",
+      "u": "https://abcnews.com/US/anthropics-dario-amodei-named-times-2026-person-year/story?id=138815382"
     },
     {
-      "t": "Kai Cenat signs a multi-year Amazon deal, reportedly worth up to $125M.",
-      "u": "https://deadline.com/2026/12/amazo-wide-ranging-deal-livestreamer-kai-cenat-1237243580/"
+      "t": "GTA VI wins four Game Awards; BioShock 4 and Witcher 4 trailers land.",
+      "u": "https://www.tomsguide.com/news/live/game-awards-2026-live-updates"
     },
     {
-      "t": "ChatGPT tops Apple's US free apps again; Gemini is second, Threads falls to sixth.",
-      "u": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/"
+      "t": "Meta's Muse agent goes live in the UAE with Careem, Noon and LuLu.",
+      "u": "https://www.thenationalnews.com/future/technology/2026/12/10/meta-launches-muse-personal-ai-agent-in-the-uae/"
     },
     {
-      "t": "Alibaba's HappyWan on Runway makes 45-second videos with sound in one go.",
-      "u": "https://runway.com/product/happywan"
+      "t": "Claude Duet drops its waitlist for paid Claude plans.",
+      "u": "https://siliconangle.com/2026/12/10/anthropics-claude-duet-ai-agent-for-work-leaves-research-preview-and-drops-its-waitlist/"
     },
     {
-      "t": "OpenAI launches ChatGPT for Real Estate, with listings, follow-ups and virtual staging.",
-      "u": "https://openai.com/business/solutions/real-estate/"
+      "t": "Google's Gemini Transcribe 1: 8-hour audio, about $0.19 an hour.",
+      "u": "https://www.testingcatalog.com/google-launches-gemini-transcribe-1-and-transcribe-live-1/"
     },
     {
-      "t": "UK opens a probe into Meta blocking rival AI assistants on WhatsApp.",
-      "u": "https://www.upi.com/Top_News/World-News/2026/12/09/cma-investigates-meta-ai-agents/5441796841613/"
+      "t": "YouTube rolls out up to three rotating thumbnails per video.",
+      "u": "https://www.tubefilter.com/2026/12/10/youtube-dynamic-thumbnails-launch/"
     },
     {
-      "t": "Dubai Chamber deal gives up to 25 UAE startups Cognition credits.",
-      "u": "https://mena.entrepreneur.com/business-news/dubai-chamber-of-digital-economy-partners-with-cognition-ai-to-empower-ai-startups"
+      "t": "DeepSeek weighs a $250B Shanghai IPO, Reuters says.",
+      "u": "https://qz.com/deepseek-shanghai-ipo-250-billion-valuation-121026"
     },
     {
-      "t": "First Spaceballs: The New One trailer spoofs Dune and Avatar; out April 2027.",
-      "u": "https://deadline.com/2026/12/spaceballs-the-new-one-trailer-photos-1237245837/"
+      "t": "James Cameron signs a film and TV deal with Skydance.",
+      "u": "https://www.avclub.com/james-cameron-signs-skydance-deal-avatar-david-ellison"
     },
     {
-      "t": "Spotify cuts about 400 jobs, with up to 250 more possible in 2027.",
-      "u": "https://www.engadget.com/2340845/spotify-lays-off-400-workers-as-it-reduces-its-headcount-by-5-percent/"
+      "t": "Werwulf reactions: Eggers' darkest film, out 25 December.",
+      "u": "https://www.comingsoon.net/movies/news/2242463-werwulf-first-reactions-robert-eggers-horror-movie"
     },
     {
-      "t": "Radar: The Game Awards, Fri 04:30 Dubai. GTA VI leads with eight nominations.",
-      "u": "https://www.digitalcitizen.life/the-game-awards-2026-time-how-to-watch-game-of-the-year-nominees/"
+      "t": "Doomsday world premiere streams on Disney+ Tue 06:00 Dubai.",
+      "u": "https://thedisneyscoop.com/disney-plus-livestream-avengers-doomsday-world-premiere-december-14/"
     }
   ],
   "radar": [
     {
-      "t": "Watch for: The Game Awards; GTA VI leads with 8 nominations, streaming free on YouTube and Twitch",
+      "t": "Watch for: Game Awards Game of the Year - can GTA VI add it to its four wins?",
       "tag": "CONFIRMED",
-      "when": "Fri 04:30 Dubai"
+      "when": "Fri morning Dubai"
     },
     {
-      "t": "Watch for: TIME's 2026 Person of the Year; markets favour Zohran Mamdani",
+      "t": "Watch for: Avengers: Doomsday world premiere, live on Disney+",
       "tag": "CONFIRMED",
-      "when": "Thu 10 Dec"
+      "when": "Tue 06:00 Dubai"
     },
     {
-      "t": "Watch for: OpenAI retires custom GPTs; copy your instructions out today",
-      "tag": "CONFIRMED",
-      "when": "Fri 11 Dec"
-    },
-    {
-      "t": "Watch for: OpenAI models arrive inside Google's Gemini agent in preview",
+      "t": "Watch for: Shah Rukh Khan's King trailer after director's countdown",
       "tag": "LIKELY",
-      "when": "Next week"
+      "when": "Mon 14 Dec"
+    },
+    {
+      "t": "Watch for: AI Tinkerers Dubai Demo Day, free, builders showing real AI projects",
+      "tag": "CONFIRMED",
+      "when": "Sun 11:30 Dubai"
     }
   ],
   "url": "https://claude.ai/artifact/Xa6hy1UNwMXwSHAtHpgYW5"

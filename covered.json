@@ -2,168 +2,6 @@
   "note": "Rolling log of stories already given to Rudy (morning, evening, alerts). Keep 7 days. A story listed here may only run again as a one-line UPDATE with a genuinely new fact.",
   "items": [
     {
-      "date": "2026-12-04",
-      "edition": "morning",
-      "key": "nvidia-board-huang",
-      "headline": "Huang admits Nvidia chips were smuggled into China"
-    },
-    {
-      "date": "2026-12-04",
-      "edition": "morning",
-      "key": "youtube-oscars-rights",
-      "headline": "YouTube will pay $415M to stream the Oscars"
-    },
-    {
-      "date": "2026-12-04",
-      "edition": "morning",
-      "key": "deepseek-closed-frontier-models",
-      "headline": "DeepSeek will keep its strongest models locked up"
-    },
-    {
-      "date": "2026-12-04",
-      "edition": "morning",
-      "key": "google-flow-veo-retirement",
-      "headline": "Google Flow retires top Veo models Saturday"
-    },
-    {
-      "date": "2026-12-04",
-      "edition": "morning",
-      "key": "kling-dolby-vision",
-      "headline": "Kling adds Dolby Vision HDR to AI video"
-    },
-    {
-      "date": "2026-12-04",
-      "edition": "morning",
-      "key": "kick-november-records",
-      "headline": "Kick breaks viewing records as GTA VI streams boom"
-    },
-    {
-      "date": "2026-12-04",
-      "edition": "morning",
-      "key": "cannes-creator-economy-forum",
-      "headline": "Cannes film market opens creator economy forum"
-    },
-    {
-      "date": "2026-12-04",
-      "edition": "morning",
-      "key": "beast-games-world-champions",
-      "headline": "MrBeast's Beast Games goes global: 196 nations, $5M"
-    },
-    {
-      "date": "2026-12-04",
-      "edition": "morning",
-      "key": "eu-meta-scam-ads-dsa",
-      "headline": "EU says Meta failed to stop deepfake scam ads"
-    },
-    {
-      "date": "2026-12-04",
-      "edition": "morning",
-      "key": "dune-part-three-reactions",
-      "headline": "Dune: Part Three's first reactions are split"
-    },
-    {
-      "date": "2026-12-04",
-      "edition": "morning",
-      "key": "dubai-shopping-festival-2026",
-      "headline": "Dubai Shopping Festival starts with nightly drone shows"
-    },
-    {
-      "date": "2026-12-04",
-      "edition": "morning",
-      "key": "cirg-ai-encryption-rumours",
-      "headline": "UPDATE: bitcoin -9% to ~$53.5K; Cloudflare PQ target 2027"
-    },
-    {
-      "date": "2026-12-04",
-      "edition": "morning",
-      "key": "villeneuve-dunesday",
-      "headline": "UPDATE: Doomsday tracking $300M+ opening"
-    },
-    {
-      "date": "2026-12-04",
-      "edition": "morning",
-      "key": "critics-choice-noms-2027",
-      "headline": "Radar: Critics Choice nominations Fri 21:00 Dubai"
-    },
-    {
-      "date": "2026-12-04",
-      "edition": "morning",
-      "key": "golden-globes-noms-2027",
-      "headline": "Radar: Golden Globe nominations Mon 17:00 Dubai"
-    },
-    {
-      "date": "2026-12-04",
-      "edition": "morning",
-      "key": "violent-night-2-box-office",
-      "headline": "Radar: Violent Night 2 opening weekend"
-    },
-    {
-      "date": "2026-12-04",
-      "edition": "morning",
-      "key": "beyond-spider-verse-trailer",
-      "headline": "Radar: Beyond the Spider-Verse trailer 7 Dec"
-    },
-    {
-      "date": "2026-12-04",
-      "edition": "morning",
-      "key": "gdg-dubai-gitex-lead-catcher",
-      "headline": "Radar: GDG Dubai AI workshop Sun 6 Dec"
-    },
-    {
-      "date": "2026-12-04",
-      "edition": "evening",
-      "key": "openai-revenue-miss",
-      "headline": "OpenAI misses its own revenue target by about 20%"
-    },
-    {
-      "date": "2026-12-04",
-      "edition": "evening",
-      "key": "anthropic-nasdaq-100",
-      "headline": "Anthropic joins the Nasdaq-100 on 21 December"
-    },
-    {
-      "date": "2026-12-04",
-      "edition": "evening",
-      "key": "dumfries-house-ai-principles",
-      "headline": "Nvidia, Google and Microsoft sign King Charles's AI rules"
-    },
-    {
-      "date": "2026-12-04",
-      "edition": "evening",
-      "key": "tiktok-shop-bfcm-2026",
-      "headline": "TikTok says creators drove $1B+ in Black Friday sales"
-    },
-    {
-      "date": "2026-12-04",
-      "edition": "evening",
-      "key": "linkedin-synthetic-survey",
-      "headline": "LinkedIn's startup survey asked no real people"
-    },
-    {
-      "date": "2026-12-04",
-      "edition": "evening",
-      "key": "nvidia-board-huang",
-      "headline": "UPDATE: Nvidia reportedly delays quarterly filing again; shares -7%"
-    },
-    {
-      "date": "2026-12-04",
-      "edition": "evening",
-      "key": "uae-rain-dec5",
-      "headline": "Radar: UAE rain Saturday, lows near 12C"
-    },
-    {
-      "date": "2026-12-04",
-      "edition": "evening",
-      "key": "anthropic-nasdaq-100",
-      "headline": "Radar: Anthropic lock-up expiry 15 Dec"
-    },
-    {
-      "date": "2026-12-04",
-      "edition": "evening",
-      "key": "openai-revenue-miss",
-      "headline": "Radar: OpenAI response to revenue report"
-    },
-    {
       "date": "2026-12-05",
       "edition": "morning",
       "key": "youtube-ai-music-demonetize",
@@ -942,6 +780,96 @@
       "edition": "morning",
       "key": "ai-tinkerers-dubai-demo-day",
       "headline": "Radar: AI Tinkerers Dubai Demo Day Sun 13 Dec"
+    },
+    {
+      "date": "2026-12-12",
+      "edition": "morning",
+      "key": "gpt-6-3-astra",
+      "headline": "OpenAI Ships GPT-6.3 Astra a Month After a Flop"
+    },
+    {
+      "date": "2026-12-12",
+      "edition": "morning",
+      "key": "anthropic-model-7-risk",
+      "headline": "Anthropic Says Its Own AI Crossed a Warning Line"
+    },
+    {
+      "date": "2026-12-12",
+      "edition": "morning",
+      "key": "instagram-edits-cloud-plus",
+      "headline": "Instagram's Edits App Adds Free Cloud and a Paid Plan"
+    },
+    {
+      "date": "2026-12-12",
+      "edition": "morning",
+      "key": "gemini-plugins-travel",
+      "headline": "Gemini Gets Plugins for Travel, Visas and Business"
+    },
+    {
+      "date": "2026-12-12",
+      "edition": "morning",
+      "key": "adobe-in-claude",
+      "headline": "Adobe's Photo Editor Now Works Inside Claude"
+    },
+    {
+      "date": "2026-12-12",
+      "edition": "morning",
+      "key": "youtube-edit-assist-chat",
+      "headline": "YouTube Tests Editing Your Video by Chatting"
+    },
+    {
+      "date": "2026-12-12",
+      "edition": "morning",
+      "key": "stake-us-kick-deals",
+      "headline": "Stake Pulls Out of the US, Ending Kick Streamer Deals"
+    },
+    {
+      "date": "2026-12-12",
+      "edition": "morning",
+      "key": "tom-brown-trump-accounts",
+      "headline": "Anthropic Co-Founder Gives Stock to 20 Million Kids"
+    },
+    {
+      "date": "2026-12-12",
+      "edition": "morning",
+      "key": "zero-ad-box-office",
+      "headline": "A Faith Film Is Set to End Hunger Games' Run"
+    },
+    {
+      "date": "2026-12-12",
+      "edition": "morning",
+      "key": "sonic-4-trailer",
+      "headline": "Sonic 4 Trailer Sets a Video-Game Movie Record"
+    },
+    {
+      "date": "2026-12-12",
+      "edition": "morning",
+      "key": "dubai-chamber-elevenlabs",
+      "headline": "ElevenLabs Offers Credits to Dubai Chamber Startups"
+    },
+    {
+      "date": "2026-12-12",
+      "edition": "morning",
+      "key": "nvidia-board-huang",
+      "headline": "UPDATE: Lawmakers from both parties say Huang shouldn't be CEO; shares below pre-return level"
+    },
+    {
+      "date": "2026-12-12",
+      "edition": "morning",
+      "key": "zero-ad-box-office",
+      "headline": "Radar: Sunday box office estimates"
+    },
+    {
+      "date": "2026-12-12",
+      "edition": "morning",
+      "key": "instinct-whatsapp-block",
+      "headline": "Radar: Meta cuts Instinct off WhatsApp Mon 14 Dec"
+    },
+    {
+      "date": "2026-12-12",
+      "edition": "morning",
+      "key": "apple-homeview-27-3",
+      "headline": "Radar: HomeView 27.3 AI chatbot voice chat early next week"
     }
   ]
 }

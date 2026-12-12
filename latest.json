@@ -1,70 +1,65 @@
 {
   "edition": "Morning Edition",
-  "date": "Friday, 11 December 2026",
-  "updated": "2026-12-11T07:11:19+04:00",
-  "headline": "TIME Names Anthropic's Dario Amodei Person of the Year",
+  "date": "Saturday, 12 December 2026",
+  "updated": "2026-12-12T07:16:42+04:00",
+  "headline": "OpenAI Ships GPT-6.3 Astra a Month After a Flop",
   "bullets": [
     {
-      "t": "TIME makes Anthropic's Dario Amodei its 2026 Person of the Year.",
-      "u": "https://abcnews.com/US/anthropics-dario-amodei-named-times-2026-person-year/story?id=138815382"
+      "t": "OpenAI ships GPT-6.3 Astra: video and sound input, 3x limits for Plus.",
+      "u": "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/"
     },
     {
-      "t": "GTA VI wins four Game Awards; BioShock 4 and Witcher 4 trailers land.",
-      "u": "https://www.tomsguide.com/news/live/game-awards-2026-live-updates"
+      "t": "Anthropic's Model 7 trips a risk line; next big training run slips to January.",
+      "u": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/"
     },
     {
-      "t": "Meta's Muse agent goes live in the UAE with Careem, Noon and LuLu.",
-      "u": "https://www.thenationalnews.com/future/technology/2026/12/10/meta-launches-muse-personal-ai-agent-in-the-uae/"
+      "t": "Instagram Edits: 10GB free cloud storage; Edits Plus is $4.99/month.",
+      "u": "https://petapixel.com/2026/12/11/instagram-expands-its-video-editing-app-offering-free-cloud-storage/"
     },
     {
-      "t": "Claude Duet drops its waitlist for paid Claude plans.",
-      "u": "https://siliconangle.com/2026/12/10/anthropics-claude-duet-ai-agent-for-work-leaves-research-preview-and-drops-its-waitlist/"
+      "t": "Gemini plugins book trips, check visas and compare rivals' prices.",
+      "u": "https://www.androidauthority.com/gemini-app-plugins-launch-3745300/"
     },
     {
-      "t": "Google's Gemini Transcribe 1: 8-hour audio, about $0.19 an hour.",
-      "u": "https://www.testingcatalog.com/google-launches-gemini-transcribe-1-and-transcribe-live-1/"
+      "t": "Adobe's photo editor now works inside Claude, free plan included.",
+      "u": "https://www.theneuron.ai/news/adobe-brings-photoshop-tools-to-copilot-cowork-and-expands-photo-editing-in-claude/"
     },
     {
-      "t": "YouTube rolls out up to three rotating thumbnails per video.",
-      "u": "https://www.tubefilter.com/2026/12/10/youtube-dynamic-thumbnails-launch/"
+      "t": "YouTube tests editing Shorts by chatting; not in the UAE yet.",
+      "u": "https://www.socialmediatoday.com/news/youtube-tests-conversational-ai-editing-tools/877032/"
     },
     {
-      "t": "DeepSeek weighs a $250B Shanghai IPO, Reuters says.",
-      "u": "https://qz.com/deepseek-shanghai-ipo-250-billion-valuation-121026"
+      "t": "Stake quits the US and ends its Kick streamer deals.",
+      "u": "https://www.gambling.com/us/news/stake-to-stop-new-us-sign-ups-on-december-11"
     },
     {
-      "t": "James Cameron signs a film and TV deal with Skydance.",
-      "u": "https://www.avclub.com/james-cameron-signs-skydance-deal-avatar-david-ellison"
+      "t": "Anthropic's Tom Brown gives shares to nearly 20 million US kids.",
+      "u": "https://fortune.com/2026/12/11/dad-little-money-savings-anthropic-cofounder-tom-brown-stock-20-million-kids/"
     },
     {
-      "t": "Werwulf reactions: Eggers' darkest film, out 25 December.",
-      "u": "https://www.comingsoon.net/movies/news/2242463-werwulf-first-reactions-robert-eggers-horror-movie"
+      "t": "Zero A.D. projected near $13.5M, set to end Hunger Games' No. 1 run.",
+      "u": "https://deadline.com/2026/12/box-office-zero-a-d-birth-of-christ-hunger-games-1237248222/"
     },
     {
-      "t": "Doomsday world premiere streams on Disney+ Tue 06:00 Dubai.",
-      "u": "https://thedisneyscoop.com/disney-plus-livestream-avengers-doomsday-world-premiere-december-14/"
+      "t": "Sonic 4 trailer: 161M views in 24 hours, a game-movie record.",
+      "u": "https://variety.com/2026/film/news/sonic-hedgehog-4-trailer-biggest-ever-video-game-movie-1236972114/"
     }
   ],
   "radar": [
     {
-      "t": "Watch for: Game Awards Game of the Year - can GTA VI add it to its four wins?",
-      "tag": "CONFIRMED",
-      "when": "Fri morning Dubai"
-    },
-    {
-      "t": "Watch for: Avengers: Doomsday world premiere, live on Disney+",
-      "tag": "CONFIRMED",
-      "when": "Tue 06:00 Dubai"
-    },
-    {
-      "t": "Watch for: Shah Rukh Khan's King trailer after director's countdown",
+      "t": "Watch for: Sunday box office estimates confirming whether Zero A.D. beat Hunger Games.",
       "tag": "LIKELY",
+      "when": "Sun 21:00-23:00 Dubai"
+    },
+    {
+      "t": "Watch for: Meta cutting rival AI assistant Instinct off WhatsApp in the US and India.",
+      "tag": "CONFIRMED",
       "when": "Mon 14 Dec"
     },
     {
-      "t": "Watch for: AI Tinkerers Dubai Demo Day, free, builders showing real AI projects",
-      "tag": "CONFIRMED",
-      "when": "Sun 11:30 Dubai"
+      "t": "Watch for: Apple HomeView 27.3 with ChatGPT, Gemini and Claude voice chat going public.",
+      "tag": "LIKELY",
+      "when": "Early next week"
     }
   ],
   "url": "https://claude.ai/artifact/Xa6hy1UNwMXwSHAtHpgYW5"

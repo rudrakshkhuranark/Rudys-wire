@@ -1,65 +1,70 @@
 {
   "edition": "Morning Edition",
-  "date": "Saturday, 12 December 2026",
-  "updated": "2026-12-12T07:16:42+04:00",
-  "headline": "OpenAI Ships GPT-6.3 Astra a Month After a Flop",
+  "date": "Sunday, 13 December 2026",
+  "updated": "2026-12-13T07:16:45+04:00",
+  "headline": "OpenAI Claims AI Proved the Riemann Hypothesis",
   "bullets": [
     {
-      "t": "OpenAI ships GPT-6.3 Astra: video and sound input, 3x limits for Plus.",
-      "u": "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/"
+      "t": "OpenAI posts 12 AI-written papers claiming Riemann and abc proofs — unchecked.",
+      "u": "https://runtimewire.com/article/openai-claims-proofs-of-12-open-problems-in-new-math-repository-release"
     },
     {
-      "t": "Anthropic's Model 7 trips a risk line; next big training run slips to January.",
-      "u": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/"
+      "t": "ElevenLabs' new connector makes voiceovers, music and video from inside Claude.",
+      "u": "https://aicrier.com/post/fho3navajlvyg2x3w1ik"
     },
     {
-      "t": "Instagram Edits: 10GB free cloud storage; Edits Plus is $4.99/month.",
-      "u": "https://petapixel.com/2026/12/11/instagram-expands-its-video-editing-app-offering-free-cloud-storage/"
+      "t": "MrBeast launches Tastebuds, a food channel built around other creators.",
+      "u": "https://www.businessinsider.com/mrbeast-food-channel-tastebuds-youtube-airrack-jesser-connor-caine-2026-12"
     },
     {
-      "t": "Gemini plugins book trips, check visas and compare rivals' prices.",
-      "u": "https://www.androidauthority.com/gemini-app-plugins-launch-3745300/"
+      "t": "Midjourney V9 is now default: live previews, 4K upscaler, better text.",
+      "u": "https://alphasignal.ai/news/midjourney-v9-ships-4k-upscaling-live-previews-and-thinking-mode"
     },
     {
-      "t": "Adobe's photo editor now works inside Claude, free plan included.",
-      "u": "https://www.theneuron.ai/news/adobe-brings-photoshop-tools-to-copilot-cowork-and-expands-photo-editing-in-claude/"
+      "t": "Rome row over MrBeast's €2M Colosseum finale for Beast Games.",
+      "u": "https://www.netinfluencer.com/mrbeast-colosseum-beast-games-rome-culture-ministry/"
     },
     {
-      "t": "YouTube tests editing Shorts by chatting; not in the UAE yet.",
-      "u": "https://www.socialmediatoday.com/news/youtube-tests-conversational-ai-editing-tools/877032/"
+      "t": "Google pauses work with AI trainer Mercor amid China data fears.",
+      "u": "https://www.forbes.com/sites/rashishrivastava/2026/12/11/google-pauses-work-with-ai-data-labeler-mercor/"
     },
     {
-      "t": "Stake quits the US and ends its Kick streamer deals.",
-      "u": "https://www.gambling.com/us/news/stake-to-stop-new-us-sign-ups-on-december-11"
+      "t": "Most planned Texas AI data centres have no customer yet.",
+      "u": "https://www.bloomberg.com/news/articles/2026-12-11/most-data-centers-planned-for-texas-don-t-yet-have-customers"
     },
     {
-      "t": "Anthropic's Tom Brown gives shares to nearly 20 million US kids.",
-      "u": "https://fortune.com/2026/12/11/dad-little-money-savings-anthropic-cofounder-tom-brown-stock-20-million-kids/"
+      "t": "Character.AI may hold chats from 100M+ possibly underage users.",
+      "u": "https://www.reuters.com/legal/litigation/characterai-may-have-chat-data-over-100-million-young-users-watchdog-says-2026-12-11/"
     },
     {
-      "t": "Zero A.D. projected near $13.5M, set to end Hunger Games' No. 1 run.",
-      "u": "https://deadline.com/2026/12/box-office-zero-a-d-birth-of-christ-hunger-games-1237248222/"
+      "t": "Chalamet and Guadagnino reunite for WWII noir Five Decembers.",
+      "u": "https://deadline.com/2026/12/universal-five-decembers-timothee-chalamet-luca-guadagnino-1237248376/"
     },
     {
-      "t": "Sonic 4 trailer: 161M views in 24 hours, a game-movie record.",
-      "u": "https://variety.com/2026/film/news/sonic-hedgehog-4-trailer-biggest-ever-video-game-movie-1236972114/"
+      "t": "Apexx payment breach hits Ryanair, Virgin Atlantic and Jet2 customers.",
+      "u": "https://www.ft.com/content/bf4f5eb7-5827-43ec-bcb6-9d2088050674"
     }
   ],
   "radar": [
     {
-      "t": "Watch for: Sunday box office estimates confirming whether Zero A.D. beat Hunger Games.",
-      "tag": "LIKELY",
-      "when": "Sun 21:00-23:00 Dubai"
-    },
-    {
-      "t": "Watch for: Meta cutting rival AI assistant Instinct off WhatsApp in the US and India.",
+      "t": "Watch for: AI Tinkerers Dubai Demo Day — live AI builds, RSVP screened",
       "tag": "CONFIRMED",
-      "when": "Mon 14 Dec"
+      "when": "Sun 11:30 Dubai"
     },
     {
-      "t": "Watch for: Apple HomeView 27.3 with ChatGPT, Gemini and Claude voice chat going public.",
+      "t": "Watch for: Sunday box office — Zero A.D. projected ~$14.85M to end Hunger Games' No. 1 run",
       "tag": "LIKELY",
-      "when": "Early next week"
+      "when": "Sun ~21:00 Dubai"
+    },
+    {
+      "t": "Watch for: first mathematician verdicts on OpenAI's Riemann and abc papers",
+      "tag": "LIKELY",
+      "when": ""
+    },
+    {
+      "t": "Watch for: Beast Games season 3 premieres on Prime Video",
+      "tag": "CONFIRMED",
+      "when": "Wed 16 Dec"
     }
   ],
   "url": "https://claude.ai/artifact/Xa6hy1UNwMXwSHAtHpgYW5"

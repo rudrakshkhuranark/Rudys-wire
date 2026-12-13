@@ -2,144 +2,6 @@
   "note": "Rolling log of stories already given to Rudy (morning, evening, alerts). Keep 7 days. A story listed here may only run again as a one-line UPDATE with a genuinely new fact.",
   "items": [
     {
-      "date": "2026-12-05",
-      "edition": "morning",
-      "key": "youtube-ai-music-demonetize",
-      "headline": "YouTube stops paying for fully AI-made music"
-    },
-    {
-      "date": "2026-12-05",
-      "edition": "morning",
-      "key": "critics-choice-noms-2027",
-      "headline": "The Odyssey sets a Critics Choice record: 19 nominations"
-    },
-    {
-      "date": "2026-12-05",
-      "edition": "morning",
-      "key": "google-pillowfort",
-      "headline": "Google's Pillowfort turns a sentence into a playable game"
-    },
-    {
-      "date": "2026-12-05",
-      "edition": "morning",
-      "key": "magicpath-juice-1",
-      "headline": "Juice-1: an AI designer your coding assistant can call"
-    },
-    {
-      "date": "2026-12-05",
-      "edition": "morning",
-      "key": "claude-web-redesign",
-      "headline": "Claude tests a new look on the web"
-    },
-    {
-      "date": "2026-12-05",
-      "edition": "morning",
-      "key": "fake-mcp-servers-crypto",
-      "headline": "Fake MCP tools on GitHub steal crypto"
-    },
-    {
-      "date": "2026-12-05",
-      "edition": "morning",
-      "key": "tiktok-year-in-review-2026",
-      "headline": "TikTok: 94% of 2026's hit songs went viral there first"
-    },
-    {
-      "date": "2026-12-05",
-      "edition": "morning",
-      "key": "gptzero-linkedin-ai-posts",
-      "headline": "42% of LinkedIn posts fully AI-written, detector says"
-    },
-    {
-      "date": "2026-12-05",
-      "edition": "morning",
-      "key": "cognition-78bn-raise",
-      "headline": "Devin maker Cognition triples its value to $78B"
-    },
-    {
-      "date": "2026-12-05",
-      "edition": "morning",
-      "key": "violent-night-2-box-office",
-      "headline": "Violent Night 2 stumbles; Hunger Games nears half a billion"
-    },
-    {
-      "date": "2026-12-05",
-      "edition": "morning",
-      "key": "openai-revenue-miss",
-      "headline": "UPDATE: Brockman memo makes revenue the North Star"
-    },
-    {
-      "date": "2026-12-05",
-      "edition": "morning",
-      "key": "nvidia-board-huang",
-      "headline": "UPDATE: CNBC: Nvidia A800 chips trained AI for satellites used by Iran"
-    },
-    {
-      "date": "2026-12-05",
-      "edition": "morning",
-      "key": "violent-night-2-box-office",
-      "headline": "Radar: Violent Night 2 opening, Hunger Games $500M WW"
-    },
-    {
-      "date": "2026-12-05",
-      "edition": "morning",
-      "key": "abu-dhabi-gp-2026",
-      "headline": "Radar: Abu Dhabi Grand Prix and Yasalam Sun 6 Dec"
-    },
-    {
-      "date": "2026-12-05",
-      "edition": "morning",
-      "key": "claude-web-redesign",
-      "headline": "Radar: Claude web redesign wider rollout"
-    },
-    {
-      "date": "2026-12-05",
-      "edition": "evening",
-      "key": "eu-ai-act-probes-openai-anthropic",
-      "headline": "EU readies first AI Act probes into OpenAI, Anthropic"
-    },
-    {
-      "date": "2026-12-05",
-      "edition": "evening",
-      "key": "openai-apollo-evaluator-access",
-      "headline": "OpenAI is squeezing its outside safety testers, Apollo says"
-    },
-    {
-      "date": "2026-12-05",
-      "edition": "evening",
-      "key": "tsmc-arizona-100bn",
-      "headline": "TSMC adds $100 billion more to Arizona chip plants"
-    },
-    {
-      "date": "2026-12-05",
-      "edition": "evening",
-      "key": "comfy-agent-desktop",
-      "headline": "Comfy's AI helper now runs in the desktop app"
-    },
-    {
-      "date": "2026-12-05",
-      "edition": "evening",
-      "key": "golightly-lily-collins-hepburn",
-      "headline": "Lily Collins will play Audrey Hepburn in Golightly"
-    },
-    {
-      "date": "2026-12-05",
-      "edition": "evening",
-      "key": "nvidia-board-huang",
-      "headline": "UPDATE: Trump says 'nothing criminal' in Huang testimony"
-    },
-    {
-      "date": "2026-12-05",
-      "edition": "evening",
-      "key": "eu-ai-act-probes-openai-anthropic",
-      "headline": "Radar: EU decision on formal AI Act cases Dec/Jan"
-    },
-    {
-      "date": "2026-12-05",
-      "edition": "evening",
-      "key": "dubai-create-ai-agents-championship",
-      "headline": "Radar: Create AI Agents Championship entries close in December"
-    },
-    {
       "date": "2026-12-06",
       "edition": "morning",
       "key": "cirg-ai-encryption-rumours",
@@ -870,6 +732,90 @@
       "edition": "morning",
       "key": "apple-homeview-27-3",
       "headline": "Radar: HomeView 27.3 AI chatbot voice chat early next week"
+    },
+    {
+      "date": "2026-12-13",
+      "edition": "morning",
+      "key": "openai-riemann-abc-proofs",
+      "headline": "OpenAI Claims AI Proved the Riemann Hypothesis"
+    },
+    {
+      "date": "2026-12-13",
+      "edition": "morning",
+      "key": "elevenlabs-creative-mcp",
+      "headline": "ElevenLabs Now Makes Voice, Music and Video Inside Claude"
+    },
+    {
+      "date": "2026-12-13",
+      "edition": "morning",
+      "key": "mrbeast-tastebuds",
+      "headline": "MrBeast Launches a Food Channel Without Himself in Charge"
+    },
+    {
+      "date": "2026-12-13",
+      "edition": "morning",
+      "key": "midjourney-v9",
+      "headline": "Midjourney's V9 Is Now the Default"
+    },
+    {
+      "date": "2026-12-13",
+      "edition": "morning",
+      "key": "mrbeast-colosseum-beast-games",
+      "headline": "Rome Fights Over MrBeast's €2 Million Colosseum Finale"
+    },
+    {
+      "date": "2026-12-13",
+      "edition": "morning",
+      "key": "google-mercor-pause",
+      "headline": "Google Pauses Work With AI Trainer Mercor"
+    },
+    {
+      "date": "2026-12-13",
+      "edition": "morning",
+      "key": "texas-data-centres-no-customers",
+      "headline": "Most Planned Texas AI Data Centres Have No Customer"
+    },
+    {
+      "date": "2026-12-13",
+      "edition": "morning",
+      "key": "characterai-young-users-data",
+      "headline": "Character.AI May Hold Chats of 100M Young Users"
+    },
+    {
+      "date": "2026-12-13",
+      "edition": "morning",
+      "key": "five-decembers-chalamet",
+      "headline": "Chalamet and Guadagnino Reunite for Five Decembers"
+    },
+    {
+      "date": "2026-12-13",
+      "edition": "morning",
+      "key": "apexx-airline-breach",
+      "headline": "Airline Payment Processor Breach Hits Ryanair, Virgin"
+    },
+    {
+      "date": "2026-12-13",
+      "edition": "morning",
+      "key": "ai-tinkerers-dubai-demo-day",
+      "headline": "Radar: AI Tinkerers Dubai Demo Day Sun 13 Dec"
+    },
+    {
+      "date": "2026-12-13",
+      "edition": "morning",
+      "key": "zero-ad-box-office",
+      "headline": "Radar: Sunday box office actuals"
+    },
+    {
+      "date": "2026-12-13",
+      "edition": "morning",
+      "key": "openai-riemann-abc-proofs",
+      "headline": "Radar: mathematician verdicts on OpenAI proofs"
+    },
+    {
+      "date": "2026-12-13",
+      "edition": "morning",
+      "key": "beast-games-s3",
+      "headline": "Radar: Beast Games S3 premiere Wed 16 Dec"
     }
   ]
 }

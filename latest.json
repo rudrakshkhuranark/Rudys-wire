@@ -1,70 +1,70 @@
 {
   "edition": "Morning Edition",
-  "date": "Sunday, 13 December 2026",
-  "updated": "2026-12-13T07:16:45+04:00",
-  "headline": "OpenAI Claims AI Proved the Riemann Hypothesis",
+  "date": "Monday, 14 December 2026",
+  "updated": "2026-12-14T07:15:00+04:00",
+  "headline": "Apple Plans Its Biggest Product Year Ever for 2027",
   "bullets": [
     {
-      "t": "OpenAI posts 12 AI-written papers claiming Riemann and abc proofs — unchecked.",
-      "u": "https://runtimewire.com/article/openai-claims-proofs-of-12-open-problems-in-new-math-repository-release"
+      "t": "Apple plans a record 2027: more iPhones, smart glasses, camera AirPods (Bloomberg)",
+      "u": "https://www.bloomberg.com/news/newsletters/2026-12-13/apple-2027-product-roadmap-iphone-20-glasses-robot-m7-ios-28-multitasking"
     },
     {
-      "t": "ElevenLabs' new connector makes voiceovers, music and video from inside Claude.",
-      "u": "https://aicrier.com/post/fho3navajlvyg2x3w1ik"
+      "t": "WSJ: OpenAI missed nearly all its year-end sales targets",
+      "u": "https://gizmodo.com/openai-has-reportedly-had-a-bad-couple-months-business-wise-2000852109"
     },
     {
-      "t": "MrBeast launches Tastebuds, a food channel built around other creators.",
-      "u": "https://www.businessinsider.com/mrbeast-food-channel-tastebuds-youtube-airrack-jesser-connor-caine-2026-12"
+      "t": "Avengers cast crashed Kai Cenat's Marvel marathon; Downey ended the stream",
+      "u": "https://kotaku.com/doomsday-cast-caps-off-kai-cenats-avengers-marathon-despite-the-streamer-dozing-off-halfway-through-2001008171"
     },
     {
-      "t": "Midjourney V9 is now default: live previews, 4K upscaler, better text.",
-      "u": "https://alphasignal.ai/news/midjourney-v9-ships-4k-upscaling-live-previews-and-thinking-mode"
+      "t": "YouTube tests \"Levels\" that reward tips during livestreams",
+      "u": "https://ppc.land/youtube-tests-5-minute-live-stream-levels-that-unlock-permanent-emojis/"
     },
     {
-      "t": "Rome row over MrBeast's €2M Colosseum finale for Beast Games.",
-      "u": "https://www.netinfluencer.com/mrbeast-colosseum-beast-games-rome-culture-ministry/"
+      "t": "China's leaders, Xi included, warn of an AI bubble",
+      "u": "https://finance.yahoo.com/economy/policy/articles/ai-bust-threat-gets-xi-050001762.html"
     },
     {
-      "t": "Google pauses work with AI trainer Mercor amid China data fears.",
-      "u": "https://www.forbes.com/sites/rashishrivastava/2026/12/11/google-pauses-work-with-ai-data-labeler-mercor/"
+      "t": "Lee Majors, star of The Six Million Dollar Man, dies at 87",
+      "u": "https://www.pbs.org/newshour/arts/lee-majors-star-of-the-six-million-dollar-man-and-the-fall-guy-dies-at-87"
     },
     {
-      "t": "Most planned Texas AI data centres have no customer yet.",
-      "u": "https://www.bloomberg.com/news/articles/2026-12-11/most-data-centers-planned-for-texas-don-t-yet-have-customers"
+      "t": "LA's Beyond Fest would \"rather fold\" than show AI films",
+      "u": "https://deadline.com/2026/12/beyond-fest-rather-fold-than-spotlight-ai-generated-films-1237248885"
     },
     {
-      "t": "Character.AI may hold chats from 100M+ possibly underage users.",
-      "u": "https://www.reuters.com/legal/litigation/characterai-may-have-chat-data-over-100-million-young-users-watchdog-says-2026-12-11/"
+      "t": "Dubai approves a record Dh403.5bn budget, with money for AI",
+      "u": "https://www.thenationalnews.com/business/economy/2026/12/13/dubai-approves-its-largest-ever-budget-with-spending-of-dh4035bn/"
     },
     {
-      "t": "Chalamet and Guadagnino reunite for WWII noir Five Decembers.",
-      "u": "https://deadline.com/2026/12/universal-five-decembers-timothee-chalamet-luca-guadagnino-1237248376/"
+      "t": "Radar: Avengers: Doomsday world premiere streams Tue 06:00 Dubai",
+      "u": "https://themainstreetmouse.com/2026/12/10/avengers-doomsday-world-premiere-livestream-disney-plus/"
     },
     {
-      "t": "Apexx payment breach hits Ryanair, Virgin Atlantic and Jet2 customers.",
-      "u": "https://www.ft.com/content/bf4f5eb7-5827-43ec-bcb6-9d2088050674"
+      "t": "Radar: SRK's 4-minute \"King\" trailer drops today",
+      "u": "https://www.newsbytesapp.com/news/entertainment/anand-confirms-4-minute-king-trailer-lands-on-december-14/tldr"
     }
   ],
   "radar": [
     {
-      "t": "Watch for: AI Tinkerers Dubai Demo Day — live AI builds, RSVP screened",
-      "tag": "CONFIRMED",
-      "when": "Sun 11:30 Dubai"
-    },
-    {
-      "t": "Watch for: Sunday box office — Zero A.D. projected ~$14.85M to end Hunger Games' No. 1 run",
+      "t": "Watch for: Avengers: Doomsday world premiere, live on Disney+, first reactions after",
       "tag": "LIKELY",
-      "when": "Sun ~21:00 Dubai"
+      "when": "Tue 06:00 Dubai"
     },
     {
-      "t": "Watch for: first mathematician verdicts on OpenAI's Riemann and abc papers",
-      "tag": "LIKELY",
-      "when": ""
-    },
-    {
-      "t": "Watch for: Beast Games season 3 premieres on Prime Video",
+      "t": "Watch for: SRK's \"King\" trailer online today; exact time not confirmed",
       "tag": "CONFIRMED",
-      "when": "Wed 16 Dec"
+      "when": "Mon, time TBC"
+    },
+    {
+      "t": "Watch for: iOS 27.3 with Siri acting inside apps",
+      "tag": "LIKELY",
+      "when": "Mon ~22:00 Dubai"
+    },
+    {
+      "t": "Watch for: Doomsday (Wed) and Dune: Part Three (Thu) open in UAE cinemas",
+      "tag": "LIKELY",
+      "when": "Wed 16 & Thu 17 Dec"
     }
   ],
   "url": "https://claude.ai/artifact/Xa6hy1UNwMXwSHAtHpgYW5"

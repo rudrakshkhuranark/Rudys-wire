@@ -1,70 +1,65 @@
 {
   "edition": "Morning Edition",
-  "date": "Monday, 14 December 2026",
-  "updated": "2026-12-14T07:15:00+04:00",
-  "headline": "Apple Plans Its Biggest Product Year Ever for 2027",
+  "date": "Tuesday, 15 December 2026",
+  "updated": "2026-12-15T07:15:48+04:00",
+  "headline": "ChatGPT Can Now Drive Your Mac While You Talk",
   "bullets": [
     {
-      "t": "Apple plans a record 2027: more iPhones, smart glasses, camera AirPods (Bloomberg)",
-      "u": "https://www.bloomberg.com/news/newsletters/2026-12-13/apple-2027-product-roadmap-iphone-20-glasses-robot-m7-ios-28-multitasking"
+      "t": "OpenAI's Skydive lets ChatGPT click and type on your Mac by voice; Pro and Business Premium first",
+      "u": "https://openai.com/index/meet-skydive/"
     },
     {
-      "t": "WSJ: OpenAI missed nearly all its year-end sales targets",
-      "u": "https://gizmodo.com/openai-has-reportedly-had-a-bad-couple-months-business-wise-2000852109"
+      "t": "Meta outage took Instagram, WhatsApp and Facebook down for hours on Monday; Meta says no cyberattack",
+      "u": "https://www.ibtimes.co.uk/meta-platforms-instagram-facebook-whatsapp-disruption-1838515"
     },
     {
-      "t": "Avengers cast crashed Kai Cenat's Marvel marathon; Downey ended the stream",
-      "u": "https://kotaku.com/doomsday-cast-caps-off-kai-cenats-avengers-marathon-despite-the-streamer-dozing-off-halfway-through-2001008171"
+      "t": "'Dunesday': AMC's record $100M+ presales; ~$1.07B global opening forecast for Friday",
+      "u": "https://www.thepinknews.com/2026/12/14/dunesday-presales-2026/"
     },
     {
-      "t": "YouTube tests \"Levels\" that reward tips during livestreams",
-      "u": "https://ppc.land/youtube-tests-5-minute-live-stream-levels-that-unlock-permanent-emojis/"
+      "t": "Kling 4.5 Preview makes 45-second AI videos, with a cheap 480p draft mode",
+      "u": "https://indiantelevision.com/technology/kling-ai-launches-4-5-preview-with-45-second-video-generation/"
     },
     {
-      "t": "China's leaders, Xi included, warn of an AI bubble",
-      "u": "https://finance.yahoo.com/economy/policy/articles/ai-bust-threat-gets-xi-050001762.html"
+      "t": "Disney+ will show curated TikTok creator videos in its app from this week",
+      "u": "https://www.thestar.com.my/tech/tech-news/2026/12/15/disney-tiktok-to-bring-short-form-creator-videos-to-disney-streaming-service"
     },
     {
-      "t": "Lee Majors, star of The Six Million Dollar Man, dies at 87",
-      "u": "https://www.pbs.org/newshour/arts/lee-majors-star-of-the-six-million-dollar-man-and-the-fall-guy-dies-at-87"
+      "t": "Kapwing estimate: MrBeast made ~$414K from GTA VI streams in a month; #20 made ~$20K",
+      "u": "https://beebom.com/gta-6-creator-earnings-revealed-report"
     },
     {
-      "t": "LA's Beyond Fest would \"rather fold\" than show AI films",
-      "u": "https://deadline.com/2026/12/beyond-fest-rather-fold-than-spotlight-ai-generated-films-1237248885"
+      "t": "Perplexity now valued at $35B, with Nvidia a major backer",
+      "u": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia"
     },
     {
-      "t": "Dubai approves a record Dh403.5bn budget, with money for AI",
-      "u": "https://www.thenationalnews.com/business/economy/2026/12/13/dubai-approves-its-largest-ever-budget-with-spending-of-dh4035bn/"
+      "t": "Claude can now build custom home-screen widgets on iPhone and Android",
+      "u": "https://www.digitaltrends.com/cool-tech/claude-now-creates-home-screen-widgets-for-you-i-just-tried-it-and-love-the-convenience/"
     },
     {
-      "t": "Radar: Avengers: Doomsday world premiere streams Tue 06:00 Dubai",
-      "u": "https://themainstreetmouse.com/2026/12/10/avengers-doomsday-world-premiere-livestream-disney-plus/"
+      "t": "Radar: SRK's King trailer lands today at 10:45 Dubai",
+      "u": "https://www.bollywoodhungama.com/news/bollywood/shah-rukh-khan-confirms-king-trailer-release-on-december-15-to-be-out-at-1215-pm/"
     },
     {
-      "t": "Radar: SRK's 4-minute \"King\" trailer drops today",
-      "u": "https://www.newsbytesapp.com/news/entertainment/anand-confirms-4-minute-king-trailer-lands-on-december-14/tldr"
+      "t": "Radar: first Avengers: Doomsday reactions expected around 10:00 Dubai today",
+      "u": "https://www.churchofnerds.com/blogs/news/avengers-doomsday-reviews-embargo-first-reactions-release-date"
     }
   ],
   "radar": [
     {
-      "t": "Watch for: Avengers: Doomsday world premiere, live on Disney+, first reactions after",
+      "t": "Watch for: first Avengers: Doomsday social reactions after the LA premiere",
       "tag": "LIKELY",
-      "when": "Tue 06:00 Dubai"
+      "when": "Tue 10:00 Dubai"
     },
     {
-      "t": "Watch for: SRK's \"King\" trailer online today; exact time not confirmed",
+      "t": "Watch for: Shah Rukh Khan's King trailer",
       "tag": "CONFIRMED",
-      "when": "Mon, time TBC"
+      "when": "Tue 10:45 Dubai"
     },
     {
-      "t": "Watch for: iOS 27.3 with Siri acting inside apps",
-      "tag": "LIKELY",
-      "when": "Mon ~22:00 Dubai"
-    },
-    {
-      "t": "Watch for: Doomsday (Wed) and Dune: Part Three (Thu) open in UAE cinemas",
-      "tag": "LIKELY",
-      "when": "Wed 16 & Thu 17 Dec"
+      "t": "Watch for: Higgsfield's December sale on yearly plans ends",
+      "tag": "CONFIRMED",
+      "when": "Wed 04:00 Dubai"
     }
   ],
   "url": "https://claude.ai/artifact/Xa6hy1UNwMXwSHAtHpgYW5"

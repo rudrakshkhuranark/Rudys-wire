@@ -2,156 +2,6 @@
   "note": "Rolling log of stories already given to Rudy (morning, evening, alerts). Keep 7 days. A story listed here may only run again as a one-line UPDATE with a genuinely new fact.",
   "items": [
     {
-      "date": "2026-12-08",
-      "edition": "morning",
-      "key": "spacex-tesla-merger",
-      "headline": "Tesla and SpaceX Call Off Their Trillion-Dollar Merger"
-    },
-    {
-      "date": "2026-12-08",
-      "edition": "morning",
-      "key": "ai-pause-debate-amodei",
-      "headline": "AI Bosses Now Openly Debate Hitting Pause"
-    },
-    {
-      "date": "2026-12-08",
-      "edition": "morning",
-      "key": "higgsfield-15bn-valuation",
-      "headline": "Higgsfield Nears a $15 Billion Valuation"
-    },
-    {
-      "date": "2026-12-08",
-      "edition": "morning",
-      "key": "elevenlabs-flows-video-editor",
-      "headline": "ElevenLabs Flows Can Now Edit Whole Videos"
-    },
-    {
-      "date": "2026-12-08",
-      "edition": "morning",
-      "key": "claude-car-audio-diagnosis",
-      "headline": "Claude Diagnosed a Car Fault From a Recording"
-    },
-    {
-      "date": "2026-12-08",
-      "edition": "morning",
-      "key": "interoperable-context-consortium",
-      "headline": "Nvidia, OpenAI, Microsoft Want AI Agents to Share Notes"
-    },
-    {
-      "date": "2026-12-08",
-      "edition": "morning",
-      "key": "arc-prize-2026-results",
-      "headline": "First ARC Prize Grand Prize Finally Claimed"
-    },
-    {
-      "date": "2026-12-08",
-      "edition": "morning",
-      "key": "curry-barker-anything-but-ghosts",
-      "headline": "YouTuber-Turned-Director Curry Barker Adds David Harbour"
-    },
-    {
-      "date": "2026-12-08",
-      "edition": "morning",
-      "key": "anything-app-builder-shutdown",
-      "headline": "App Builder Anything Shuts Down, Second in a Month"
-    },
-    {
-      "date": "2026-12-08",
-      "edition": "morning",
-      "key": "dubai-ai-assistant-services",
-      "headline": "Dubai's AI Assistant Can Now Finish Services For You"
-    },
-    {
-      "date": "2026-12-08",
-      "edition": "morning",
-      "key": "nvidia-board-huang",
-      "headline": "UPDATE: Teter told Congress he informed Huang 'right away', contradicting Huang"
-    },
-    {
-      "date": "2026-12-08",
-      "edition": "morning",
-      "key": "cirg-ai-encryption-rumours",
-      "headline": "UPDATE: NSA weighs clearances for AI code-breaking work; MiniMax delays M4"
-    },
-    {
-      "date": "2026-12-08",
-      "edition": "morning",
-      "key": "nothing-ai-device-dec8",
-      "headline": "Radar: Nothing screenless AI device Tue 8 Dec"
-    },
-    {
-      "date": "2026-12-08",
-      "edition": "morning",
-      "key": "grok-4-8-release",
-      "headline": "Radar: Grok 4.8 release rumour Wed 9 Dec"
-    },
-    {
-      "date": "2026-12-08",
-      "edition": "morning",
-      "key": "claude-5-6-release",
-      "headline": "Radar: Claude Sonnet/Opus 5.6 rumour"
-    },
-    {
-      "date": "2026-12-08",
-      "edition": "evening",
-      "key": "rta-chatgpt-app",
-      "headline": "Dubai's RTA Now Answers Inside ChatGPT"
-    },
-    {
-      "date": "2026-12-08",
-      "edition": "evening",
-      "key": "roblox-build-ai",
-      "headline": "Roblox Lets Phone Users Build Games by Typing"
-    },
-    {
-      "date": "2026-12-08",
-      "edition": "evening",
-      "key": "avengers-secret-wars-filming",
-      "headline": "Marvel Says Secret Wars Is Filming, Date Holds"
-    },
-    {
-      "date": "2026-12-08",
-      "edition": "evening",
-      "key": "uae-mira-lab-gitex",
-      "headline": "Test the UAE's New AI Government Assistant"
-    },
-    {
-      "date": "2026-12-08",
-      "edition": "evening",
-      "key": "difc-courtx",
-      "headline": "DIFC Courts Unveil CourtX AI Assistant"
-    },
-    {
-      "date": "2026-12-08",
-      "edition": "evening",
-      "key": "ai-pause-debate-amodei",
-      "headline": "UPDATE: Slotkin calls for pause on frontier AI, data centres, chip sales to China"
-    },
-    {
-      "date": "2026-12-08",
-      "edition": "evening",
-      "key": "tiktok-shop-bfcm-2026",
-      "headline": "UPDATE: TikTok Shop US sales +84%, livestream +255%"
-    },
-    {
-      "date": "2026-12-08",
-      "edition": "evening",
-      "key": "nothing-ai-device-dec8",
-      "headline": "Radar: Nothing Ear (note) reveal Tue 8 Dec"
-    },
-    {
-      "date": "2026-12-08",
-      "edition": "evening",
-      "key": "tidal-ai-music-purge",
-      "headline": "Radar: Tidal deletes ~29M AI tracks Wed 9 Dec"
-    },
-    {
-      "date": "2026-12-08",
-      "edition": "evening",
-      "key": "game-awards-2026",
-      "headline": "Radar: The Game Awards early Fri 11 Dec Dubai"
-    },
-    {
       "date": "2026-12-09",
       "edition": "morning",
       "key": "nano-banana-3",
@@ -810,6 +660,90 @@
       "edition": "morning",
       "key": "higgsfield-dec-sale",
       "headline": "Radar: Higgsfield December sale ends Wed 04:00 Dubai"
+    },
+    {
+      "date": "2026-12-16",
+      "edition": "morning",
+      "key": "gemini-mac-computer-use-free",
+      "headline": "Gemini's \"Use My Computer\" Mode Is Now Free"
+    },
+    {
+      "date": "2026-12-16",
+      "edition": "morning",
+      "key": "avengers-doomsday-reactions",
+      "headline": "Avengers: Doomsday Splits Critics, Opens in UAE Today"
+    },
+    {
+      "date": "2026-12-16",
+      "edition": "morning",
+      "key": "lyria-4",
+      "headline": "Google's Lyria 4 Writes Five-Minute Songs You Can Edit"
+    },
+    {
+      "date": "2026-12-16",
+      "edition": "morning",
+      "key": "youtube-video-banners",
+      "headline": "YouTube Channel Banners Can Now Be Video"
+    },
+    {
+      "date": "2026-12-16",
+      "edition": "morning",
+      "key": "google-ai-cites-small-youtube",
+      "headline": "Google's AI Answers Keep Citing Tiny YouTube Channels"
+    },
+    {
+      "date": "2026-12-16",
+      "edition": "morning",
+      "key": "nyt-google-ai-deal",
+      "headline": "New York Times Signs an AI Deal With Google"
+    },
+    {
+      "date": "2026-12-16",
+      "edition": "morning",
+      "key": "openai-federal-ai-agency",
+      "headline": "OpenAI Asks Washington for a New AI Agency"
+    },
+    {
+      "date": "2026-12-16",
+      "edition": "morning",
+      "key": "russia-ai-recruitment",
+      "headline": "AI Firms Expose a Russian Recruiting Scheme"
+    },
+    {
+      "date": "2026-12-16",
+      "edition": "morning",
+      "key": "king-srk-trailer",
+      "headline": "SRK's \"King\" Trailer Reportedly Hits 39M Views in Nine Hours"
+    },
+    {
+      "date": "2026-12-16",
+      "edition": "morning",
+      "key": "uae-ai-fraud-lexisnexis",
+      "headline": "AI Now Behind Nearly a Third of UAE Online Fraud"
+    },
+    {
+      "date": "2026-12-16",
+      "edition": "morning",
+      "key": "nvidia-board-huang",
+      "headline": "UPDATE: Huang disclosed more foreign relationships to House; Nvidia ~half pre-scandal high"
+    },
+    {
+      "date": "2026-12-16",
+      "edition": "morning",
+      "key": "beast-games-s3",
+      "headline": "Radar: Beast Games S3 premiere Wed 16 Dec"
+    },
+    {
+      "date": "2026-12-16",
+      "edition": "morning",
+      "key": "dunesday-presales",
+      "headline": "Radar: Dunesday US opening Fri 18 Dec, preview numbers"
+    },
+    {
+      "date": "2026-12-16",
+      "edition": "morning",
+      "key": "openai-federal-ai-agency",
+      "headline": "Radar: Altman/Brockman Capitol Hill meetings this week"
     }
   ]
 }

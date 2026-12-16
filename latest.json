@@ -1,65 +1,65 @@
 {
   "edition": "Morning Edition",
-  "date": "Tuesday, 15 December 2026",
-  "updated": "2026-12-15T07:15:48+04:00",
-  "headline": "ChatGPT Can Now Drive Your Mac While You Talk",
+  "date": "Wednesday, 16 December 2026",
+  "updated": "2026-12-16T07:12:00+04:00",
+  "headline": "Gemini's \"Use My Computer\" Mode Is Now Free",
   "bullets": [
     {
-      "t": "OpenAI's Skydive lets ChatGPT click and type on your Mac by voice; Pro and Business Premium first",
-      "u": "https://openai.com/index/meet-skydive/"
+      "t": "Gemini's Mac computer-use mode is now free, but only in the US, India, Japan and Korea.",
+      "u": "https://www.macrumors.com/2026/12/15/gemini-mac-computer-use-free/"
     },
     {
-      "t": "Meta outage took Instagram, WhatsApp and Facebook down for hours on Monday; Meta says no cyberattack",
-      "u": "https://www.ibtimes.co.uk/meta-platforms-instagram-facebook-whatsapp-disruption-1838515"
+      "t": "Avengers: Doomsday reactions are mixed; it opens in UAE cinemas today.",
+      "u": "https://gizmodo.com/avengers-doomsday-first-reactions-ambitious-but-overstuffed-2000852653"
     },
     {
-      "t": "'Dunesday': AMC's record $100M+ presales; ~$1.07B global opening forecast for Friday",
-      "u": "https://www.thepinknews.com/2026/12/14/dunesday-presales-2026/"
+      "t": "Google's Lyria 4 makes editable songs up to five minutes long in Flow Music.",
+      "u": "https://9to5google.com/2026/12/15/lyria-4-music/"
     },
     {
-      "t": "Kling 4.5 Preview makes 45-second AI videos, with a cheap 480p draft mode",
-      "u": "https://indiantelevision.com/technology/kling-ai-launches-4-5-preview-with-45-second-video-generation/"
+      "t": "YouTube lets every creator use a looping video as their channel banner.",
+      "u": "https://www.tubefilter.com/2026/12/15/youtube-dynamic-video-channel-banners/"
     },
     {
-      "t": "Disney+ will show curated TikTok creator videos in its app from this week",
-      "u": "https://www.thestar.com.my/tech/tech-news/2026/12/15/disney-tiktok-to-bring-short-form-creator-videos-to-disney-streaming-service"
+      "t": "Google's AI answers often cite YouTube videos with fewer than 10,000 views.",
+      "u": "https://www.tubefilter.com/2026/12/15/google-ai-mode-chatbot-referrals-profound-study/"
     },
     {
-      "t": "Kapwing estimate: MrBeast made ~$414K from GTA VI streams in a month; #20 made ~$20K",
-      "u": "https://beebom.com/gta-6-creator-earnings-revealed-report"
+      "t": "SRK's King trailer reportedly reached 39M views in nine hours.",
+      "u": "https://www.filmibeat.com/bollywood/news/2026/king-trailer-srk-s-film-s-trailer-beats-jawan-pathan-in-9-hours-to-create-this-record-ahead-of-rel-541333.html"
     },
     {
-      "t": "Perplexity now valued at $35B, with Nvidia a major backer",
-      "u": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia"
+      "t": "The New York Times signs a multiyear AI licensing deal with Google.",
+      "u": "https://www.nytco.com/press/the-new-york-times-and-google-expand-relationship-to-include-a-i-content-agreement/"
     },
     {
-      "t": "Claude can now build custom home-screen widgets on iPhone and Android",
-      "u": "https://www.digitaltrends.com/cool-tech/claude-now-creates-home-screen-widgets-for-you-i-just-tried-it-and-love-the-convenience/"
+      "t": "OpenAI pitches a new federal AI agency to Washington.",
+      "u": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html"
     },
     {
-      "t": "Radar: SRK's King trailer lands today at 10:45 Dubai",
-      "u": "https://www.bollywoodhungama.com/news/bollywood/shah-rukh-khan-confirms-king-trailer-release-on-december-15-to-be-out-at-1215-pm/"
+      "t": "AI is involved in 29% of UAE online fraud, a LexisNexis survey finds.",
+      "u": "https://www.thenationalnews.com/news/uae/2026/12/15/ai-used-in-one-third-of-uae-online-fraud-analysts-find/"
     },
     {
-      "t": "Radar: first Avengers: Doomsday reactions expected around 10:00 Dubai today",
-      "u": "https://www.churchofnerds.com/blogs/news/avengers-doomsday-reviews-embargo-first-reactions-release-date"
+      "t": "Radar: Beast Games season 3 premieres on Prime Video today.",
+      "u": "https://www.aboutamazon.com/news/entertainment/mr-beast-prime-video-beast-games-season-three"
     }
   ],
   "radar": [
     {
-      "t": "Watch for: first Avengers: Doomsday social reactions after the LA premiere",
+      "t": "Watch for: Beast Games season 3 ($5M prize) premiering on Prime Video",
+      "tag": "CONFIRMED",
+      "when": "Wed 16 Dec"
+    },
+    {
+      "t": "Watch for: Dunesday US opening and Thursday-night preview numbers for Doomsday and Dune 3",
       "tag": "LIKELY",
-      "when": "Tue 10:00 Dubai"
+      "when": "Fri 18 Dec, evening Dubai"
     },
     {
-      "t": "Watch for: Shah Rukh Khan's King trailer",
-      "tag": "CONFIRMED",
-      "when": "Tue 10:45 Dubai"
-    },
-    {
-      "t": "Watch for: Higgsfield's December sale on yearly plans ends",
-      "tag": "CONFIRMED",
-      "when": "Wed 04:00 Dubai"
+      "t": "Watch for: Altman and Brockman's Capitol Hill meetings on a new AI agency",
+      "tag": "LIKELY",
+      "when": "This week"
     }
   ],
   "url": "https://claude.ai/artifact/Xa6hy1UNwMXwSHAtHpgYW5"

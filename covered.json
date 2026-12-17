@@ -2,96 +2,6 @@
   "note": "Rolling log of stories already given to Rudy (morning, evening, alerts). Keep 7 days. A story listed here may only run again as a one-line UPDATE with a genuinely new fact.",
   "items": [
     {
-      "date": "2026-12-09",
-      "edition": "morning",
-      "key": "nano-banana-3",
-      "headline": "Google's Nano Banana 3 Lets You Edit One Object at a Time"
-    },
-    {
-      "date": "2026-12-09",
-      "edition": "morning",
-      "key": "cirg-ai-encryption-rumours",
-      "headline": "Anthropic Bars Claude From Code-Breaking Research"
-    },
-    {
-      "date": "2026-12-09",
-      "edition": "morning",
-      "key": "frank-miller-death",
-      "headline": "Frank Miller, Creator of Sin City and 300, Dies"
-    },
-    {
-      "date": "2026-12-09",
-      "edition": "morning",
-      "key": "canva-cora",
-      "headline": "Canva's New Cora Builds Whole Campaigns From One Prompt"
-    },
-    {
-      "date": "2026-12-09",
-      "edition": "morning",
-      "key": "vevo-shutdown",
-      "headline": "Vevo Is Shutting Down After 17 Years"
-    },
-    {
-      "date": "2026-12-09",
-      "edition": "morning",
-      "key": "youtube-creator-tax-credit",
-      "headline": "YouTube's Boss Wants Film Tax Breaks for Creators"
-    },
-    {
-      "date": "2026-12-09",
-      "edition": "morning",
-      "key": "twitch-recap-2026",
-      "headline": "Twitch Recap: GTA VI Drew 95 Million Hours in 48 Hours"
-    },
-    {
-      "date": "2026-12-09",
-      "edition": "morning",
-      "key": "nyt-sues-spacexsi-grok",
-      "headline": "New York Times Sues SpaceX's AI Unit Over Grok"
-    },
-    {
-      "date": "2026-12-09",
-      "edition": "morning",
-      "key": "microsoft-ai-safety-congress",
-      "headline": "Microsoft Asks Congress for AI Safety Laws by Mid-2027"
-    },
-    {
-      "date": "2026-12-09",
-      "edition": "morning",
-      "key": "black-list-2026",
-      "headline": "Black List 2026 Includes a Netflix Origin Story"
-    },
-    {
-      "date": "2026-12-09",
-      "edition": "morning",
-      "key": "dubai-gdrfa-ai-gitex",
-      "headline": "Dubai Immigration Shows 14 AI Tools at GITEX"
-    },
-    {
-      "date": "2026-12-09",
-      "edition": "morning",
-      "key": "nvidia-board-huang",
-      "headline": "UPDATE: DOJ charges Chinese executive over Megaspeed Nvidia server diversion"
-    },
-    {
-      "date": "2026-12-09",
-      "edition": "morning",
-      "key": "gemini-glasses-sale",
-      "headline": "Radar: Gemini glasses on sale Thu 10 Dec"
-    },
-    {
-      "date": "2026-12-09",
-      "edition": "morning",
-      "key": "custom-gpts-retirement",
-      "headline": "Radar: OpenAI retires custom GPTs Fri 11 Dec"
-    },
-    {
-      "date": "2026-12-09",
-      "edition": "morning",
-      "key": "cognition-ama-dubai",
-      "headline": "Radar: Cognition AMA Dubai Fri 11 Dec"
-    },
-    {
       "date": "2026-12-10",
       "edition": "morning",
       "key": "gemini-agent-workspace-minis",
@@ -744,6 +654,108 @@
       "edition": "morning",
       "key": "openai-federal-ai-agency",
       "headline": "Radar: Altman/Brockman Capitol Hill meetings this week"
+    },
+    {
+      "date": "2026-12-17",
+      "edition": "morning",
+      "key": "states-sue-halt-frontier-ai",
+      "headline": "Four States Sue to Halt New AI Models"
+    },
+    {
+      "date": "2026-12-17",
+      "edition": "morning",
+      "key": "google-ftc-coppa-1b",
+      "headline": "Google Pays $1 Billion Over Gemini and Kids"
+    },
+    {
+      "date": "2026-12-17",
+      "edition": "morning",
+      "key": "apple-vision-pro-wind-down",
+      "headline": "Apple Quietly Stops Restocking the Vision Pro"
+    },
+    {
+      "date": "2026-12-17",
+      "edition": "morning",
+      "key": "gemini-live-duplex-1",
+      "headline": "Google's New Voice AI Listens While It Talks"
+    },
+    {
+      "date": "2026-12-17",
+      "edition": "morning",
+      "key": "claude-code-voice",
+      "headline": "Claude Code Now Takes Spoken Instructions"
+    },
+    {
+      "date": "2026-12-17",
+      "edition": "morning",
+      "key": "adobe-genai-off-switch",
+      "headline": "Adobe Adds an Off Switch for Generative AI"
+    },
+    {
+      "date": "2026-12-17",
+      "edition": "morning",
+      "key": "meta-teen-limits-youtube-tiktok",
+      "headline": "Meta Limits Teens, Dares YouTube and TikTok to Follow"
+    },
+    {
+      "date": "2026-12-17",
+      "edition": "morning",
+      "key": "gemini-titanium",
+      "headline": "Google's Invite-Only AI Hunts Software Security Holes"
+    },
+    {
+      "date": "2026-12-17",
+      "edition": "morning",
+      "key": "clark-gable-ai-microdrama",
+      "headline": "Clark Gable Returns as an AI Actor"
+    },
+    {
+      "date": "2026-12-17",
+      "edition": "morning",
+      "key": "sign-in-with-claude",
+      "headline": "Websites Can Add a \"Sign in With Claude\" Button"
+    },
+    {
+      "date": "2026-12-17",
+      "edition": "morning",
+      "key": "ea-savvy-merger",
+      "headline": "Saudi Fund Merges EA Into a New Gaming Giant"
+    },
+    {
+      "date": "2026-12-17",
+      "edition": "morning",
+      "key": "nvidia-board-huang",
+      "headline": "UPDATE: NY AG investigating Nvidia board over Huang affairs and Megaspeed"
+    },
+    {
+      "date": "2026-12-17",
+      "edition": "morning",
+      "key": "avengers-doomsday-reactions",
+      "headline": "UPDATE: Wall Street analyst calls Doomsday a 'misfire'"
+    },
+    {
+      "date": "2026-12-17",
+      "edition": "morning",
+      "key": "dunesday-presales",
+      "headline": "Radar: Doomsday & Dune 3 first box office numbers Fri"
+    },
+    {
+      "date": "2026-12-17",
+      "edition": "morning",
+      "key": "nvidia-board-huang",
+      "headline": "Radar: Lutnick sworn Senate interview Thu 17 Dec"
+    },
+    {
+      "date": "2026-12-17",
+      "edition": "morning",
+      "key": "states-sue-halt-frontier-ai",
+      "headline": "Radar: AI companies respond to states' lawsuit"
+    },
+    {
+      "date": "2026-12-17",
+      "edition": "morning",
+      "key": "gemini-live-duplex-1",
+      "headline": "Radar: Gemini Live 1 in Gemini app"
     }
   ]
 }

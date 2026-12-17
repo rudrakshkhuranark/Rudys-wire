@@ -1,65 +1,70 @@
 {
   "edition": "Morning Edition",
-  "date": "Wednesday, 16 December 2026",
-  "updated": "2026-12-16T07:12:00+04:00",
-  "headline": "Gemini's \"Use My Computer\" Mode Is Now Free",
+  "date": "Thursday, 17 December 2026",
+  "updated": "2026-12-17T07:40:00+04:00",
+  "headline": "Four States Sue to Halt New AI Models",
   "bullets": [
     {
-      "t": "Gemini's Mac computer-use mode is now free, but only in the US, India, Japan and Korea.",
-      "u": "https://www.macrumors.com/2026/12/15/gemini-mac-computer-use-free/"
+      "t": "Four US states sue OpenAI, Anthropic, Google, Meta and others to pause new frontier AI models.",
+      "u": "https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai"
     },
     {
-      "t": "Avengers: Doomsday reactions are mixed; it opens in UAE cinemas today.",
-      "u": "https://gizmodo.com/avengers-doomsday-first-reactions-ambitious-but-overstuffed-2000852653"
+      "t": "Google pays $1B over kids using Gemini; schools and parents get an AI-free Search.",
+      "u": "https://fortune.com/2026/12/16/what-is-the-google-ftc-1-billion-settlement-coppa-gemini-ai-mode-schools/"
     },
     {
-      "t": "Google's Lyria 4 makes editable songs up to five minutes long in Flow Music.",
-      "u": "https://9to5google.com/2026/12/15/lyria-4-music/"
+      "t": "Apple is letting the $3,699 Vision Pro run out of stock as it shifts to smart glasses.",
+      "u": "https://finance.yahoo.com/technology/articles/apple-scales-back-vision-pro-175731901.html"
     },
     {
-      "t": "YouTube lets every creator use a looping video as their channel banner.",
-      "u": "https://www.tubefilter.com/2026/12/15/youtube-dynamic-video-channel-banners/"
+      "t": "Google's Gemini Live Duplex 1 talks and listens at once; try it in AI Studio.",
+      "u": "https://9to5google.com/2026/12/16/gemini-live-duplex-1/"
     },
     {
-      "t": "Google's AI answers often cite YouTube videos with fewer than 10,000 views.",
-      "u": "https://www.tubefilter.com/2026/12/15/google-ai-mode-chatbot-referrals-profound-study/"
+      "t": "Claude Code now takes spoken instructions (beta, paid plans).",
+      "u": "https://claude.com/changelog"
     },
     {
-      "t": "SRK's King trailer reportedly reached 39M views in nine hours.",
-      "u": "https://www.filmibeat.com/bollywood/news/2026/king-trailer-srk-s-film-s-trailer-beats-jawan-pathan-in-9-hours-to-create-this-record-ahead-of-rel-541333.html"
+      "t": "Photoshop and Lightroom get one switch to turn off all generative AI.",
+      "u": "https://petapixel.com/2026/12/16/adobe-adds-generative-ai-kill-switch-to-lightroom-and-photoshop/"
     },
     {
-      "t": "The New York Times signs a multiyear AI licensing deal with Google.",
-      "u": "https://www.nytco.com/press/the-new-york-times-and-google-expand-relationship-to-include-a-i-content-agreement/"
+      "t": "Meta sets a 2-hour teen limit from February and pushes YouTube and TikTok to copy it.",
+      "u": "https://www.tubefilter.com/2026/12/16/meta-teen-safety-settlement-youtube-tiktok/"
     },
     {
-      "t": "OpenAI pitches a new federal AI agency to Washington.",
-      "u": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html"
+      "t": "An AI Clark Gable stars in a microdrama premiering today on Shorticle.",
+      "u": "https://www.joblo.com/clark-gable-ai/"
     },
     {
-      "t": "AI is involved in 29% of UAE online fraud, a LexisNexis survey finds.",
-      "u": "https://www.thenationalnews.com/news/uae/2026/12/15/ai-used-in-one-third-of-uae-online-fraud-analysts-find/"
+      "t": "\"Sign in with Claude\" launches in beta for apps and websites.",
+      "u": "https://thenextweb.com/news/anthropic-sign-in-with-claude-beta-plugins-apps"
     },
     {
-      "t": "Radar: Beast Games season 3 premieres on Prime Video today.",
-      "u": "https://www.aboutamazon.com/news/entertainment/mr-beast-prime-video-beast-games-season-three"
+      "t": "Saudi Arabia's PIF merges EA with Savvy Games to form Savvy Entertainment.",
+      "u": "https://www.thenationalnews.com/business/2026/12/16/saudi-arabias-pif-to-merge-ea-with-savvy-to-create-video-gaming-major/"
     }
   ],
   "radar": [
     {
-      "t": "Watch for: Beast Games season 3 ($5M prize) premiering on Prime Video",
+      "t": "Watch for: first Doomsday and Dune 3 box office numbers; Doomsday tracking $400-425M",
+      "tag": "LIKELY",
+      "when": "Fri evening Dubai"
+    },
+    {
+      "t": "Watch for: Lutnick's sworn closed-door Senate interview on Nvidia chip exports",
       "tag": "CONFIRMED",
-      "when": "Wed 16 Dec"
+      "when": "Thu 17 Dec, time TBA"
     },
     {
-      "t": "Watch for: Dunesday US opening and Thursday-night preview numbers for Doomsday and Dune 3",
+      "t": "Watch for: AI companies responding to the four states' lawsuit",
       "tag": "LIKELY",
-      "when": "Fri 18 Dec, evening Dubai"
+      "when": ""
     },
     {
-      "t": "Watch for: Altman and Brockman's Capitol Hill meetings on a new AI agency",
+      "t": "Watch for: Gemini Live 1 arriving in the Gemini phone app",
       "tag": "LIKELY",
-      "when": "This week"
+      "when": ""
     }
   ],
   "url": "https://claude.ai/artifact/Xa6hy1UNwMXwSHAtHpgYW5"

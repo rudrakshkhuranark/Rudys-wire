@@ -1,69 +1,64 @@
 {
   "edition": "Morning Edition",
-  "date": "Thursday, 17 December 2026",
-  "updated": "2026-12-17T07:40:00+04:00",
-  "headline": "Four States Sue to Halt New AI Models",
+  "date": "Friday, 18 December 2026",
+  "updated": "2026-12-18T07:40:00+04:00",
+  "headline": "EU Hits TikTok With a Record €1.91 Billion Fine",
   "bullets": [
     {
-      "t": "Four US states sue OpenAI, Anthropic, Google, Meta and others to pause new frontier AI models.",
-      "u": "https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai"
+      "t": "EU fines TikTok a record €1.91B and orders limits on infinite scroll",
+      "u": "https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design/"
     },
     {
-      "t": "Google pays $1B over kids using Gemini; schools and parents get an AI-free Search.",
-      "u": "https://fortune.com/2026/12/16/what-is-the-google-ftc-1-billion-settlement-coppa-gemini-ai-mode-schools/"
+      "t": "Meta's Muse Video 2 makes 30-second clips with sound inside Instagram and WhatsApp",
+      "u": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/"
     },
     {
-      "t": "Apple is letting the $3,699 Vision Pro run out of stock as it shifts to smart glasses.",
-      "u": "https://finance.yahoo.com/technology/articles/apple-scales-back-vision-pro-175731901.html"
+      "t": "Claude's free Quick Write types what you say in almost any app",
+      "u": "https://www.macrumors.com/2026/12/17/anthropic-claude-quick-write/"
     },
     {
-      "t": "Google's Gemini Live Duplex 1 talks and listens at once; try it in AI Studio.",
-      "u": "https://9to5google.com/2026/12/16/gemini-live-duplex-1/"
+      "t": "Viral GPT-6.3 Astra 'spy' clips: some real, lip-reading mostly not",
+      "u": "https://decrypt.co/385260/reading-lips-guessing-pins-gpt-6-3-astra-getting-creepy"
     },
     {
-      "t": "Claude Code now takes spoken instructions (beta, paid plans).",
-      "u": "https://claude.com/changelog"
+      "t": "Anthropic puts up $100M to test 270 biology ideas from Claude",
+      "u": "https://siliconangle.com/2026/12/17/anthropic-launches-claude-conjectures-biology-catalog-with-up-to-100m-in-grants/"
     },
     {
-      "t": "Photoshop and Lightroom get one switch to turn off all generative AI.",
-      "u": "https://petapixel.com/2026/12/16/adobe-adds-generative-ai-kill-switch-to-lightroom-and-photoshop/"
+      "t": "First feature shot entirely on Ray-Ban Meta glasses opens 9 January",
+      "u": "https://www.indiewire.com/features/interviews/first-date-new-york-meta-glasses-trailer-1235229617/"
     },
     {
-      "t": "Meta sets a 2-hour teen limit from February and pushes YouTube and TikTok to copy it.",
-      "u": "https://www.tubefilter.com/2026/12/16/meta-teen-safety-settlement-youtube-tiktok/"
+      "t": "Free Avengers drone show at DIFC, Sat 8-9pm",
+      "u": "https://gulfbusiness.com/en/2026/news/dubai-to-host-free-avengers-doomsday-drone-show-this-weekend/"
     },
     {
-      "t": "An AI Clark Gable stars in a microdrama premiering today on Shorticle.",
-      "u": "https://www.joblo.com/clark-gable-ai/"
+      "t": "Vote for Dubai's $1M AI film award until 22 December",
+      "u": "https://gulfnews.com/entertainment/1-billion-followers-summit-shortlists-10-films-for-1-million-ai-film-award-1.500787159"
     },
     {
-      "t": "\"Sign in with Claude\" launches in beta for apps and websites.",
-      "u": "https://thenextweb.com/news/anthropic-sign-in-with-claude-beta-plugins-apps"
+      "t": "Doomsday makes $101.3M abroad on day one",
+      "u": "https://variety.com/2026/film/box-office/avengers-doomsday-box-office-100-million-internationally-opening-day-1236978251/"
     },
     {
-      "t": "Saudi Arabia's PIF merges EA with Savvy Games to form Savvy Entertainment.",
-      "u": "https://www.thenationalnews.com/business/2026/12/16/saudi-arabias-pif-to-merge-ea-with-savvy-to-create-video-gaming-major/"
+      "t": "Radar: Dunesday preview numbers due Friday evening Dubai time",
+      "u": "https://deadline.com/2026/12/box-office-dune-part-three-1237252966/"
     }
   ],
   "radar": [
     {
-      "t": "Watch for: first Doomsday and Dune 3 box office numbers; Doomsday tracking $400-425M",
+      "t": "Watch for: first Dunesday preview numbers for Doomsday and Dune 3",
       "tag": "LIKELY",
-      "when": "Fri evening Dubai"
+      "when": "Fri ~19:00 Dubai"
     },
     {
-      "t": "Watch for: Lutnick's sworn closed-door Senate interview on Nvidia chip exports",
-      "tag": "CONFIRMED",
-      "when": "Thu 17 Dec, time TBA"
+      "t": "Watch for: can Doomsday become the first $400M US opening? Weekend estimates",
+      "tag": "LIKELY",
+      "when": "Sun ~20:00 Dubai"
     },
     {
-      "t": "Watch for: AI companies responding to the four states' lawsuit",
-      "tag": "LIKELY",
-      "when": ""
-    },
-    {
-      "t": "Watch for: Gemini Live 1 arriving in the Gemini phone app",
-      "tag": "LIKELY",
+      "t": "Watch for: Alice Huang indictment and Nvidia board called to testify",
+      "tag": "RUMOUR",
       "when": ""
     }
   ],

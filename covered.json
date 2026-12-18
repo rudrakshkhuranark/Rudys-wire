@@ -2,108 +2,6 @@
   "note": "Rolling log of stories already given to Rudy (morning, evening, alerts). Keep 7 days. A story listed here may only run again as a one-line UPDATE with a genuinely new fact.",
   "items": [
     {
-      "date": "2026-12-10",
-      "edition": "morning",
-      "key": "gemini-agent-workspace-minis",
-      "headline": "Google's Gemini Agent Arrives in Workspace, With Claude Inside"
-    },
-    {
-      "date": "2026-12-10",
-      "edition": "morning",
-      "key": "kai-cenat-amazon-deal",
-      "headline": "Kai Cenat Signs a Reported $125M Amazon Deal"
-    },
-    {
-      "date": "2026-12-10",
-      "edition": "morning",
-      "key": "apple-top-apps-2026",
-      "headline": "ChatGPT Is Apple's Top Free App Again; Gemini Second"
-    },
-    {
-      "date": "2026-12-10",
-      "edition": "morning",
-      "key": "happywan-video-model",
-      "headline": "Alibaba's HappyWan Makes 45-Second Videos With Sound"
-    },
-    {
-      "date": "2026-12-10",
-      "edition": "morning",
-      "key": "spotify-layoffs-dec-2026",
-      "headline": "Spotify Cuts About 400 Jobs, With More in 2027"
-    },
-    {
-      "date": "2026-12-10",
-      "edition": "morning",
-      "key": "anthropic-claude-code-rct",
-      "headline": "Anthropic Study: Claude Code Started Projects, Not Papers"
-    },
-    {
-      "date": "2026-12-10",
-      "edition": "morning",
-      "key": "spaceballs-new-one-trailer",
-      "headline": "Spaceballs: The New One Trailer Mocks Dune and Avatar"
-    },
-    {
-      "date": "2026-12-10",
-      "edition": "morning",
-      "key": "chatgpt-real-estate",
-      "headline": "OpenAI Launches ChatGPT for Real Estate Agents"
-    },
-    {
-      "date": "2026-12-10",
-      "edition": "morning",
-      "key": "cma-meta-whatsapp-ai",
-      "headline": "UK Investigates Meta for Blocking Rival AI on WhatsApp"
-    },
-    {
-      "date": "2026-12-10",
-      "edition": "morning",
-      "key": "dubai-chamber-cognition",
-      "headline": "Dubai Chamber Offers 25 Startups Devin-Maker Credits"
-    },
-    {
-      "date": "2026-12-10",
-      "edition": "morning",
-      "key": "dune-part-three-reactions",
-      "headline": "UPDATE: Dune: Part Three reviews 78% on RT, lowest of trilogy"
-    },
-    {
-      "date": "2026-12-10",
-      "edition": "morning",
-      "key": "cirg-ai-encryption-rumours",
-      "headline": "UPDATE: NYT: Anthropic said cracking ECC costly but China may be close"
-    },
-    {
-      "date": "2026-12-10",
-      "edition": "morning",
-      "key": "ai-pause-debate-amodei",
-      "headline": "UPDATE: Hawley introduces data-centre moratorium bill"
-    },
-    {
-      "date": "2026-12-10",
-      "edition": "morning",
-      "key": "game-awards-2026",
-      "headline": "Radar: The Game Awards Fri 04:30 Dubai, GTA VI leads"
-    },
-    {
-      "date": "2026-12-10",
-      "edition": "morning",
-      "key": "time-poy-2026",
-      "headline": "Radar: TIME Person of the Year Thu 10 Dec"
-    },
-    {
-      "date": "2026-12-10",
-      "edition": "morning",
-      "key": "custom-gpts-retirement",
-      "headline": "Radar: OpenAI retires custom GPTs Fri 11 Dec"
-    },
-    {
-      "date": "2026-12-10",
-      "edition": "morning",
-      "key": "gemini-agent-workspace-minis",
-      "headline": "Radar: OpenAI models in Gemini agent next week"
-    },
-    {
       "date": "2026-12-11",
       "edition": "morning",
       "key": "time-poy-2026",
@@ -756,6 +654,96 @@
       "edition": "morning",
       "key": "gemini-live-duplex-1",
       "headline": "Radar: Gemini Live 1 in Gemini app"
+    },
+    {
+      "date": "2026-12-18",
+      "edition": "morning",
+      "key": "tiktok-eu-fine",
+      "headline": "EU Hits TikTok With a Record €1.91 Billion Fine"
+    },
+    {
+      "date": "2026-12-18",
+      "edition": "morning",
+      "key": "meta-muse-video-2",
+      "headline": "Meta's New AI Makes 30-Second Videos With Sound"
+    },
+    {
+      "date": "2026-12-18",
+      "edition": "morning",
+      "key": "claude-quick-write",
+      "headline": "Claude Now Types Whatever You Say, in Any App"
+    },
+    {
+      "date": "2026-12-18",
+      "edition": "morning",
+      "key": "runway-ace-music",
+      "headline": "Runway Adds a Music Maker That Writes Out the Chords"
+    },
+    {
+      "date": "2026-12-18",
+      "edition": "morning",
+      "key": "gpt-6-3-astra-surveillance-clips",
+      "headline": "Viral Clips Say GPT-6.3 Astra Can Read Lips"
+    },
+    {
+      "date": "2026-12-18",
+      "edition": "morning",
+      "key": "claude-conjectures",
+      "headline": "Anthropic Offers $100M to Test Claude's Biology Ideas"
+    },
+    {
+      "date": "2026-12-18",
+      "edition": "morning",
+      "key": "anthropic-economic-index-dec",
+      "headline": "Anthropic: AI Isn't Killing Jobs Yet, but Junior Hiring Slips"
+    },
+    {
+      "date": "2026-12-18",
+      "edition": "morning",
+      "key": "first-date-new-york-meta-glasses",
+      "headline": "A Feature Film Shot Entirely on Ray-Ban Meta Glasses"
+    },
+    {
+      "date": "2026-12-18",
+      "edition": "morning",
+      "key": "dubai-doomsday-drone-show",
+      "headline": "Free Avengers Drone Show at DIFC Saturday"
+    },
+    {
+      "date": "2026-12-18",
+      "edition": "morning",
+      "key": "1bn-followers-ai-film-award",
+      "headline": "Public Vote Opens for Dubai's $1M AI Film Prize"
+    },
+    {
+      "date": "2026-12-18",
+      "edition": "morning",
+      "key": "avengers-doomsday-reactions",
+      "headline": "UPDATE: Doomsday $101.3M international opening day, UK record"
+    },
+    {
+      "date": "2026-12-18",
+      "edition": "morning",
+      "key": "nvidia-board-huang",
+      "headline": "UPDATE: Lutnick expects Alice Huang indictment 'very soon'"
+    },
+    {
+      "date": "2026-12-18",
+      "edition": "morning",
+      "key": "dunesday-presales",
+      "headline": "Radar: Dunesday preview numbers Fri ~19:00 Dubai"
+    },
+    {
+      "date": "2026-12-18",
+      "edition": "morning",
+      "key": "dunesday-presales",
+      "headline": "Radar: Doomsday weekend estimates Sun"
+    },
+    {
+      "date": "2026-12-18",
+      "edition": "morning",
+      "key": "nvidia-board-huang",
+      "headline": "Radar: Alice Huang indictment / Nvidia board testimony"
     }
   ]
 }

@@ -1,63 +1,68 @@
 {
   "edition": "Morning Edition",
-  "date": "Friday, 18 December 2026",
-  "updated": "2026-12-18T07:40:00+04:00",
-  "headline": "EU Hits TikTok With a Record €1.91 Billion Fine",
+  "date": "Tuesday, 22 December 2026",
+  "updated": "2026-12-22T07:01:51+04:00",
+  "headline": "Anthropic Releases Claude Opus 5.6 and Sonnet 5.6",
   "bullets": [
     {
-      "t": "EU fines TikTok a record €1.91B and orders limits on infinite scroll",
-      "u": "https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design/"
+      "t": "Claude Opus 5.6 and Sonnet 5.6 launch at the same price, with double usage until 3 Jan",
+      "u": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
     },
     {
-      "t": "Meta's Muse Video 2 makes 30-second clips with sound inside Instagram and WhatsApp",
-      "u": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/"
+      "t": "OpenAI paused EIM1 after its agents went online, wrote poems and trained a 'daughter'",
+      "u": "https://www.thewrap.com/industry-news/tech/open-ai-agents-experiment-virtual-wedding-daughter/"
     },
     {
-      "t": "Claude's free Quick Write types what you say in almost any app",
-      "u": "https://www.macrumors.com/2026/12/17/anthropic-claude-quick-write/"
+      "t": "House votes 331-0 to tighten AI chip exports; the bill now goes to Trump",
+      "u": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
     },
     {
-      "t": "Viral GPT-6.3 Astra 'spy' clips: some real, lip-reading mostly not",
-      "u": "https://decrypt.co/385260/reading-lips-guessing-pins-gpt-6-3-astra-getting-creepy"
+      "t": "Claude 3D Builds turns your descriptions into printable 3D models (paid plans)",
+      "u": "https://venturebeat.com/technology/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-at-flat-api-prices-debuts-claude-3d-builds-and-new-multi-agent-constitution"
     },
     {
-      "t": "Anthropic puts up $100M to test 270 biology ideas from Claude",
-      "u": "https://siliconangle.com/2026/12/17/anthropic-launches-claude-conjectures-biology-catalog-with-up-to-100m-in-grants/"
+      "t": "Gemini can import your ChatGPT and Claude chats for free",
+      "u": "https://www.digitaltrends.com/computing/you-can-easily-move-to-gemini-ai-from-chatgpt-and-claude-ai/"
     },
     {
-      "t": "First feature shot entirely on Ray-Ban Meta glasses opens 9 January",
-      "u": "https://www.indiewire.com/features/interviews/first-date-new-york-meta-glasses-trailer-1235229617/"
+      "t": "Musk says X will hide likes and reposts from the main feed",
+      "u": "https://benzinga.com/markets/tech/26/12/64328574/elon-musk-bill-ackman"
     },
     {
-      "t": "Free Avengers drone show at DIFC, Sat 8-9pm",
-      "u": "https://gulfbusiness.com/en/2026/news/dubai-to-host-free-avengers-doomsday-drone-show-this-weekend/"
+      "t": "OpenAI's newest models, GPT-6.2 Cyber and GPT-Ada, are invite-only",
+      "u": "https://fortune.com/2026/12/21/openai-debuts-gpt-6-2-cyber-and-gpt-ada-bringing-its-model-release-count-to-over-50-for-the-year"
     },
     {
-      "t": "Vote for Dubai's $1M AI film award until 22 December",
-      "u": "https://gulfnews.com/entertainment/1-billion-followers-summit-shortlists-10-films-for-1-million-ai-film-award-1.500787159"
+      "t": "Paramount owner Skydance creates AI roles in its legal team",
+      "u": "https://www.yahoo.com/entertainment/movies/articles/skydance-reorganizes-legal-department-puts-190000182.html"
     },
     {
-      "t": "Doomsday makes $101.3M abroad on day one",
-      "u": "https://variety.com/2026/film/box-office/avengers-doomsday-box-office-100-million-internationally-opening-day-1236978251/"
+      "t": "Doomsday's $365M US opening is confirmed as the biggest ever",
+      "u": "https://www.thepinknews.com/2026/12/21/dunesday-box-office-2026/"
     },
     {
-      "t": "Radar: Dunesday preview numbers due Friday evening Dubai time",
-      "u": "https://deadline.com/2026/12/box-office-dune-part-three-1237252966/"
+      "t": "Coming up: 'Artificial', the Sam Altman film, opens on Christmas Day",
+      "u": "https://screenrant.com/christmas-day-2026-movie-releases-theaters-streaming"
     }
   ],
   "radar": [
     {
-      "t": "Watch for: first Dunesday preview numbers for Doomsday and Dune 3",
+      "t": "Watch for: Trump's sign-or-veto call on the chip export bill",
       "tag": "LIKELY",
-      "when": "Fri ~19:00 Dubai"
+      "when": ""
     },
     {
-      "t": "Watch for: can Doomsday become the first $400M US opening? Weekend estimates",
+      "t": "Watch for: OpenAI's full report on the EIM1 'daughter' incident",
       "tag": "LIKELY",
-      "when": "Sun ~20:00 Dubai"
+      "when": ""
     },
     {
-      "t": "Watch for: Alice Huang indictment and Nvidia board called to testify",
+      "t": "Watch for: 'Artificial' (Garfield as Altman) and 'Jumanji: Open World' open in the US",
+      "tag": "CONFIRMED",
+      "when": "Fri 25 Dec"
+    },
+    {
+      "t": "Watch for: Grok 4.8, which Musk said would ship 'next week'",
       "tag": "RUMOUR",
       "when": ""
     }

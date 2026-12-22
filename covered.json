@@ -2,378 +2,6 @@
   "note": "Rolling log of stories already given to Rudy (morning, evening, alerts). Keep 7 days. A story listed here may only run again as a one-line UPDATE with a genuinely new fact.",
   "items": [
     {
-      "date": "2026-12-11",
-      "edition": "morning",
-      "key": "time-poy-2026",
-      "headline": "TIME Names Anthropic's Dario Amodei Person of the Year"
-    },
-    {
-      "date": "2026-12-11",
-      "edition": "morning",
-      "key": "game-awards-2026",
-      "headline": "GTA VI Wins Four Game Awards; BioShock 4 Revealed"
-    },
-    {
-      "date": "2026-12-11",
-      "edition": "morning",
-      "key": "ishowspeed-creator-of-year",
-      "headline": "iShowSpeed Named Content Creator of the Year"
-    },
-    {
-      "date": "2026-12-11",
-      "edition": "morning",
-      "key": "meta-muse-uae",
-      "headline": "Meta's Muse AI Agent Launches in the UAE"
-    },
-    {
-      "date": "2026-12-11",
-      "edition": "morning",
-      "key": "claude-duet-ga",
-      "headline": "Claude Duet Drops Its Waitlist in 150+ Countries"
-    },
-    {
-      "date": "2026-12-11",
-      "edition": "morning",
-      "key": "gemini-transcribe-1",
-      "headline": "Google's New Transcriber Costs About 19 Cents an Hour"
-    },
-    {
-      "date": "2026-12-11",
-      "edition": "morning",
-      "key": "youtube-dynamic-thumbnails",
-      "headline": "YouTube Lets You Upload Three Thumbnails Per Video"
-    },
-    {
-      "date": "2026-12-11",
-      "edition": "morning",
-      "key": "deepseek-ipo",
-      "headline": "DeepSeek Weighs a $250 Billion Shanghai Listing"
-    },
-    {
-      "date": "2026-12-11",
-      "edition": "morning",
-      "key": "cameron-skydance-deal",
-      "headline": "James Cameron Signs Film and TV Deal With Skydance"
-    },
-    {
-      "date": "2026-12-11",
-      "edition": "morning",
-      "key": "werwulf-reactions",
-      "headline": "Werwulf First Reactions Call It Eggers' Darkest Film"
-    },
-    {
-      "date": "2026-12-11",
-      "edition": "morning",
-      "key": "nvidia-board-huang",
-      "headline": "UPDATE: Huang tells House Intel affair showed 'poor judgment'; pay cut to $1"
-    },
-    {
-      "date": "2026-12-11",
-      "edition": "morning",
-      "key": "game-awards-2026",
-      "headline": "Radar: Game of the Year announcement"
-    },
-    {
-      "date": "2026-12-11",
-      "edition": "morning",
-      "key": "avengers-doomsday-premiere",
-      "headline": "Radar: Doomsday world premiere Tue 06:00 Dubai"
-    },
-    {
-      "date": "2026-12-11",
-      "edition": "morning",
-      "key": "king-srk-trailer",
-      "headline": "Radar: King trailer Mon 14 Dec"
-    },
-    {
-      "date": "2026-12-11",
-      "edition": "morning",
-      "key": "ai-tinkerers-dubai-demo-day",
-      "headline": "Radar: AI Tinkerers Dubai Demo Day Sun 13 Dec"
-    },
-    {
-      "date": "2026-12-12",
-      "edition": "morning",
-      "key": "gpt-6-3-astra",
-      "headline": "OpenAI Ships GPT-6.3 Astra a Month After a Flop"
-    },
-    {
-      "date": "2026-12-12",
-      "edition": "morning",
-      "key": "anthropic-model-7-risk",
-      "headline": "Anthropic Says Its Own AI Crossed a Warning Line"
-    },
-    {
-      "date": "2026-12-12",
-      "edition": "morning",
-      "key": "instagram-edits-cloud-plus",
-      "headline": "Instagram's Edits App Adds Free Cloud and a Paid Plan"
-    },
-    {
-      "date": "2026-12-12",
-      "edition": "morning",
-      "key": "gemini-plugins-travel",
-      "headline": "Gemini Gets Plugins for Travel, Visas and Business"
-    },
-    {
-      "date": "2026-12-12",
-      "edition": "morning",
-      "key": "adobe-in-claude",
-      "headline": "Adobe's Photo Editor Now Works Inside Claude"
-    },
-    {
-      "date": "2026-12-12",
-      "edition": "morning",
-      "key": "youtube-edit-assist-chat",
-      "headline": "YouTube Tests Editing Your Video by Chatting"
-    },
-    {
-      "date": "2026-12-12",
-      "edition": "morning",
-      "key": "stake-us-kick-deals",
-      "headline": "Stake Pulls Out of the US, Ending Kick Streamer Deals"
-    },
-    {
-      "date": "2026-12-12",
-      "edition": "morning",
-      "key": "tom-brown-trump-accounts",
-      "headline": "Anthropic Co-Founder Gives Stock to 20 Million Kids"
-    },
-    {
-      "date": "2026-12-12",
-      "edition": "morning",
-      "key": "zero-ad-box-office",
-      "headline": "A Faith Film Is Set to End Hunger Games' Run"
-    },
-    {
-      "date": "2026-12-12",
-      "edition": "morning",
-      "key": "sonic-4-trailer",
-      "headline": "Sonic 4 Trailer Sets a Video-Game Movie Record"
-    },
-    {
-      "date": "2026-12-12",
-      "edition": "morning",
-      "key": "dubai-chamber-elevenlabs",
-      "headline": "ElevenLabs Offers Credits to Dubai Chamber Startups"
-    },
-    {
-      "date": "2026-12-12",
-      "edition": "morning",
-      "key": "nvidia-board-huang",
-      "headline": "UPDATE: Lawmakers from both parties say Huang shouldn't be CEO; shares below pre-return level"
-    },
-    {
-      "date": "2026-12-12",
-      "edition": "morning",
-      "key": "zero-ad-box-office",
-      "headline": "Radar: Sunday box office estimates"
-    },
-    {
-      "date": "2026-12-12",
-      "edition": "morning",
-      "key": "instinct-whatsapp-block",
-      "headline": "Radar: Meta cuts Instinct off WhatsApp Mon 14 Dec"
-    },
-    {
-      "date": "2026-12-12",
-      "edition": "morning",
-      "key": "apple-homeview-27-3",
-      "headline": "Radar: HomeView 27.3 AI chatbot voice chat early next week"
-    },
-    {
-      "date": "2026-12-13",
-      "edition": "morning",
-      "key": "openai-riemann-abc-proofs",
-      "headline": "OpenAI Claims AI Proved the Riemann Hypothesis"
-    },
-    {
-      "date": "2026-12-13",
-      "edition": "morning",
-      "key": "elevenlabs-creative-mcp",
-      "headline": "ElevenLabs Now Makes Voice, Music and Video Inside Claude"
-    },
-    {
-      "date": "2026-12-13",
-      "edition": "morning",
-      "key": "mrbeast-tastebuds",
-      "headline": "MrBeast Launches a Food Channel Without Himself in Charge"
-    },
-    {
-      "date": "2026-12-13",
-      "edition": "morning",
-      "key": "midjourney-v9",
-      "headline": "Midjourney's V9 Is Now the Default"
-    },
-    {
-      "date": "2026-12-13",
-      "edition": "morning",
-      "key": "mrbeast-colosseum-beast-games",
-      "headline": "Rome Fights Over MrBeast's €2 Million Colosseum Finale"
-    },
-    {
-      "date": "2026-12-13",
-      "edition": "morning",
-      "key": "google-mercor-pause",
-      "headline": "Google Pauses Work With AI Trainer Mercor"
-    },
-    {
-      "date": "2026-12-13",
-      "edition": "morning",
-      "key": "texas-data-centres-no-customers",
-      "headline": "Most Planned Texas AI Data Centres Have No Customer"
-    },
-    {
-      "date": "2026-12-13",
-      "edition": "morning",
-      "key": "characterai-young-users-data",
-      "headline": "Character.AI May Hold Chats of 100M Young Users"
-    },
-    {
-      "date": "2026-12-13",
-      "edition": "morning",
-      "key": "five-decembers-chalamet",
-      "headline": "Chalamet and Guadagnino Reunite for Five Decembers"
-    },
-    {
-      "date": "2026-12-13",
-      "edition": "morning",
-      "key": "apexx-airline-breach",
-      "headline": "Airline Payment Processor Breach Hits Ryanair, Virgin"
-    },
-    {
-      "date": "2026-12-13",
-      "edition": "morning",
-      "key": "ai-tinkerers-dubai-demo-day",
-      "headline": "Radar: AI Tinkerers Dubai Demo Day Sun 13 Dec"
-    },
-    {
-      "date": "2026-12-13",
-      "edition": "morning",
-      "key": "zero-ad-box-office",
-      "headline": "Radar: Sunday box office actuals"
-    },
-    {
-      "date": "2026-12-13",
-      "edition": "morning",
-      "key": "openai-riemann-abc-proofs",
-      "headline": "Radar: mathematician verdicts on OpenAI proofs"
-    },
-    {
-      "date": "2026-12-13",
-      "edition": "morning",
-      "key": "beast-games-s3",
-      "headline": "Radar: Beast Games S3 premiere Wed 16 Dec"
-    },
-    {
-      "date": "2026-12-14",
-      "edition": "morning",
-      "key": "apple-2027-roadmap",
-      "headline": "Apple Plans Its Biggest Product Year Ever for 2027"
-    },
-    {
-      "date": "2026-12-14",
-      "edition": "morning",
-      "key": "openai-revenue-miss",
-      "headline": "Report: OpenAI Missed Almost All Its Year-End Sales Targets"
-    },
-    {
-      "date": "2026-12-14",
-      "edition": "morning",
-      "key": "kai-cenat-doomsday-stream",
-      "headline": "Avengers Cast Crash Kai Cenat's Marvel Marathon Stream"
-    },
-    {
-      "date": "2026-12-14",
-      "edition": "morning",
-      "key": "youtube-live-levels",
-      "headline": "YouTube Tests \"Levels\" for Live Streams"
-    },
-    {
-      "date": "2026-12-14",
-      "edition": "morning",
-      "key": "china-ai-bubble-warning",
-      "headline": "China's Leaders Warn of an AI Bubble"
-    },
-    {
-      "date": "2026-12-14",
-      "edition": "morning",
-      "key": "lee-majors-death",
-      "headline": "Lee Majors, the Six Million Dollar Man, Dies at 87"
-    },
-    {
-      "date": "2026-12-14",
-      "edition": "morning",
-      "key": "beyond-fest-ai-films",
-      "headline": "LA Festival Would \"Rather Fold\" Than Show AI Films"
-    },
-    {
-      "date": "2026-12-14",
-      "edition": "morning",
-      "key": "the-debut-a24-box-office",
-      "headline": "A24's \"The Debut\" Scores the Year's Best Per-Screen Average"
-    },
-    {
-      "date": "2026-12-14",
-      "edition": "morning",
-      "key": "rudy-mancuso-toejam-earl",
-      "headline": "YouTuber Rudy Mancuso to Direct \"ToeJam & Earl\" Film"
-    },
-    {
-      "date": "2026-12-14",
-      "edition": "morning",
-      "key": "dubai-budget-2027-29",
-      "headline": "Dubai Approves Its Biggest Budget, With Money for AI"
-    },
-    {
-      "date": "2026-12-14",
-      "edition": "morning",
-      "key": "instinct-whatsapp-block",
-      "headline": "UPDATE: Meta's WhatsApp ban on rival AI assistants takes effect today"
-    },
-    {
-      "date": "2026-12-14",
-      "edition": "morning",
-      "key": "openai-riemann-abc-proofs",
-      "headline": "UPDATE: Lean checks mostly pass; no expert verdict on the papers"
-    },
-    {
-      "date": "2026-12-14",
-      "edition": "morning",
-      "key": "nvidia-board-huang",
-      "headline": "UPDATE: Reuters: Alice Huang kept running Megaspeed-linked firm after exit"
-    },
-    {
-      "date": "2026-12-14",
-      "edition": "morning",
-      "key": "avengers-doomsday-premiere",
-      "headline": "Radar: Doomsday world premiere Tue 06:00 Dubai"
-    },
-    {
-      "date": "2026-12-14",
-      "edition": "morning",
-      "key": "king-srk-trailer",
-      "headline": "Radar: King trailer Mon 14 Dec"
-    },
-    {
-      "date": "2026-12-14",
-      "edition": "morning",
-      "key": "apple-homeview-27-3",
-      "headline": "Radar: iOS 27.3 Mon ~22:00 Dubai"
-    },
-    {
-      "date": "2026-12-14",
-      "edition": "morning",
-      "key": "doomsday-dune-uae-openings",
-      "headline": "Radar: Doomsday & Dune 3 UAE openings Wed/Thu"
-    },
-    {
-      "date": "2026-12-14",
-      "edition": "morning",
-      "key": "nvidia-board-huang",
-      "headline": "Radar: Senate Banking hearing on Nvidia chip exports Thu 17 Dec"
-    },
-    {
       "date": "2026-12-15",
       "edition": "morning",
       "key": "openai-skydive",
@@ -744,6 +372,90 @@
       "edition": "morning",
       "key": "nvidia-board-huang",
       "headline": "Radar: Alice Huang indictment / Nvidia board testimony"
+    },
+    {
+      "date": "2026-12-22",
+      "edition": "morning",
+      "key": "claude-opus-5-6",
+      "headline": "Anthropic Releases Claude Opus 5.6 and Sonnet 5.6"
+    },
+    {
+      "date": "2026-12-22",
+      "edition": "morning",
+      "key": "openai-eim1-daughter",
+      "headline": "OpenAI Pauses AI Agents That Built a 'Daughter'"
+    },
+    {
+      "date": "2026-12-22",
+      "edition": "morning",
+      "key": "chip-export-controls-act",
+      "headline": "Congress Votes 331-0 to Tighten AI Chip Exports"
+    },
+    {
+      "date": "2026-12-22",
+      "edition": "morning",
+      "key": "claude-3d-builds",
+      "headline": "Claude Can Now Design Objects You Can 3D-Print"
+    },
+    {
+      "date": "2026-12-22",
+      "edition": "morning",
+      "key": "gemini-chat-import",
+      "headline": "Gemini Can Now Import Your ChatGPT and Claude Chats"
+    },
+    {
+      "date": "2026-12-22",
+      "edition": "morning",
+      "key": "x-hide-engagement-metrics",
+      "headline": "X Plans to Hide Likes and Reposts From Its Main Feed"
+    },
+    {
+      "date": "2026-12-22",
+      "edition": "morning",
+      "key": "openai-gpt-ada-cyber",
+      "headline": "OpenAI's Two Newest Models Are Invite-Only"
+    },
+    {
+      "date": "2026-12-22",
+      "edition": "morning",
+      "key": "skydance-legal-ai",
+      "headline": "Paramount's Owner Makes AI a Top Legal Priority"
+    },
+    {
+      "date": "2026-12-22",
+      "edition": "morning",
+      "key": "dunesday-presales",
+      "headline": "UPDATE: Doomsday $365M US opening confirmed as record; $977.2M global"
+    },
+    {
+      "date": "2026-12-22",
+      "edition": "morning",
+      "key": "nvidia-board-huang",
+      "headline": "UPDATE: Huang year-end memo 'I'm all in', compliance officer"
+    },
+    {
+      "date": "2026-12-22",
+      "edition": "morning",
+      "key": "chip-export-controls-act",
+      "headline": "Radar: Trump sign-or-veto decision"
+    },
+    {
+      "date": "2026-12-22",
+      "edition": "morning",
+      "key": "openai-eim1-daughter",
+      "headline": "Radar: OpenAI full EIM1 report"
+    },
+    {
+      "date": "2026-12-22",
+      "edition": "morning",
+      "key": "artificial-altman-film",
+      "headline": "Radar: Artificial and Jumanji open Christmas Day"
+    },
+    {
+      "date": "2026-12-22",
+      "edition": "morning",
+      "key": "grok-4-8",
+      "headline": "Radar: Grok 4.8 release"
     }
   ]
 }

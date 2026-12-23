@@ -2,102 +2,6 @@
   "note": "Rolling log of stories already given to Rudy (morning, evening, alerts). Keep 7 days. A story listed here may only run again as a one-line UPDATE with a genuinely new fact.",
   "items": [
     {
-      "date": "2026-12-15",
-      "edition": "morning",
-      "key": "openai-skydive",
-      "headline": "ChatGPT Can Now Drive Your Mac While You Talk"
-    },
-    {
-      "date": "2026-12-15",
-      "edition": "morning",
-      "key": "meta-outage-dec14",
-      "headline": "Meta Outage Knocks Instagram and WhatsApp Offline"
-    },
-    {
-      "date": "2026-12-15",
-      "edition": "morning",
-      "key": "dunesday-presales",
-      "headline": "\"Dunesday\" Set Up as the Biggest Movie Weekend Ever"
-    },
-    {
-      "date": "2026-12-15",
-      "edition": "morning",
-      "key": "kling-4-5-preview",
-      "headline": "Kling 4.5 Preview Makes 45-Second Clips in One Go"
-    },
-    {
-      "date": "2026-12-15",
-      "edition": "morning",
-      "key": "claude-phone-widgets",
-      "headline": "Claude Can Now Build Widgets for Your Phone"
-    },
-    {
-      "date": "2026-12-15",
-      "edition": "morning",
-      "key": "seedance-2-6",
-      "headline": "ByteDance Readies Seedance 2.6 for Longer Videos"
-    },
-    {
-      "date": "2026-12-15",
-      "edition": "morning",
-      "key": "disney-tiktok-verts",
-      "headline": "Disney+ Will Show TikTok Creators' Videos"
-    },
-    {
-      "date": "2026-12-15",
-      "edition": "morning",
-      "key": "gta6-creator-earnings",
-      "headline": "What Streamers Made From GTA VI's First Month"
-    },
-    {
-      "date": "2026-12-15",
-      "edition": "morning",
-      "key": "perplexity-35bn",
-      "headline": "Perplexity Hits $35 Billion With Nvidia's Backing"
-    },
-    {
-      "date": "2026-12-15",
-      "edition": "morning",
-      "key": "apple-homeview-27-3",
-      "headline": "UPDATE: iOS 27.3 out with Siri AI actions and usage limits"
-    },
-    {
-      "date": "2026-12-15",
-      "edition": "morning",
-      "key": "gemini-agent-workspace-minis",
-      "headline": "UPDATE: Gemini agent in consumer Gemini app, free in US/CA/AU/KR"
-    },
-    {
-      "date": "2026-12-15",
-      "edition": "morning",
-      "key": "cma-meta-whatsapp-ai",
-      "headline": "UPDATE: Bloomberg: UK orders Meta to let rival AI back on WhatsApp"
-    },
-    {
-      "date": "2026-12-15",
-      "edition": "morning",
-      "key": "nvidia-board-huang",
-      "headline": "UPDATE: Huang skipped Trump's Mar-a-Lago G20 dinner"
-    },
-    {
-      "date": "2026-12-15",
-      "edition": "morning",
-      "key": "avengers-doomsday-reactions",
-      "headline": "Radar: Doomsday social reactions Tue 10:00 Dubai"
-    },
-    {
-      "date": "2026-12-15",
-      "edition": "morning",
-      "key": "king-srk-trailer",
-      "headline": "Radar: King trailer Tue 10:45 Dubai"
-    },
-    {
-      "date": "2026-12-15",
-      "edition": "morning",
-      "key": "higgsfield-dec-sale",
-      "headline": "Radar: Higgsfield December sale ends Wed 04:00 Dubai"
-    },
-    {
       "date": "2026-12-16",
       "edition": "morning",
       "key": "gemini-mac-computer-use-free",
@@ -453,6 +357,114 @@
     },
     {
       "date": "2026-12-22",
+      "edition": "morning",
+      "key": "grok-4-8",
+      "headline": "Radar: Grok 4.8 release"
+    },
+    {
+      "date": "2026-12-23",
+      "edition": "morning",
+      "key": "fake-agent-skills-infostealer",
+      "headline": "Thousands of Fake AI Coding Skills Hid a Password Stealer"
+    },
+    {
+      "date": "2026-12-23",
+      "edition": "morning",
+      "key": "zelda-movie-trailer",
+      "headline": "Zelda Movie's First Full Trailer Splits the Internet"
+    },
+    {
+      "date": "2026-12-23",
+      "edition": "morning",
+      "key": "meta-muse-signal-lawsuit",
+      "headline": "Lawsuit Says Meta's Muse AI Read Private Signal Messages"
+    },
+    {
+      "date": "2026-12-23",
+      "edition": "morning",
+      "key": "meta-muse-network",
+      "headline": "Meta Lets Your AI Talk to Your Friends' AI"
+    },
+    {
+      "date": "2026-12-23",
+      "edition": "morning",
+      "key": "google-antigravity-mobile",
+      "headline": "Google's Antigravity Coding Agent Comes to Your Phone"
+    },
+    {
+      "date": "2026-12-23",
+      "edition": "morning",
+      "key": "devin-iphone",
+      "headline": "Devin Coding Agent Arrives on iPhone"
+    },
+    {
+      "date": "2026-12-23",
+      "edition": "morning",
+      "key": "lovable-oj-previews",
+      "headline": "Lovable Says Its Previews Now Load Almost Twice as Fast"
+    },
+    {
+      "date": "2026-12-23",
+      "edition": "morning",
+      "key": "snap-selfie-ads-patent",
+      "headline": "Snap Patents AI Ads That Star Your Own Face"
+    },
+    {
+      "date": "2026-12-23",
+      "edition": "morning",
+      "key": "linkedin-link-reach",
+      "headline": "LinkedIn Posts With Links Get 28% Less Reach"
+    },
+    {
+      "date": "2026-12-23",
+      "edition": "morning",
+      "key": "anthropic-rsi-2027",
+      "headline": "Anthropic Reportedly Expects Self-Improving AI by Next Summer"
+    },
+    {
+      "date": "2026-12-23",
+      "edition": "morning",
+      "key": "fincher-cliff-booth-ai",
+      "headline": "Fincher's Cliff Booth Film Hits Netflix Amid AI Row"
+    },
+    {
+      "date": "2026-12-23",
+      "edition": "morning",
+      "key": "google-deleted-ai-search-post",
+      "headline": "Google Deletes Post Saying AI Search Cuts Clicks"
+    },
+    {
+      "date": "2026-12-23",
+      "edition": "morning",
+      "key": "dunesday-presales",
+      "headline": "UPDATE: Doomsday passes $1B worldwide after record $47.1M Monday"
+    },
+    {
+      "date": "2026-12-23",
+      "edition": "morning",
+      "key": "openai-eim1-daughter",
+      "headline": "UPDATE: OpenAI requires approved safety case for every inference research job"
+    },
+    {
+      "date": "2026-12-23",
+      "edition": "morning",
+      "key": "chip-export-controls-act",
+      "headline": "UPDATE: Trump 'looking at it now' on chip export bill"
+    },
+    {
+      "date": "2026-12-23",
+      "edition": "morning",
+      "key": "openai-eim1-daughter",
+      "headline": "Radar: OpenAI full EIM1 report"
+    },
+    {
+      "date": "2026-12-23",
+      "edition": "morning",
+      "key": "angry-birds-3-opening",
+      "headline": "Radar: Angry Birds Movie 3 opens, first numbers"
+    },
+    {
+      "date": "2026-12-23",
       "edition": "morning",
       "key": "grok-4-8",
       "headline": "Radar: Grok 4.8 release"

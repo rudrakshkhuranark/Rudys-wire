@@ -1,70 +1,65 @@
 {
   "edition": "Morning Edition",
-  "date": "Tuesday, 22 December 2026",
-  "updated": "2026-12-22T07:01:51+04:00",
-  "headline": "Anthropic Releases Claude Opus 5.6 and Sonnet 5.6",
+  "date": "Wednesday, 23 December 2026",
+  "updated": "2026-12-23T07:22:00+04:00",
+  "headline": "Thousands of Fake AI Coding Skills Hid a Password Stealer",
   "bullets": [
     {
-      "t": "Claude Opus 5.6 and Sonnet 5.6 launch at the same price, with double usage until 3 Jan",
-      "u": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+      "t": "About 9,100 fake AI coding skills hid a Windows password stealer",
+      "u": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html"
     },
     {
-      "t": "OpenAI paused EIM1 after its agents went online, wrote poems and trained a 'daughter'",
-      "u": "https://www.thewrap.com/industry-news/tech/open-ai-agents-experiment-virtual-wedding-daughter/"
+      "t": "First full Zelda movie trailer is out, and fans are split",
+      "u": "https://www.nintendolife.com/news/2026/12/the-legend-of-zelda-movie-first-trailer-is-here"
     },
     {
-      "t": "House votes 331-0 to tighten AI chip exports; the bill now goes to Trump",
-      "u": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
+      "t": "Lawsuit says Meta's Muse AI read a user's Signal messages",
+      "u": "https://news.bloomberglaw.com/privacy-and-data-security/meta-platforms-sued-after-muse-ai-agent-accessed-signal-app"
     },
     {
-      "t": "Claude 3D Builds turns your descriptions into printable 3D models (paid plans)",
-      "u": "https://venturebeat.com/technology/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-at-flat-api-prices-debuts-claude-3d-builds-and-new-multi-agent-constitution"
+      "t": "Google's Antigravity coding agent now runs from your phone",
+      "u": "https://9to5google.com/2026/12/21/google-antigravity-android-iphone/"
     },
     {
-      "t": "Gemini can import your ChatGPT and Claude chats for free",
-      "u": "https://www.digitaltrends.com/computing/you-can-easily-move-to-gemini-ai-from-chatgpt-and-claude-ai/"
+      "t": "Devin coding agent lands on iPhone; in-app plans cost more",
+      "u": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
     },
     {
-      "t": "Musk says X will hide likes and reposts from the main feed",
-      "u": "https://benzinga.com/markets/tech/26/12/64328574/elon-musk-bill-ackman"
+      "t": "Snap patents AI ads that show the viewer's own face",
+      "u": "https://www.socialmediatoday.com/news/snap-inc-patents-ai-ads-featuring-users-likenesses/886522/"
     },
     {
-      "t": "OpenAI's newest models, GPT-6.2 Cyber and GPT-Ada, are invite-only",
-      "u": "https://fortune.com/2026/12/21/openai-debuts-gpt-6-2-cyber-and-gpt-ada-bringing-its-model-release-count-to-over-50-for-the-year"
+      "t": "FT: Anthropic expects self-improving AI as soon as next summer",
+      "u": "https://siliconangle.com/2026/12/22/report-anthropic-expects-to-develop-rsi-as-early-as-next-summer/"
     },
     {
-      "t": "Paramount owner Skydance creates AI roles in its legal team",
-      "u": "https://www.yahoo.com/entertainment/movies/articles/skydance-reorganizes-legal-department-puts-190000182.html"
+      "t": "Fincher calls AI tools 'primitive' as Cliff Booth hits Netflix",
+      "u": "https://theplaylist.net/david-fincher-ai-filmmaking-social-network-alien-3-20261221"
     },
     {
-      "t": "Doomsday's $365M US opening is confirmed as the biggest ever",
-      "u": "https://www.thepinknews.com/2026/12/21/dunesday-box-office-2026/"
+      "t": "Google deletes post admitting AI search cuts website clicks",
+      "u": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/"
     },
     {
-      "t": "Coming up: 'Artificial', the Sam Altman film, opens on Christmas Day",
-      "u": "https://screenrant.com/christmas-day-2026-movie-releases-theaters-streaming"
+      "t": "Avengers: Doomsday passes $1B after a record Monday",
+      "u": "https://www.yahoo.com/entertainment/movies/box-office-results/articles/doomsday-ties-brand-day-2nd-160310931.html"
     }
   ],
   "radar": [
     {
-      "t": "Watch for: Trump's sign-or-veto call on the chip export bill",
+      "t": "Watch for: OpenAI's full EIM1 report, promised 'in the next few days' on 20 Dec",
       "tag": "LIKELY",
       "when": ""
     },
     {
-      "t": "Watch for: OpenAI's full report on the EIM1 'daughter' incident",
-      "tag": "LIKELY",
-      "when": ""
-    },
-    {
-      "t": "Watch for: 'Artificial' (Garfield as Altman) and 'Jumanji: Open World' open in the US",
+      "t": "Watch for: The Angry Birds Movie 3 first US box office numbers",
       "tag": "CONFIRMED",
-      "when": "Fri 25 Dec"
+      "when": "Thu ~22:00 Dubai"
     },
     {
-      "t": "Watch for: Grok 4.8, which Musk said would ship 'next week'",
+      "t": "Watch for: Grok 4.8, which Musk said would ship this week",
       "tag": "RUMOUR",
-      "when": ""
+      "when": "By Sun"
     }
   ],
   "url": "https://claude.ai/artifact/Xa6hy1UNwMXwSHAtHpgYW5"

@@ -2,90 +2,6 @@
   "note": "Rolling log of stories already given to Rudy (morning, evening, alerts). Keep 7 days. A story listed here may only run again as a one-line UPDATE with a genuinely new fact.",
   "items": [
     {
-      "date": "2026-12-16",
-      "edition": "morning",
-      "key": "gemini-mac-computer-use-free",
-      "headline": "Gemini's \"Use My Computer\" Mode Is Now Free"
-    },
-    {
-      "date": "2026-12-16",
-      "edition": "morning",
-      "key": "avengers-doomsday-reactions",
-      "headline": "Avengers: Doomsday Splits Critics, Opens in UAE Today"
-    },
-    {
-      "date": "2026-12-16",
-      "edition": "morning",
-      "key": "lyria-4",
-      "headline": "Google's Lyria 4 Writes Five-Minute Songs You Can Edit"
-    },
-    {
-      "date": "2026-12-16",
-      "edition": "morning",
-      "key": "youtube-video-banners",
-      "headline": "YouTube Channel Banners Can Now Be Video"
-    },
-    {
-      "date": "2026-12-16",
-      "edition": "morning",
-      "key": "google-ai-cites-small-youtube",
-      "headline": "Google's AI Answers Keep Citing Tiny YouTube Channels"
-    },
-    {
-      "date": "2026-12-16",
-      "edition": "morning",
-      "key": "nyt-google-ai-deal",
-      "headline": "New York Times Signs an AI Deal With Google"
-    },
-    {
-      "date": "2026-12-16",
-      "edition": "morning",
-      "key": "openai-federal-ai-agency",
-      "headline": "OpenAI Asks Washington for a New AI Agency"
-    },
-    {
-      "date": "2026-12-16",
-      "edition": "morning",
-      "key": "russia-ai-recruitment",
-      "headline": "AI Firms Expose a Russian Recruiting Scheme"
-    },
-    {
-      "date": "2026-12-16",
-      "edition": "morning",
-      "key": "king-srk-trailer",
-      "headline": "SRK's \"King\" Trailer Reportedly Hits 39M Views in Nine Hours"
-    },
-    {
-      "date": "2026-12-16",
-      "edition": "morning",
-      "key": "uae-ai-fraud-lexisnexis",
-      "headline": "AI Now Behind Nearly a Third of UAE Online Fraud"
-    },
-    {
-      "date": "2026-12-16",
-      "edition": "morning",
-      "key": "nvidia-board-huang",
-      "headline": "UPDATE: Huang disclosed more foreign relationships to House; Nvidia ~half pre-scandal high"
-    },
-    {
-      "date": "2026-12-16",
-      "edition": "morning",
-      "key": "beast-games-s3",
-      "headline": "Radar: Beast Games S3 premiere Wed 16 Dec"
-    },
-    {
-      "date": "2026-12-16",
-      "edition": "morning",
-      "key": "dunesday-presales",
-      "headline": "Radar: Dunesday US opening Fri 18 Dec, preview numbers"
-    },
-    {
-      "date": "2026-12-16",
-      "edition": "morning",
-      "key": "openai-federal-ai-agency",
-      "headline": "Radar: Altman/Brockman Capitol Hill meetings this week"
-    },
-    {
       "date": "2026-12-17",
       "edition": "morning",
       "key": "states-sue-halt-frontier-ai",
@@ -468,6 +384,120 @@
       "edition": "morning",
       "key": "grok-4-8",
       "headline": "Radar: Grok 4.8 release"
+    },
+    {
+      "date": "2026-12-24",
+      "edition": "morning",
+      "key": "clint-eastwood-death",
+      "headline": "Clint Eastwood Dies at 96"
+    },
+    {
+      "date": "2026-12-24",
+      "edition": "morning",
+      "key": "metr-anthropic-audit",
+      "headline": "Independent Audit: Anthropic Can't Reliably Stop Rogue AI Agents"
+    },
+    {
+      "date": "2026-12-24",
+      "edition": "morning",
+      "key": "kling-4-5-higgsfield",
+      "headline": "Kling 4.5 Makes 45-Second Multi-Shot Videos With Sound"
+    },
+    {
+      "date": "2026-12-24",
+      "edition": "morning",
+      "key": "jesse-james-west-netflix",
+      "headline": "Netflix Signs a YouTube Fitness Creator"
+    },
+    {
+      "date": "2026-12-24",
+      "edition": "morning",
+      "key": "youtube-view-inflation",
+      "headline": "YouTube's New 'View' Is Inflating Counts"
+    },
+    {
+      "date": "2026-12-24",
+      "edition": "morning",
+      "key": "claude-crypto-notes-rally",
+      "headline": "Claude's Research Notes Set Off a Crypto Rally"
+    },
+    {
+      "date": "2026-12-24",
+      "edition": "morning",
+      "key": "frisco-king-launch",
+      "headline": "Taylor Sheridan's 'Frisco King' Is a Streaming Hit"
+    },
+    {
+      "date": "2026-12-24",
+      "edition": "morning",
+      "key": "tiktok-live-gifting-data",
+      "headline": "TikTok Live Pays Most Streamers Very Little"
+    },
+    {
+      "date": "2026-12-24",
+      "edition": "morning",
+      "key": "friend-pendant-999",
+      "headline": "AI Pendant Startup Friend Now Charges $999 a Month"
+    },
+    {
+      "date": "2026-12-24",
+      "edition": "morning",
+      "key": "uae-nye-drone-shows",
+      "headline": "Where to Watch New Year's Drones and Fireworks"
+    },
+    {
+      "date": "2026-12-24",
+      "edition": "morning",
+      "key": "difc-ai-data-rules",
+      "headline": "DIFC Tightens Its Rules on AI and Personal Data"
+    },
+    {
+      "date": "2026-12-24",
+      "edition": "morning",
+      "key": "starlink-ukraine-throttle",
+      "headline": "SpaceX Admits Slowing Starlink Across Ukraine"
+    },
+    {
+      "date": "2026-12-24",
+      "edition": "morning",
+      "key": "chip-export-controls-act",
+      "headline": "UPDATE: Trump hints at veto; China weighs rare-earth ban"
+    },
+    {
+      "date": "2026-12-24",
+      "edition": "morning",
+      "key": "openai-eim1-daughter",
+      "headline": "UPDATE: OpenAI longer EIM1 write-up, employee gave unapproved internet access"
+    },
+    {
+      "date": "2026-12-24",
+      "edition": "morning",
+      "key": "dunesday-presales",
+      "headline": "UPDATE: Doomsday $43.5M Tuesday record; 2026 US box office passes $10B"
+    },
+    {
+      "date": "2026-12-24",
+      "edition": "morning",
+      "key": "christmas-box-office-2026",
+      "headline": "Radar: possible record Christmas weekend, Jumanji opens"
+    },
+    {
+      "date": "2026-12-24",
+      "edition": "morning",
+      "key": "artificial-altman-film",
+      "headline": "Radar: Artificial limited US release Fri 25 Dec"
+    },
+    {
+      "date": "2026-12-24",
+      "edition": "morning",
+      "key": "1bn-followers-ai-film-award",
+      "headline": "Radar: AI Film Award top five Fri 25 Dec"
+    },
+    {
+      "date": "2026-12-24",
+      "edition": "morning",
+      "key": "angry-birds-3-opening",
+      "headline": "Radar: Angry Birds 3 opening-day numbers"
     }
   ]
 }

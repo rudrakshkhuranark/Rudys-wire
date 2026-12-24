@@ -1,65 +1,70 @@
 {
   "edition": "Morning Edition",
-  "date": "Wednesday, 23 December 2026",
-  "updated": "2026-12-23T07:22:00+04:00",
-  "headline": "Thousands of Fake AI Coding Skills Hid a Password Stealer",
+  "date": "Thursday, 24 December 2026",
+  "updated": "2026-12-24T07:11:00+04:00",
+  "headline": "Clint Eastwood Dies at 96",
   "bullets": [
     {
-      "t": "About 9,100 fake AI coding skills hid a Windows password stealer",
-      "u": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html"
+      "t": "Clint Eastwood dies at 96; four-time Oscar winner as director-producer",
+      "u": "https://www.cbsnews.com/news/clint-eastwood-dies-age-96-oscar-winning-icon-cinema/"
     },
     {
-      "t": "First full Zelda movie trailer is out, and fans are split",
-      "u": "https://www.nintendolife.com/news/2026/12/the-legend-of-zelda-movie-first-trailer-is-here"
+      "t": "Audit: Anthropic blocked only 15% of simulated rogue-agent launches",
+      "u": "https://fortune.com/2026/12/23/anthropic-metr-internal-controls-cannot-reliably-prevent-rogue-ai-agents/"
     },
     {
-      "t": "Lawsuit says Meta's Muse AI read a user's Signal messages",
-      "u": "https://news.bloomberglaw.com/privacy-and-data-security/meta-platforms-sued-after-muse-ai-agent-accessed-signal-app"
+      "t": "Kling 4.5 on Higgsfield: 45-second multi-shot clips with sound",
+      "u": "https://www.prnewswire.com/news-releases/higgsfield-launches-kling-4-5-preview-kuaishous-new-ai-video-model-302974059.html"
     },
     {
-      "t": "Google's Antigravity coding agent now runs from your phone",
-      "u": "https://9to5google.com/2026/12/21/google-antigravity-android-iphone/"
+      "t": "Netflix signs YouTuber Jesse James West; videos land on both at once",
+      "u": "https://www.tubefilter.com/2026/12/22/jesse-james-west-fitness-creator-netflix-deal/"
     },
     {
-      "t": "Devin coding agent lands on iPhone; in-app plans cost more",
-      "u": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
+      "t": "YouTube's looser 'view' count inflates numbers; brand rates per view fall",
+      "u": "https://www.tubefilter.com/2026/12/23/public-views-inflation-youtube-marketing/"
     },
     {
-      "t": "Snap patents AI ads that show the viewer's own face",
-      "u": "https://www.socialmediatoday.com/news/snap-inc-patents-ai-ads-featuring-users-likenesses/886522/"
+      "t": "Median TikTok Live earns $15.37; top 1% of creators take 54% of gifts",
+      "u": "https://tubefilter.com/2026/12/23/tiktok-live-gift-percentage-tik-monitor"
     },
     {
-      "t": "FT: Anthropic expects self-improving AI as soon as next summer",
-      "u": "https://siliconangle.com/2026/12/22/report-anthropic-expects-to-develop-rsi-as-early-as-next-summer/"
+      "t": "Claude-written crypto notes spark a Bitcoin and Zcash jump",
+      "u": "https://unchainedcrypto.com/zcash-tops-840-as-bitcoin-and-crypto-rally-after-anthropic-posts-cryptography-notes/"
     },
     {
-      "t": "Fincher calls AI tools 'primitive' as Cliff Booth hits Netflix",
-      "u": "https://theplaylist.net/david-fincher-ai-filmmaking-social-network-alien-3-20261221"
+      "t": "SpaceX admits throttling Starlink speeds across Ukraine",
+      "u": "https://www.washingtonpost.com/world/2026/12/23/spacex-acknowledges-limiting-starlink-ukraine-cites-unauthorized-drone-use/"
     },
     {
-      "t": "Google deletes post admitting AI search cuts website clicks",
-      "u": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/"
+      "t": "Trump hints at chip-bill veto; China weighs rare-earth ban",
+      "u": "https://www.forbes.com/sites/siladityaray/2026/12/23/china-reportedly-weighs-rare-earth-export-ban-as-trump-expresses-doubts-about-ai-chip-bill/"
     },
     {
-      "t": "Avengers: Doomsday passes $1B after a record Monday",
-      "u": "https://www.yahoo.com/entertainment/movies/box-office-results/articles/doomsday-ties-brand-day-2nd-160310931.html"
+      "t": "Radar: Jumanji opens Friday; Christmas weekend could set a record",
+      "u": "https://www.yahoo.com/entertainment/movies/box-office-results/articles/doomsday-dune-3-jumanji-open-161500556.html"
     }
   ],
   "radar": [
     {
-      "t": "Watch for: OpenAI's full EIM1 report, promised 'in the next few days' on 20 Dec",
+      "t": "Watch for: possible record Christmas weekend box office as Jumanji: Open World opens",
       "tag": "LIKELY",
-      "when": ""
+      "when": "Sat ~21:00 Dubai"
     },
     {
-      "t": "Watch for: The Angry Birds Movie 3 first US box office numbers",
+      "t": "Watch for: Artificial, the OpenAI/Altman film, in select US cinemas",
       "tag": "CONFIRMED",
-      "when": "Thu ~22:00 Dubai"
+      "when": "Fri 25 Dec"
     },
     {
-      "t": "Watch for: Grok 4.8, which Musk said would ship this week",
-      "tag": "RUMOUR",
-      "when": "By Sun"
+      "t": "Watch for: $1M AI Film Award top five finalists named",
+      "tag": "LIKELY",
+      "when": "Fri 25 Dec"
+    },
+    {
+      "t": "Watch for: Angry Birds Movie 3 opening-day box office",
+      "tag": "LIKELY",
+      "when": "Thu ~19:00-21:00 Dubai"
     }
   ],
   "url": "https://claude.ai/artifact/Xa6hy1UNwMXwSHAtHpgYW5"

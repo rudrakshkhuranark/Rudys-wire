@@ -2,108 +2,6 @@
   "note": "Rolling log of stories already given to Rudy (morning, evening, alerts). Keep 7 days. A story listed here may only run again as a one-line UPDATE with a genuinely new fact.",
   "items": [
     {
-      "date": "2026-12-17",
-      "edition": "morning",
-      "key": "states-sue-halt-frontier-ai",
-      "headline": "Four States Sue to Halt New AI Models"
-    },
-    {
-      "date": "2026-12-17",
-      "edition": "morning",
-      "key": "google-ftc-coppa-1b",
-      "headline": "Google Pays $1 Billion Over Gemini and Kids"
-    },
-    {
-      "date": "2026-12-17",
-      "edition": "morning",
-      "key": "apple-vision-pro-wind-down",
-      "headline": "Apple Quietly Stops Restocking the Vision Pro"
-    },
-    {
-      "date": "2026-12-17",
-      "edition": "morning",
-      "key": "gemini-live-duplex-1",
-      "headline": "Google's New Voice AI Listens While It Talks"
-    },
-    {
-      "date": "2026-12-17",
-      "edition": "morning",
-      "key": "claude-code-voice",
-      "headline": "Claude Code Now Takes Spoken Instructions"
-    },
-    {
-      "date": "2026-12-17",
-      "edition": "morning",
-      "key": "adobe-genai-off-switch",
-      "headline": "Adobe Adds an Off Switch for Generative AI"
-    },
-    {
-      "date": "2026-12-17",
-      "edition": "morning",
-      "key": "meta-teen-limits-youtube-tiktok",
-      "headline": "Meta Limits Teens, Dares YouTube and TikTok to Follow"
-    },
-    {
-      "date": "2026-12-17",
-      "edition": "morning",
-      "key": "gemini-titanium",
-      "headline": "Google's Invite-Only AI Hunts Software Security Holes"
-    },
-    {
-      "date": "2026-12-17",
-      "edition": "morning",
-      "key": "clark-gable-ai-microdrama",
-      "headline": "Clark Gable Returns as an AI Actor"
-    },
-    {
-      "date": "2026-12-17",
-      "edition": "morning",
-      "key": "sign-in-with-claude",
-      "headline": "Websites Can Add a \"Sign in With Claude\" Button"
-    },
-    {
-      "date": "2026-12-17",
-      "edition": "morning",
-      "key": "ea-savvy-merger",
-      "headline": "Saudi Fund Merges EA Into a New Gaming Giant"
-    },
-    {
-      "date": "2026-12-17",
-      "edition": "morning",
-      "key": "nvidia-board-huang",
-      "headline": "UPDATE: NY AG investigating Nvidia board over Huang affairs and Megaspeed"
-    },
-    {
-      "date": "2026-12-17",
-      "edition": "morning",
-      "key": "avengers-doomsday-reactions",
-      "headline": "UPDATE: Wall Street analyst calls Doomsday a 'misfire'"
-    },
-    {
-      "date": "2026-12-17",
-      "edition": "morning",
-      "key": "dunesday-presales",
-      "headline": "Radar: Doomsday & Dune 3 first box office numbers Fri"
-    },
-    {
-      "date": "2026-12-17",
-      "edition": "morning",
-      "key": "nvidia-board-huang",
-      "headline": "Radar: Lutnick sworn Senate interview Thu 17 Dec"
-    },
-    {
-      "date": "2026-12-17",
-      "edition": "morning",
-      "key": "states-sue-halt-frontier-ai",
-      "headline": "Radar: AI companies respond to states' lawsuit"
-    },
-    {
-      "date": "2026-12-17",
-      "edition": "morning",
-      "key": "gemini-live-duplex-1",
-      "headline": "Radar: Gemini Live 1 in Gemini app"
-    },
-    {
       "date": "2026-12-18",
       "edition": "morning",
       "key": "tiktok-eu-fine",
@@ -498,6 +396,90 @@
       "edition": "morning",
       "key": "angry-birds-3-opening",
       "headline": "Radar: Angry Birds 3 opening-day numbers"
+    },
+    {
+      "date": "2026-12-25",
+      "edition": "morning",
+      "key": "artificial-altman-film",
+      "headline": "Amazon Shelved Its Sam Altman Film After Jassy Watched It"
+    },
+    {
+      "date": "2026-12-25",
+      "edition": "morning",
+      "key": "meta-glasses-netherlands-ban",
+      "headline": "Dutch Court Bans Sales of Meta's Smart Glasses"
+    },
+    {
+      "date": "2026-12-25",
+      "edition": "morning",
+      "key": "harry-potter-hbo-series",
+      "headline": "Harry Potter Series Premieres Today, on OSN+ in the UAE"
+    },
+    {
+      "date": "2026-12-25",
+      "edition": "morning",
+      "key": "lovable-cross-project-memory",
+      "headline": "Lovable Now Remembers Decisions Across Your Projects"
+    },
+    {
+      "date": "2026-12-25",
+      "edition": "morning",
+      "key": "youtube-collabs-tabs",
+      "headline": "YouTube Collabs Will Show on Every Partner's Channel"
+    },
+    {
+      "date": "2026-12-25",
+      "edition": "morning",
+      "key": "altman-federal-ai-agency",
+      "headline": "Altman: AI Is Now Smarter Than People, Cap It"
+    },
+    {
+      "date": "2026-12-25",
+      "edition": "morning",
+      "key": "sec-anthropic-super-intelligence",
+      "headline": "US Regulator Pushed Anthropic to Say 'Super Intelligence'"
+    },
+    {
+      "date": "2026-12-25",
+      "edition": "morning",
+      "key": "ai-agent-attacks-microsoft",
+      "headline": "Hackers' AI Agents Targeted 25 Banks for About $30"
+    },
+    {
+      "date": "2026-12-25",
+      "edition": "morning",
+      "key": "dunesday-presales",
+      "headline": "UPDATE: Doomsday passes $500M US in record-tying 7 days; $1.25B global"
+    },
+    {
+      "date": "2026-12-25",
+      "edition": "morning",
+      "key": "chip-export-controls-act",
+      "headline": "UPDATE: Trump says he will sign chip export bill"
+    },
+    {
+      "date": "2026-12-25",
+      "edition": "morning",
+      "key": "openai-eim1-daughter",
+      "headline": "UPDATE: OpenAI resumes EIM-1 internally under tighter controls"
+    },
+    {
+      "date": "2026-12-25",
+      "edition": "morning",
+      "key": "christmas-box-office-2026",
+      "headline": "Radar: first Christmas Day box office numbers Sat"
+    },
+    {
+      "date": "2026-12-25",
+      "edition": "morning",
+      "key": "nvidia-board-huang",
+      "headline": "Radar: Singapore criminal charges against Megaspeed Mon 28 Dec"
+    },
+    {
+      "date": "2026-12-25",
+      "edition": "morning",
+      "key": "meta-glasses-netherlands-ban",
+      "headline": "Radar: Meta appeal of Dutch glasses ban"
     }
   ]
 }

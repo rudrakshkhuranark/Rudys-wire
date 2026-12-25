@@ -1,70 +1,65 @@
 {
   "edition": "Morning Edition",
-  "date": "Thursday, 24 December 2026",
-  "updated": "2026-12-24T07:11:00+04:00",
-  "headline": "Clint Eastwood Dies at 96",
+  "date": "Friday, 25 December 2026",
+  "updated": "2026-12-25T07:36:00+04:00",
+  "headline": "Amazon Shelved Its Sam Altman Film After Jassy Watched It",
   "bullets": [
     {
-      "t": "Clint Eastwood dies at 96; four-time Oscar winner as director-producer",
-      "u": "https://www.cbsnews.com/news/clint-eastwood-dies-age-96-oscar-winning-icon-cinema/"
+      "t": "Amazon dropped its Altman film Artificial after Jassy watched it; Neon opens it today",
+      "u": "https://thenextweb.com/news/amazon-artificial-openai-film-jassy-watched"
     },
     {
-      "t": "Audit: Anthropic blocked only 15% of simulated rogue-agent launches",
-      "u": "https://fortune.com/2026/12/23/anthropic-metr-internal-controls-cannot-reliably-prevent-rogue-ai-agents/"
+      "t": "Dutch court bans sales of Meta's camera glasses over secret filming",
+      "u": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/"
     },
     {
-      "t": "Kling 4.5 on Higgsfield: 45-second multi-shot clips with sound",
-      "u": "https://www.prnewswire.com/news-releases/higgsfield-launches-kling-4-5-preview-kuaishous-new-ai-video-model-302974059.html"
+      "t": "Harry Potter series premieres today; two episodes, on OSN+ in the UAE",
+      "u": "https://tbreak.com/harry-potter-osn-plus-two-episodes-christmas-day/"
     },
     {
-      "t": "Netflix signs YouTuber Jesse James West; videos land on both at once",
-      "u": "https://www.tubefilter.com/2026/12/22/jesse-james-west-fitness-creator-netflix-deal/"
+      "t": "Lovable can now reuse decisions from your other projects",
+      "u": "https://docs.lovable.dev/changelog"
     },
     {
-      "t": "YouTube's looser 'view' count inflates numbers; brand rates per view fall",
-      "u": "https://www.tubefilter.com/2026/12/23/public-views-inflation-youtube-marketing/"
+      "t": "From January, YouTube collabs appear on every partner's main tabs",
+      "u": "https://www.dexerto.com/youtube/youtube-is-changing-how-creator-collaborations-appear-on-channels-3439204/"
     },
     {
-      "t": "Median TikTok Live earns $15.37; top 1% of creators take 54% of gifts",
-      "u": "https://tubefilter.com/2026/12/23/tiktok-live-gift-percentage-tik-monitor"
+      "t": "Altman says AI is smarter than people in key ways, asks for a US agency to cap it",
+      "u": "https://www.thewrap.com/industry-news/tech/sam-altman-calls-for-ai-federal-oversight/"
     },
     {
-      "t": "Claude-written crypto notes spark a Bitcoin and Zcash jump",
-      "u": "https://unchainedcrypto.com/zcash-tops-840-as-bitcoin-and-crypto-rally-after-anthropic-posts-cryptography-notes/"
+      "t": "SEC pushed Anthropic to use 'super intelligence' in its IPO filing",
+      "u": "https://www.washingtonpost.com/technology/2026/12/23/sec-pressed-anthropic-comply-with-trumps-order-renaming-ai-super-intelligence/"
     },
     {
-      "t": "SpaceX admits throttling Starlink speeds across Ukraine",
-      "u": "https://www.washingtonpost.com/world/2026/12/23/spacex-acknowledges-limiting-starlink-ukraine-cites-unauthorized-drone-use/"
+      "t": "Microsoft: hackers' AI agents targeted 25 banks for about $30",
+      "u": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/"
     },
     {
-      "t": "Trump hints at chip-bill veto; China weighs rare-earth ban",
-      "u": "https://www.forbes.com/sites/siladityaray/2026/12/23/china-reportedly-weighs-rare-earth-export-ban-as-trump-expresses-doubts-about-ai-chip-bill/"
+      "t": "Doomsday tops $500M in the US in a record-tying seven days",
+      "u": "https://deadline.com/2026/12/box-office-doomsday-spider-man-brand-new-day-record-1237258127/"
     },
     {
-      "t": "Radar: Jumanji opens Friday; Christmas weekend could set a record",
-      "u": "https://www.yahoo.com/entertainment/movies/box-office-results/articles/doomsday-dune-3-jumanji-open-161500556.html"
+      "t": "Watch for: first Christmas box office numbers, Sat evening Dubai",
+      "u": "https://www.worldofreel.com/blog/2026/12/22/jumanji-open-world-lands-with-a-51-on-rotten-tomatoes-tracking-for-50m-opening-weekend"
     }
   ],
   "radar": [
     {
-      "t": "Watch for: possible record Christmas weekend box office as Jumanji: Open World opens",
+      "t": "Watch for: Christmas Day box office - Jumanji's debut vs Doomsday, Artificial's two-city opening",
       "tag": "LIKELY",
-      "when": "Sat ~21:00 Dubai"
+      "when": "Sat ~20:00 Dubai"
     },
     {
-      "t": "Watch for: Artificial, the OpenAI/Altman film, in select US cinemas",
+      "t": "Watch for: Singapore criminal charges against Nvidia customer Megaspeed",
       "tag": "CONFIRMED",
-      "when": "Fri 25 Dec"
+      "when": "Mon 28 Dec"
     },
     {
-      "t": "Watch for: $1M AI Film Award top five finalists named",
+      "t": "Watch for: Meta's appeal against the Dutch smart-glasses sales ban",
       "tag": "LIKELY",
-      "when": "Fri 25 Dec"
-    },
-    {
-      "t": "Watch for: Angry Birds Movie 3 opening-day box office",
-      "tag": "LIKELY",
-      "when": "Thu ~19:00-21:00 Dubai"
+      "when": ""
     }
   ],
   "url": "https://claude.ai/artifact/Xa6hy1UNwMXwSHAtHpgYW5"

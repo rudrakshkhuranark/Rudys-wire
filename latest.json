@@ -1,63 +1,63 @@
 {
   "edition": "Morning Edition",
-  "date": "Friday, 25 December 2026",
-  "updated": "2026-12-25T07:36:00+04:00",
-  "headline": "Amazon Shelved Its Sam Altman Film After Jassy Watched It",
+  "date": "Saturday, 26 December 2026",
+  "updated": "2026-12-26T07:26:55+04:00",
+  "headline": "Jake Paul Knocked Out in Dubai; KSI Fight Signed",
   "bullets": [
     {
-      "t": "Amazon dropped its Altman film Artificial after Jassy watched it; Neon opens it today",
-      "u": "https://thenextweb.com/news/amazon-artificial-openai-film-jassy-watched"
+      "t": "Jake Paul KO'd by Cédric Doumbé in Dubai; KSI fight \"signed\" for 2027",
+      "u": "https://uk.news.yahoo.com/jake-paul-vs-ksi-youtubers-090952962.html"
     },
     {
-      "t": "Dutch court bans sales of Meta's camera glasses over secret filming",
-      "u": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/"
+      "t": "ChatGPT and Codex now make sound effects, music and voice for videos on paid plans",
+      "u": "https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/"
     },
     {
-      "t": "Harry Potter series premieres today; two episodes, on OSN+ in the UAE",
-      "u": "https://tbreak.com/harry-potter-osn-plus-two-episodes-christmas-day/"
+      "t": "Doomsday made $24.2M on Christmas Eve, the second-best ever; $1.2B worldwide",
+      "u": "https://www.yahoo.com/entertainment/movies/box-office-results/articles/christmas-eve-box-office-avengers-183740344.html"
     },
     {
-      "t": "Lovable can now reuse decisions from your other projects",
-      "u": "https://docs.lovable.dev/changelog"
+      "t": "Jumanji: Open World: $5.6M previews and a franchise-worst 44% on Rotten Tomatoes",
+      "u": "https://www.filmbunch.com/2026/12/jumanji-open-world-werwulf-north-america-previews/"
     },
     {
-      "t": "From January, YouTube collabs appear on every partner's main tabs",
-      "u": "https://www.dexerto.com/youtube/youtube-is-changing-how-creator-collaborations-appear-on-channels-3439204/"
+      "t": "Werwulf splits critics: \"outrageously powerful\" vs \"a lump of coal\"",
+      "u": "https://www.indiewire.com/criticism/movies/werwulf-review-robert-eggers-1235238320/"
     },
     {
-      "t": "Altman says AI is smarter than people in key ways, asks for a US agency to cap it",
-      "u": "https://www.thewrap.com/industry-news/tech/sam-altman-calls-for-ai-federal-oversight/"
+      "t": "One-prompt AI hair-oil ads made with Meta's Muse Video 2 passed 10M views",
+      "u": "https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/"
     },
     {
-      "t": "SEC pushed Anthropic to use 'super intelligence' in its IPO filing",
-      "u": "https://www.washingtonpost.com/technology/2026/12/23/sec-pressed-anthropic-comply-with-trumps-order-renaming-ai-super-intelligence/"
+      "t": "FT: Amazon in talks to let OpenAI and Meta shopping agents into its store",
+      "u": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191"
     },
     {
-      "t": "Microsoft: hackers' AI agents targeted 25 banks for about $30",
-      "u": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/"
+      "t": "Meta staff said AI answers \"drive traffic away from publishers\"; only 0.24% linked out",
+      "u": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
     },
     {
-      "t": "Doomsday tops $500M in the US in a record-tying seven days",
-      "u": "https://deadline.com/2026/12/box-office-doomsday-spider-man-brand-new-day-record-1237258127/"
+      "t": "Free AI Builders meetup in Dubai today, 12:00–14:00",
+      "u": "https://allai.events/event/ai-builder-meet-up-dubai"
     },
     {
-      "t": "Watch for: first Christmas box office numbers, Sat evening Dubai",
-      "u": "https://www.worldofreel.com/blog/2026/12/22/jumanji-open-world-lands-with-a-51-on-rotten-tomatoes-tracking-for-50m-opening-weekend"
+      "t": "Watch Sat ~21:00 Dubai: Christmas Day box office actuals",
+      "u": "https://deadline.com/2026/12/box-office-jumanji-open-world-doomsday-projections-1237239674/"
     }
   ],
   "radar": [
     {
-      "t": "Watch for: Christmas Day box office - Jumanji's debut vs Doomsday, Artificial's two-city opening",
-      "tag": "LIKELY",
-      "when": "Sat ~20:00 Dubai"
-    },
-    {
-      "t": "Watch for: Singapore criminal charges against Nvidia customer Megaspeed",
+      "t": "Watch for: Christmas Day box office actuals. Did Doomsday break the Christmas Day record?",
       "tag": "CONFIRMED",
-      "when": "Mon 28 Dec"
+      "when": "Sat ~21:00 Dubai"
     },
     {
-      "t": "Watch for: Meta's appeal against the Dutch smart-glasses sales ban",
+      "t": "Watch for: a possible all-time Christmas-weekend box office record",
+      "tag": "LIKELY",
+      "when": "Sun ~21:00 Dubai"
+    },
+    {
+      "t": "Watch for: Netflix's Christmas NFL audience numbers",
       "tag": "LIKELY",
       "when": ""
     }

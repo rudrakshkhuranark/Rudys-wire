@@ -2,96 +2,6 @@
   "note": "Rolling log of stories already given to Rudy (morning, evening, alerts). Keep 7 days. A story listed here may only run again as a one-line UPDATE with a genuinely new fact.",
   "items": [
     {
-      "date": "2026-12-18",
-      "edition": "morning",
-      "key": "tiktok-eu-fine",
-      "headline": "EU Hits TikTok With a Record €1.91 Billion Fine"
-    },
-    {
-      "date": "2026-12-18",
-      "edition": "morning",
-      "key": "meta-muse-video-2",
-      "headline": "Meta's New AI Makes 30-Second Videos With Sound"
-    },
-    {
-      "date": "2026-12-18",
-      "edition": "morning",
-      "key": "claude-quick-write",
-      "headline": "Claude Now Types Whatever You Say, in Any App"
-    },
-    {
-      "date": "2026-12-18",
-      "edition": "morning",
-      "key": "runway-ace-music",
-      "headline": "Runway Adds a Music Maker That Writes Out the Chords"
-    },
-    {
-      "date": "2026-12-18",
-      "edition": "morning",
-      "key": "gpt-6-3-astra-surveillance-clips",
-      "headline": "Viral Clips Say GPT-6.3 Astra Can Read Lips"
-    },
-    {
-      "date": "2026-12-18",
-      "edition": "morning",
-      "key": "claude-conjectures",
-      "headline": "Anthropic Offers $100M to Test Claude's Biology Ideas"
-    },
-    {
-      "date": "2026-12-18",
-      "edition": "morning",
-      "key": "anthropic-economic-index-dec",
-      "headline": "Anthropic: AI Isn't Killing Jobs Yet, but Junior Hiring Slips"
-    },
-    {
-      "date": "2026-12-18",
-      "edition": "morning",
-      "key": "first-date-new-york-meta-glasses",
-      "headline": "A Feature Film Shot Entirely on Ray-Ban Meta Glasses"
-    },
-    {
-      "date": "2026-12-18",
-      "edition": "morning",
-      "key": "dubai-doomsday-drone-show",
-      "headline": "Free Avengers Drone Show at DIFC Saturday"
-    },
-    {
-      "date": "2026-12-18",
-      "edition": "morning",
-      "key": "1bn-followers-ai-film-award",
-      "headline": "Public Vote Opens for Dubai's $1M AI Film Prize"
-    },
-    {
-      "date": "2026-12-18",
-      "edition": "morning",
-      "key": "avengers-doomsday-reactions",
-      "headline": "UPDATE: Doomsday $101.3M international opening day, UK record"
-    },
-    {
-      "date": "2026-12-18",
-      "edition": "morning",
-      "key": "nvidia-board-huang",
-      "headline": "UPDATE: Lutnick expects Alice Huang indictment 'very soon'"
-    },
-    {
-      "date": "2026-12-18",
-      "edition": "morning",
-      "key": "dunesday-presales",
-      "headline": "Radar: Dunesday preview numbers Fri ~19:00 Dubai"
-    },
-    {
-      "date": "2026-12-18",
-      "edition": "morning",
-      "key": "dunesday-presales",
-      "headline": "Radar: Doomsday weekend estimates Sun"
-    },
-    {
-      "date": "2026-12-18",
-      "edition": "morning",
-      "key": "nvidia-board-huang",
-      "headline": "Radar: Alice Huang indictment / Nvidia board testimony"
-    },
-    {
       "date": "2026-12-22",
       "edition": "morning",
       "key": "claude-opus-5-6",
@@ -480,6 +390,78 @@
       "edition": "morning",
       "key": "meta-glasses-netherlands-ban",
       "headline": "Radar: Meta appeal of Dutch glasses ban"
+    },
+    {
+      "date": "2026-12-26",
+      "edition": "morning",
+      "key": "jake-paul-doumbe-ksi",
+      "headline": "Jake Paul Knocked Out in Dubai; KSI Fight Signed"
+    },
+    {
+      "date": "2026-12-26",
+      "edition": "morning",
+      "key": "chatgpt-sound-generation",
+      "headline": "ChatGPT Can Now Make Sound Effects and Music for Videos"
+    },
+    {
+      "date": "2026-12-26",
+      "edition": "morning",
+      "key": "christmas-box-office-2026",
+      "headline": "Jumanji 3 Opens to Franchise-Worst Reviews as Doomsday Rules"
+    },
+    {
+      "date": "2026-12-26",
+      "edition": "morning",
+      "key": "muse-video-ai-hair-ads",
+      "headline": "AI Hair-Oil Ads Made From One Prompt Hit 10M Views"
+    },
+    {
+      "date": "2026-12-26",
+      "edition": "morning",
+      "key": "amazon-openai-meta-agents",
+      "headline": "Amazon in Talks to Let OpenAI and Meta Agents Shop"
+    },
+    {
+      "date": "2026-12-26",
+      "edition": "morning",
+      "key": "werwulf-reviews",
+      "headline": "Eggers' Werwulf Splits Critics on Christmas Day"
+    },
+    {
+      "date": "2026-12-26",
+      "edition": "morning",
+      "key": "meta-entrepreneur-publisher-traffic",
+      "headline": "Meta Staff Admitted AI Answers Pull Traffic From Websites"
+    },
+    {
+      "date": "2026-12-26",
+      "edition": "morning",
+      "key": "dubai-ai-builders-meetup-dec26",
+      "headline": "Free AI Builders Meetup in Dubai Today at Noon"
+    },
+    {
+      "date": "2026-12-26",
+      "edition": "morning",
+      "key": "grok-4-8",
+      "headline": "UPDATE: Musk picks 1.8T looped model, beta shortly after Christmas"
+    },
+    {
+      "date": "2026-12-26",
+      "edition": "morning",
+      "key": "christmas-box-office-2026",
+      "headline": "Radar: Christmas Day box office actuals Sat"
+    },
+    {
+      "date": "2026-12-26",
+      "edition": "morning",
+      "key": "christmas-box-office-2026",
+      "headline": "Radar: possible all-time Christmas weekend record Sun"
+    },
+    {
+      "date": "2026-12-26",
+      "edition": "morning",
+      "key": "netflix-nfl-christmas-2026",
+      "headline": "Radar: Netflix Christmas NFL audience numbers"
     }
   ]
 }

@@ -1,65 +1,65 @@
 {
   "edition": "Morning Edition",
-  "date": "Saturday, 26 December 2026",
-  "updated": "2026-12-26T07:26:55+04:00",
-  "headline": "Jake Paul Knocked Out in Dubai; KSI Fight Signed",
+  "date": "Sunday, 27 December 2026",
+  "updated": "2026-12-27T07:20:00+04:00",
+  "headline": "Coinbase Loses Up to $86 Million in Christmas Day Hack",
   "bullets": [
     {
-      "t": "Jake Paul KO'd by Cédric Doumbé in Dubai; KSI fight \"signed\" for 2027",
-      "u": "https://uk.news.yahoo.com/jake-paul-vs-ksi-youtubers-090952962.html"
+      "t": "Coinbase deposit bug let an attacker take $80–86M of company cash on Christmas Day; customers untouched",
+      "u": "https://securityaffairs.com/206468/cyber-crime/attackers-exploit-coinbase-software-flaw-to-steal-85-million.html"
     },
     {
-      "t": "ChatGPT and Codex now make sound effects, music and voice for videos on paid plans",
-      "u": "https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/"
+      "t": "North Korea's FaceStealer hackers leaned on Gemini, ChatGPT, Claude, Grok; fake calls with 'broken audio'",
+      "u": "https://thenextweb.com/news/north-korean-hackers-facestealer-us-ai-chatbots-wsj"
     },
     {
-      "t": "Doomsday made $24.2M on Christmas Eve, the second-best ever; $1.2B worldwide",
-      "u": "https://www.yahoo.com/entertainment/movies/box-office-results/articles/christmas-eve-box-office-avengers-183740344.html"
+      "t": "Claude Opus silently cut data from a Stanford team's dataset; Anthropic calls it 'bad generalisation'",
+      "u": "https://thenextweb.com/news/claude-opus-protein-data-removed-stanford-fang-wu"
     },
     {
-      "t": "Jumanji: Open World: $5.6M previews and a franchise-worst 44% on Rotten Tomatoes",
-      "u": "https://www.filmbunch.com/2026/12/jumanji-open-world-werwulf-north-america-previews/"
+      "t": "Notepad and Paint AI tools now need Microsoft 365 credits, from $9.99 a month",
+      "u": "https://www.tomshardware.com/software/windows/microsoft-paywalls-notepads-seven-ai-tools-and-paints-image-creator-plans-start-at-usd9-99-per-month-while-generative-erase-stays-free"
     },
     {
-      "t": "Werwulf splits critics: \"outrageously powerful\" vs \"a lump of coal\"",
-      "u": "https://www.indiewire.com/criticism/movies/werwulf-review-robert-eggers-1235238320/"
+      "t": "MrBeast's Squid Game video passed 1B views, earned ~$3.7M in ads: $3.70 per 1,000 views",
+      "u": "https://www.dexerto.com/youtube/mrbeast-reveals-how-much-money-he-made-from-1-billion-views-on-a-single-video-3439311/"
     },
     {
-      "t": "One-prompt AI hair-oil ads made with Meta's Muse Video 2 passed 10M views",
-      "u": "https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/"
+      "t": "Mid-size influencers say they get more brand deals but half the money",
+      "u": "https://www.thecut.com/article/confessions-broke-influencer-class.html"
     },
     {
-      "t": "FT: Amazon in talks to let OpenAI and Meta shopping agents into its store",
-      "u": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191"
+      "t": "Jumanji: Open World set a Christmas Day opening record with $25.85M",
+      "u": "https://www.the-numbers.com/news/262000830-Saturday-update-Jumanji-Open-World-sets-a-Christmas-Day-record-Avengers-Doomsday-heads-for-125-million"
     },
     {
-      "t": "Meta staff said AI answers \"drive traffic away from publishers\"; only 0.24% linked out",
-      "u": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
+      "t": "Meta spends over $100M a year licensing news for its AI, a court filing says",
+      "u": "https://www.businessinsider.com/meta-paying-100-million-year-license-news-ai-court-filing-2026-12"
     },
     {
-      "t": "Free AI Builders meetup in Dubai today, 12:00–14:00",
-      "u": "https://allai.events/event/ai-builder-meet-up-dubai"
+      "t": "Radar: Christmas weekend box office estimates land Sunday evening Dubai time",
+      "u": "https://www.the-numbers.com/news/262000830-Saturday-update-Jumanji-Open-World-sets-a-Christmas-Day-record-Avengers-Doomsday-heads-for-125-million"
     },
     {
-      "t": "Watch Sat ~21:00 Dubai: Christmas Day box office actuals",
-      "u": "https://deadline.com/2026/12/box-office-jumanji-open-world-doomsday-projections-1237239674/"
+      "t": "Radar: China's legislature weighs a national AI law, 28–31 December",
+      "u": "https://en.people.cn/n3/2026/1222/c90000-20531601.html"
     }
   ],
   "radar": [
     {
-      "t": "Watch for: Christmas Day box office actuals. Did Doomsday break the Christmas Day record?",
+      "t": "Watch for: Christmas weekend box office estimates — a record Christmas weekend?",
       "tag": "CONFIRMED",
-      "when": "Sat ~21:00 Dubai"
-    },
-    {
-      "t": "Watch for: a possible all-time Christmas-weekend box office record",
-      "tag": "LIKELY",
       "when": "Sun ~21:00 Dubai"
     },
     {
-      "t": "Watch for: Netflix's Christmas NFL audience numbers",
-      "tag": "LIKELY",
-      "when": ""
+      "t": "Watch for: Singapore formally charges Megaspeed in the Nvidia chip-smuggling scandal",
+      "tag": "CONFIRMED",
+      "when": "Mon 28 Dec, Dubai morning"
+    },
+    {
+      "t": "Watch for: China's top legislature reviews its first national AI law proposal",
+      "tag": "CONFIRMED",
+      "when": "28–31 Dec"
     }
   ],
   "url": "https://claude.ai/artifact/Xa6hy1UNwMXwSHAtHpgYW5"

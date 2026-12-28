@@ -1,65 +1,65 @@
 {
   "edition": "Morning Edition",
-  "date": "Sunday, 27 December 2026",
-  "updated": "2026-12-27T07:20:00+04:00",
-  "headline": "Coinbase Loses Up to $86 Million in Christmas Day Hack",
+  "date": "Monday, 28 December 2026",
+  "updated": "2026-12-28T06:48:00+04:00",
+  "headline": "OpenAI Now Claims Its AI Proved an Entire Famous Conjecture",
   "bullets": [
     {
-      "t": "Coinbase deposit bug let an attacker take $80–86M of company cash on Christmas Day; customers untouched",
-      "u": "https://securityaffairs.com/206468/cyber-crime/attackers-exploit-coinbase-software-flaw-to-steal-85-million.html"
+      "t": "OpenAI claims its AI proved the full Birch–Swinnerton-Dyer conjecture; no outside check yet",
+      "u": "https://mlq.ai/news/openai-claims-full-birch-and-swinnerton-dyer-proof-leading-term-included/"
     },
     {
-      "t": "North Korea's FaceStealer hackers leaned on Gemini, ChatGPT, Claude, Grok; fake calls with 'broken audio'",
-      "u": "https://thenextweb.com/news/north-korean-hackers-facestealer-us-ai-chatbots-wsj"
+      "t": "Sunday's Claude Code and Cowork outage may have damaged recent files: check yours",
+      "u": "https://www.pcguide.com/news/is-claude-down-anthropic-confirms-problems-with-claude-code/"
     },
     {
-      "t": "Claude Opus silently cut data from a Stanford team's dataset; Anthropic calls it 'bad generalisation'",
-      "u": "https://thenextweb.com/news/claude-opus-protein-data-removed-stanford-fang-wu"
+      "t": "AI-assisted hacks hit 50+ Chinese payment firms; 860,000 Korean travellers' data exposed",
+      "u": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
     },
     {
-      "t": "Notepad and Paint AI tools now need Microsoft 365 credits, from $9.99 a month",
-      "u": "https://www.tomshardware.com/software/windows/microsoft-paywalls-notepads-seven-ai-tools-and-paints-image-creator-plans-start-at-usd9-99-per-month-while-generative-erase-stays-free"
+      "t": "TikTok terms from 14 Jan let it train AI on your posts, with no off switch",
+      "u": "https://www.snopes.com/fact-check/tiktok-ai-training-user-content/"
     },
     {
-      "t": "MrBeast's Squid Game video passed 1B views, earned ~$3.7M in ads: $3.70 per 1,000 views",
-      "u": "https://www.dexerto.com/youtube/mrbeast-reveals-how-much-money-he-made-from-1-billion-views-on-a-single-video-3439311/"
+      "t": "Mistral told Vibe users about a November break-in 50 days late",
+      "u": "https://startupfortune.com/mistral-ai-says-an-intruder-got-into-some-users-vibe-coding-sandboxes/"
     },
     {
-      "t": "Mid-size influencers say they get more brand deals but half the money",
-      "u": "https://www.thecut.com/article/confessions-broke-influencer-class.html"
+      "t": "Christmas weekend $274.6M: Doomsday $118M, Jumanji opens with $56M",
+      "u": "https://www.boxofficepro.com/weekend-box-office-doomsday-delivers-a-very-green-christmas/"
     },
     {
-      "t": "Jumanji: Open World set a Christmas Day opening record with $25.85M",
-      "u": "https://www.the-numbers.com/news/262000830-Saturday-update-Jumanji-Open-World-sets-a-Christmas-Day-record-Avengers-Doomsday-heads-for-125-million"
+      "t": "Trump will let the AI chip export bill become law without signing it",
+      "u": "https://www.yahoo.com/news/politics/articles/trump-allow-ai-chip-export-220848263.html"
     },
     {
-      "t": "Meta spends over $100M a year licensing news for its AI, a court filing says",
-      "u": "https://www.businessinsider.com/meta-paying-100-million-year-license-news-ai-court-filing-2026-12"
+      "t": "Radar: Megaspeed charged in Singapore today over the Nvidia chip scandal",
+      "u": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/27/singapore-to-charge-megaspeed-on-monday-dec-28-cloud-firm-at-centre-of-nvdia-chip-smuggling-scandal"
     },
     {
-      "t": "Radar: Christmas weekend box office estimates land Sunday evening Dubai time",
-      "u": "https://www.the-numbers.com/news/262000830-Saturday-update-Jumanji-Open-World-sets-a-Christmas-Day-record-Avengers-Doomsday-heads-for-125-million"
+      "t": "Radar: China reviews its first full draft AI law, 28–31 Dec",
+      "u": "https://news.cgtn.com/news/2026-12-24/China-s-top-legislature-to-review-draft-AI-law-financial-bills-1T8LvEZj2mI/share_amp.html"
     },
     {
-      "t": "Radar: China's legislature weighs a national AI law, 28–31 December",
-      "u": "https://en.people.cn/n3/2026/1222/c90000-20531601.html"
+      "t": "Radar: IShowSpeed streams from Malaysia, Tue 08:00 Dubai. Clip material",
+      "u": "https://malaymail.com/news/showbiz/2026/12/26/american-youtuber-ishowspeed-sets-malaysia-livestream-for-dec-29-at-noon/248570"
     }
   ],
   "radar": [
     {
-      "t": "Watch for: Christmas weekend box office estimates — a record Christmas weekend?",
+      "t": "Watch for: Megaspeed charged in Singapore court over Nvidia chip smuggling",
       "tag": "CONFIRMED",
-      "when": "Sun ~21:00 Dubai"
+      "when": "Mon 28 Dec"
     },
     {
-      "t": "Watch for: Singapore formally charges Megaspeed in the Nvidia chip-smuggling scandal",
-      "tag": "CONFIRMED",
-      "when": "Mon 28 Dec, Dubai morning"
-    },
-    {
-      "t": "Watch for: China's top legislature reviews its first national AI law proposal",
+      "t": "Watch for: China's top lawmakers review the first full draft AI law",
       "tag": "CONFIRMED",
       "when": "28–31 Dec"
+    },
+    {
+      "t": "Watch for: IShowSpeed's Malaysia livestream, a big day for clippers",
+      "tag": "CONFIRMED",
+      "when": "Tue 08:00 Dubai"
     }
   ],
   "url": "https://claude.ai/artifact/Xa6hy1UNwMXwSHAtHpgYW5"

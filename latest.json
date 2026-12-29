@@ -1,65 +1,65 @@
 {
   "edition": "Morning Edition",
-  "date": "Monday, 28 December 2026",
-  "updated": "2026-12-28T06:48:00+04:00",
-  "headline": "OpenAI Now Claims Its AI Proved an Entire Famous Conjecture",
+  "date": "Tuesday, 29 December 2026",
+  "updated": "2026-12-29T06:48:00+04:00",
+  "headline": "Anthropic Pulls a Hidden Device Scanner From Claude Desktop",
   "bullets": [
     {
-      "t": "OpenAI claims its AI proved the full Birch–Swinnerton-Dyer conjecture; no outside check yet",
-      "u": "https://mlq.ai/news/openai-claims-full-birch-and-swinnerton-dyer-proof-leading-term-included/"
+      "t": "Anthropic removed a hidden scanner from Claude Desktop; update the app now.",
+      "u": "https://siliconangle.com/2026/12/28/anthropic-removes-claude-desktop-module-that-collected-user-device-data/"
     },
     {
-      "t": "Sunday's Claude Code and Cowork outage may have damaged recent files: check yours",
-      "u": "https://www.pcguide.com/news/is-claude-down-anthropic-confirms-problems-with-claude-code/"
+      "t": "Sanders asks what Altman knows after NYT reports on his $22.5M ranch build-out.",
+      "u": "https://www.benzinga.com/markets/tech/26/12/64443341/bernie-sanders-altman-warren-ai"
     },
     {
-      "t": "AI-assisted hacks hit 50+ Chinese payment firms; 860,000 Korean travellers' data exposed",
-      "u": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
+      "t": "Spider-Man: Brand New Day extended cut hits Netflix (US) today.",
+      "u": "https://www.laughingplace.com/entertainment/spider-man-brand-new-day-netflix-streaming-release/"
     },
     {
-      "t": "TikTok terms from 14 Jan let it train AI on your posts, with no off switch",
-      "u": "https://www.snopes.com/fact-check/tiktok-ai-training-user-content/"
+      "t": "Google bars its newest Gemini models from helping break encryption.",
+      "u": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini"
     },
     {
-      "t": "Mistral told Vibe users about a November break-in 50 days late",
-      "u": "https://startupfortune.com/mistral-ai-says-an-intruder-got-into-some-users-vibe-coding-sandboxes/"
+      "t": "IShowSpeed reportedly in Dubai before New Year; venue unconfirmed.",
+      "u": "https://gulfnews.com/sport/ishowspeed-is-heading-to-dubai-for-new-year-2027-heres-what-fans-can-expect-1.500797971"
     },
     {
-      "t": "Christmas weekend $274.6M: Doomsday $118M, Jumanji opens with $56M",
-      "u": "https://www.boxofficepro.com/weekend-box-office-doomsday-delivers-a-very-green-christmas/"
+      "t": "An AI agent wrote Dubai RTA's New Year's Eve crowd and traffic plan.",
+      "u": "https://www.thenationalnews.com/news/uae/2026/12/28/how-agentic-ai-is-taking-command-of-dubais-new-years-eve-crowds-to-help-ring-in-2027-safely/"
     },
     {
-      "t": "Trump will let the AI chip export bill become law without signing it",
-      "u": "https://www.yahoo.com/news/politics/articles/trump-allow-ai-chip-export-220848263.html"
+      "t": "Megaspeed charged in Singapore over Nvidia-chip servers; next hearing 22 Feb.",
+      "u": "https://thenextweb.com/news/singapore-megaspeed-criminal-charges-proceeds-nvidia"
     },
     {
-      "t": "Radar: Megaspeed charged in Singapore today over the Nvidia chip scandal",
-      "u": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/27/singapore-to-charge-megaspeed-on-monday-dec-28-cloud-firm-at-centre-of-nvdia-chip-smuggling-scandal"
+      "t": "China's first national AI law is before lawmakers this week.",
+      "u": "https://www.techtimes.com/articles/332996/20261225/china-ai-law-heads-lawmakers-generative-ai-penalties-still-lean-other-statutes.htm"
     },
     {
-      "t": "Radar: China reviews its first full draft AI law, 28–31 Dec",
-      "u": "https://news.cgtn.com/news/2026-12-24/China-s-top-legislature-to-review-draft-AI-law-financial-bills-1T8LvEZj2mI/share_amp.html"
+      "t": "Rumour: Grok 4.8 beta could launch today.",
+      "u": "https://finance.yahoo.com/technology/ai/articles/odds-elon-musk-launching-grok-185738777.html"
     },
     {
-      "t": "Radar: IShowSpeed streams from Malaysia, Tue 08:00 Dubai. Clip material",
-      "u": "https://malaymail.com/news/showbiz/2026/12/26/american-youtuber-ishowspeed-sets-malaysia-livestream-for-dec-29-at-noon/248570"
+      "t": "Mark Rober's Netflix show Schooled! premieres 1 January.",
+      "u": "https://www.netinfluencer.com/mark-rober-schooled-netflix-premiere-trailer/"
     }
   ],
   "radar": [
     {
-      "t": "Watch for: Megaspeed charged in Singapore court over Nvidia chip smuggling",
-      "tag": "CONFIRMED",
-      "when": "Mon 28 Dec"
+      "t": "Watch for: Grok 4.8 beta, rumoured for today; xAI has confirmed nothing",
+      "tag": "RUMOUR",
+      "when": "Tue 29 Dec, time unknown"
     },
     {
-      "t": "Watch for: China's top lawmakers review the first full draft AI law",
+      "t": "Watch for: Mark Rober's Netflix series Schooled!, first four episodes",
       "tag": "CONFIRMED",
-      "when": "28–31 Dec"
+      "when": "Thu 1 Jan ~12:00 Dubai"
     },
     {
-      "t": "Watch for: IShowSpeed's Malaysia livestream, a big day for clippers",
+      "t": "Watch for: California law requiring labels on ads with AI-made actors takes effect",
       "tag": "CONFIRMED",
-      "when": "Tue 08:00 Dubai"
+      "when": "Thu 1 Jan 12:00 Dubai"
     }
   ],
   "url": "https://claude.ai/artifact/Xa6hy1UNwMXwSHAtHpgYW5"

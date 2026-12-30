@@ -1,65 +1,65 @@
 {
   "edition": "Morning Edition",
-  "date": "Tuesday, 29 December 2026",
-  "updated": "2026-12-29T06:48:00+04:00",
-  "headline": "Anthropic Pulls a Hidden Device Scanner From Claude Desktop",
+  "date": "Wednesday, 30 December 2026",
+  "updated": "2026-12-30T06:48:00+04:00",
+  "headline": "Hacker Stole Code From Two of Google’s Gemini Models",
   "bullets": [
     {
-      "t": "Anthropic removed a hidden scanner from Claude Desktop; update the app now.",
-      "u": "https://siliconangle.com/2026/12/28/anthropic-removes-claude-desktop-module-that-collected-user-device-data/"
+      "t": "Google: hacker used a staff login to copy code from Gemini 4 Hydrogen and Carbon; no user data hit.",
+      "u": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html"
     },
     {
-      "t": "Sanders asks what Altman knows after NYT reports on his $22.5M ranch build-out.",
-      "u": "https://www.benzinga.com/markets/tech/26/12/64443341/bernie-sanders-altman-warren-ai"
+      "t": "CrowdStrike: AI-enabled break-ins up over 9,000% from July to November.",
+      "u": "https://www.cbsnews.com/news/alphabet-gemini-code-stolen-cloud-breach/"
     },
     {
-      "t": "Spider-Man: Brand New Day extended cut hits Netflix (US) today.",
-      "u": "https://www.laughingplace.com/entertainment/spider-man-brand-new-day-netflix-streaming-release/"
+      "t": "Amodei, Altman, Zuckerberg, Musk and Pichai to testify to the US House on 9 Feb.",
+      "u": "https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing"
     },
     {
-      "t": "Google bars its newest Gemini models from helping break encryption.",
-      "u": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini"
+      "t": "Meta AI chief Alexandr Wang apologises for leaked retreat remarks calling humans stupid.",
+      "u": "https://www.thewrap.com/industry-news/tech/meta-ai-chief-alexandr-wang-apologizes-for-calling-humans-slur-stupid-at-tech-retreat/"
     },
     {
-      "t": "IShowSpeed reportedly in Dubai before New Year; venue unconfirmed.",
-      "u": "https://gulfnews.com/sport/ishowspeed-is-heading-to-dubai-for-new-year-2027-heres-what-fans-can-expect-1.500797971"
+      "t": "Higgsfield $50K Arena Zero film contest opens Thu 02:00 Dubai; only one cash prize.",
+      "u": "https://higgsfield.ai/creator-hub/changelog"
     },
     {
-      "t": "An AI agent wrote Dubai RTA's New Year's Eve crowd and traffic plan.",
-      "u": "https://www.thenationalnews.com/news/uae/2026/12/28/how-agentic-ai-is-taking-command-of-dubais-new-years-eve-crowds-to-help-ring-in-2027-safely/"
+      "t": "AI labs pay up to $295K for community managers as 500+ data-center bans pile up.",
+      "u": "https://www.tomshardware.com/tech-industry/data-centers/big-tech-offers-up-to-usd295-000-a-year-salaries-for-community-managers-to-win-over-residents-near-data-centers-anthropic-openai-and-meta-ramp-up-local-outreach-amid-over-500-bans-and-moratoriums"
     },
     {
-      "t": "Megaspeed charged in Singapore over Nvidia-chip servers; next hearing 22 Feb.",
-      "u": "https://thenextweb.com/news/singapore-megaspeed-criminal-charges-proceeds-nvidia"
+      "t": "Grok 4.8 beta stays inside SpaceX, Tesla and partners; no public release yet.",
+      "u": "https://teslanorth.com/2026/12/28/musk-grok-4-8-beta-limited-spacex-tesla-partners/"
     },
     {
-      "t": "China's first national AI law is before lawmakers this week.",
-      "u": "https://www.techtimes.com/articles/332996/20261225/china-ai-law-heads-lawmakers-generative-ai-penalties-still-lean-other-statutes.htm"
+      "t": "Anthropic deleting data from its Claude Desktop test; under 10% of users were enrolled.",
+      "u": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html"
     },
     {
-      "t": "Rumour: Grok 4.8 beta could launch today.",
-      "u": "https://finance.yahoo.com/technology/ai/articles/odds-elon-musk-launching-grok-185738777.html"
+      "t": "New UAE rules from Fri 1 Jan: 9-hour daily driving cap, delivery-rider rules.",
+      "u": "https://www.khaleejtimes.com/uae/new-uae-rules-2027-laws-traffic-delivery-riders-social-media-ban"
     },
     {
-      "t": "Mark Rober's Netflix show Schooled! premieres 1 January.",
-      "u": "https://www.netinfluencer.com/mark-rober-schooled-netflix-premiere-trailer/"
+      "t": "AI laws start 1 Jan in Illinois, New York, California and Colorado.",
+      "u": "https://www.aiaffairs.com/government/four-us-states-ai-laws-january-2027/"
     }
   ],
   "radar": [
     {
-      "t": "Watch for: Grok 4.8 beta, rumoured for today; xAI has confirmed nothing",
-      "tag": "RUMOUR",
-      "when": "Tue 29 Dec, time unknown"
+      "t": "Watch for: Higgsfield's $50K Arena Zero film contest opens for entries",
+      "tag": "CONFIRMED",
+      "when": "Thu 02:00 Dubai"
     },
     {
-      "t": "Watch for: Mark Rober's Netflix series Schooled!, first four episodes",
+      "t": "Watch for: new UAE driving and delivery-rider rules take effect",
       "tag": "CONFIRMED",
-      "when": "Thu 1 Jan ~12:00 Dubai"
+      "when": "Fri 1 Jan"
     },
     {
-      "t": "Watch for: California law requiring labels on ads with AI-made actors takes effect",
+      "t": "Watch for: AI laws start in Illinois, New York, California and Colorado",
       "tag": "CONFIRMED",
-      "when": "Thu 1 Jan 12:00 Dubai"
+      "when": "Fri 1 Jan"
     }
   ],
   "url": "https://claude.ai/artifact/Xa6hy1UNwMXwSHAtHpgYW5"

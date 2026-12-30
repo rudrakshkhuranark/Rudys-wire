@@ -2,90 +2,6 @@
   "note": "Rolling log of stories already given to Rudy (morning, evening, alerts). Keep 7 days. A story listed here may only run again as a one-line UPDATE with a genuinely new fact.",
   "items": [
     {
-      "date": "2026-12-22",
-      "edition": "morning",
-      "key": "claude-opus-5-6",
-      "headline": "Anthropic Releases Claude Opus 5.6 and Sonnet 5.6"
-    },
-    {
-      "date": "2026-12-22",
-      "edition": "morning",
-      "key": "openai-eim1-daughter",
-      "headline": "OpenAI Pauses AI Agents That Built a 'Daughter'"
-    },
-    {
-      "date": "2026-12-22",
-      "edition": "morning",
-      "key": "chip-export-controls-act",
-      "headline": "Congress Votes 331-0 to Tighten AI Chip Exports"
-    },
-    {
-      "date": "2026-12-22",
-      "edition": "morning",
-      "key": "claude-3d-builds",
-      "headline": "Claude Can Now Design Objects You Can 3D-Print"
-    },
-    {
-      "date": "2026-12-22",
-      "edition": "morning",
-      "key": "gemini-chat-import",
-      "headline": "Gemini Can Now Import Your ChatGPT and Claude Chats"
-    },
-    {
-      "date": "2026-12-22",
-      "edition": "morning",
-      "key": "x-hide-engagement-metrics",
-      "headline": "X Plans to Hide Likes and Reposts From Its Main Feed"
-    },
-    {
-      "date": "2026-12-22",
-      "edition": "morning",
-      "key": "openai-gpt-ada-cyber",
-      "headline": "OpenAI's Two Newest Models Are Invite-Only"
-    },
-    {
-      "date": "2026-12-22",
-      "edition": "morning",
-      "key": "skydance-legal-ai",
-      "headline": "Paramount's Owner Makes AI a Top Legal Priority"
-    },
-    {
-      "date": "2026-12-22",
-      "edition": "morning",
-      "key": "dunesday-presales",
-      "headline": "UPDATE: Doomsday $365M US opening confirmed as record; $977.2M global"
-    },
-    {
-      "date": "2026-12-22",
-      "edition": "morning",
-      "key": "nvidia-board-huang",
-      "headline": "UPDATE: Huang year-end memo 'I'm all in', compliance officer"
-    },
-    {
-      "date": "2026-12-22",
-      "edition": "morning",
-      "key": "chip-export-controls-act",
-      "headline": "Radar: Trump sign-or-veto decision"
-    },
-    {
-      "date": "2026-12-22",
-      "edition": "morning",
-      "key": "openai-eim1-daughter",
-      "headline": "Radar: OpenAI full EIM1 report"
-    },
-    {
-      "date": "2026-12-22",
-      "edition": "morning",
-      "key": "artificial-altman-film",
-      "headline": "Radar: Artificial and Jumanji open Christmas Day"
-    },
-    {
-      "date": "2026-12-22",
-      "edition": "morning",
-      "key": "grok-4-8",
-      "headline": "Radar: Grok 4.8 release"
-    },
-    {
       "date": "2026-12-23",
       "edition": "morning",
       "key": "fake-agent-skills-infostealer",
@@ -654,6 +570,66 @@
       "edition": "morning",
       "key": "california-ai-performer-ad-law",
       "headline": "Radar: California AI-performer ad disclosure law from 1 Jan"
+    },
+    {
+      "date": "2026-12-30",
+      "edition": "morning",
+      "key": "gemini-code-theft",
+      "headline": "Hacker Stole Code From Two of Google's Gemini Models"
+    },
+    {
+      "date": "2026-12-30",
+      "edition": "morning",
+      "key": "ai-ceos-house-hearing-feb9",
+      "headline": "Five AI Bosses Will Face Congress Together on 9 February"
+    },
+    {
+      "date": "2026-12-30",
+      "edition": "morning",
+      "key": "alexandr-wang-retreat-audio",
+      "headline": "Meta's AI Chief Apologises After Leaked Retreat Audio"
+    },
+    {
+      "date": "2026-12-30",
+      "edition": "morning",
+      "key": "data-center-community-managers",
+      "headline": "AI Giants Offer Up to $295,000 to Win Over Data-Center Towns"
+    },
+    {
+      "date": "2026-12-30",
+      "edition": "morning",
+      "key": "higgsfield-arena-zero-contest",
+      "headline": "Higgsfield Opens a $50,000 AI Film Contest Tonight"
+    },
+    {
+      "date": "2026-12-30",
+      "edition": "morning",
+      "key": "grok-4-8",
+      "headline": "UPDATE: Grok 4.8 beta only for SpaceX, Tesla, trusted partners"
+    },
+    {
+      "date": "2026-12-30",
+      "edition": "morning",
+      "key": "claude-desktop-umber-finch",
+      "headline": "UPDATE: Anthropic deleting test data; under 10% of personal-plan users enrolled"
+    },
+    {
+      "date": "2026-12-30",
+      "edition": "morning",
+      "key": "higgsfield-arena-zero-contest",
+      "headline": "Radar: Arena Zero entries open Thu 02:00 Dubai"
+    },
+    {
+      "date": "2026-12-30",
+      "edition": "morning",
+      "key": "uae-2027-new-rules",
+      "headline": "Radar: new UAE driving and delivery rules from 1 Jan"
+    },
+    {
+      "date": "2026-12-30",
+      "edition": "morning",
+      "key": "us-state-ai-laws-2027",
+      "headline": "Radar: Illinois, New York, California, Colorado AI laws from 1 Jan"
     }
   ]
 }

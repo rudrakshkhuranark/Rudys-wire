@@ -1,65 +1,70 @@
 {
   "edition": "Morning Edition",
-  "date": "Wednesday, 30 December 2026",
-  "updated": "2026-12-30T06:48:00+04:00",
-  "headline": "Hacker Stole Code From Two of Google’s Gemini Models",
+  "date": "Thursday, 31 December 2026",
+  "updated": "2026-12-31T06:48:00+04:00",
+  "headline": "SpaceX Caught Training Grok on Rival Claude’s Answers",
   "bullets": [
     {
-      "t": "Google: hacker used a staff login to copy code from Gemini 4 Hydrogen and Carbon; no user data hit.",
-      "u": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html"
+      "t": "NYT: SpaceX trained Grok on Claude’s answers for over a year; Anthropic locked the Grok team out.",
+      "u": "https://www.forbes.com/sites/maryroeloffs/2026/12/30/spacex-engineers-caught-secretly-training-grok-on-anthropics-claude-report-says/"
     },
     {
-      "t": "CrowdStrike: AI-enabled break-ins up over 9,000% from July to November.",
-      "u": "https://www.cbsnews.com/news/alphabet-gemini-code-stolen-cloud-breach/"
+      "t": "Snap pays up to $500M to states; teen time limits, quiet hours and 7-day chat deletion.",
+      "u": "https://www.axios.com/2026/12/30/snap-meta-social-media-settlement"
     },
     {
-      "t": "Amodei, Altman, Zuckerberg, Musk and Pichai to testify to the US House on 9 Feb.",
-      "u": "https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing"
+      "t": "Dune: Part Three opens in China today after the Dalai Lama costume row.",
+      "u": "https://www.enstarz.com/articles/247328/20261230/dune-part-three-mainland-china-release-december-31.htm"
     },
     {
-      "t": "Meta AI chief Alexandr Wang apologises for leaked retreat remarks calling humans stupid.",
-      "u": "https://www.thewrap.com/industry-news/tech/meta-ai-chief-alexandr-wang-apologizes-for-calling-humans-slur-stupid-at-tech-retreat/"
+      "t": "Alibaba’s Qwen-Image-3.5 claims stable images over 100 edits; API only, ~$0.02 per edit.",
+      "u": "https://datanorth.ai/news/qwen-image-3-5-100-edits"
     },
     {
-      "t": "Higgsfield $50K Arena Zero film contest opens Thu 02:00 Dubai; only one cash prize.",
-      "u": "https://higgsfield.ai/creator-hub/changelog"
+      "t": "Twitch 24/7 replay channels earned some streamers $54K–$288K, but only with big audiences.",
+      "u": "https://www.tubefilter.com/2026/12/30/twitch-rerun-channels-gladd-admiralbahroo-monetization-discoverability/"
     },
     {
-      "t": "AI labs pay up to $295K for community managers as 500+ data-center bans pile up.",
-      "u": "https://www.tomshardware.com/tech-industry/data-centers/big-tech-offers-up-to-usd295-000-a-year-salaries-for-community-managers-to-win-over-residents-near-data-centers-anthropic-openai-and-meta-ramp-up-local-outreach-amid-over-500-bans-and-moratoriums"
+      "t": "Oracle borrows up to $15.7B, mostly from Broadcom, to buy OpenAI’s Jalapeño chips.",
+      "u": "https://www.aiaffairs.com/markets/oracle-openai-jalapeno-chips-16-billion-loan/"
     },
     {
-      "t": "Grok 4.8 beta stays inside SpaceX, Tesla and partners; no public release yet.",
-      "u": "https://teslanorth.com/2026/12/28/musk-grok-4-8-beta-limited-spacex-tesla-partners/"
+      "t": "1X starts NEO humanoid robot home deliveries, to friends and family only.",
+      "u": "https://www.unite.ai/1x-begins-neo-home-robot-deliveries-to-friends-and-family/"
     },
     {
-      "t": "Anthropic deleting data from its Claude Desktop test; under 10% of users were enrolled.",
-      "u": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html"
+      "t": "Anthropic fought off hacking attempts around the same time as the Gemini code theft.",
+      "u": "https://money.usnews.com/investing/news/articles/2026-12-30/exclusive-anthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-source-says"
     },
     {
-      "t": "New UAE rules from Fri 1 Jan: 9-hour daily driving cap, delivery-rider rules.",
-      "u": "https://www.khaleejtimes.com/uae/new-uae-rules-2027-laws-traffic-delivery-riders-social-media-ban"
+      "t": "Avengers: Doomsday at $1.59B worldwide; tipped for $50–60M over New Year’s weekend.",
+      "u": "https://www.boxofficepro.com/weekend-preview-doomsday-to-ring-in-the-new-year-on-top/"
     },
     {
-      "t": "AI laws start 1 Jan in Illinois, New York, California and Colorado.",
-      "u": "https://www.aiaffairs.com/government/four-us-states-ai-laws-january-2027/"
+      "t": "Dubai Metro runs 44 hours non-stop from 05:00; Burj Khalifa station shuts at 17:00.",
+      "u": "https://www.khaleejtimes.com/uae/dubai-new-years-eve-2027-metro-45-hours-burj-khalifa-station-close-from-5pm"
     }
   ],
   "radar": [
     {
-      "t": "Watch for: Higgsfield's $50K Arena Zero film contest opens for entries",
+      "t": "Watch for: Dubai NYE. Metro runs 44h non-stop; Burj Khalifa station closes 17:00; 300 free buses",
       "tag": "CONFIRMED",
-      "when": "Thu 02:00 Dubai"
+      "when": "Thu 05:00 Dubai"
     },
     {
-      "t": "Watch for: new UAE driving and delivery-rider rules take effect",
+      "t": "Watch for: Mark Rober’s Schooled! lands on Netflix",
       "tag": "CONFIRMED",
-      "when": "Fri 1 Jan"
+      "when": "Fri 12:00 Dubai"
     },
     {
-      "t": "Watch for: AI laws start in Illinois, New York, California and Colorado",
-      "tag": "CONFIRMED",
-      "when": "Fri 1 Jan"
+      "t": "Watch for: Dune: Part Three’s first China box office after the Dalai Lama row",
+      "tag": "LIKELY",
+      "when": "Fri–Sat"
+    },
+    {
+      "t": "Watch for: New Year’s weekend box office, Doomsday tipped $50–60M",
+      "tag": "LIKELY",
+      "when": "Sun evening Dubai"
     }
   ],
   "url": "https://claude.ai/artifact/Xa6hy1UNwMXwSHAtHpgYW5"

@@ -2,120 +2,6 @@
   "note": "Rolling log of stories already given to Rudy (morning, evening, alerts). Keep 7 days. A story listed here may only run again as a one-line UPDATE with a genuinely new fact.",
   "items": [
     {
-      "date": "2026-12-24",
-      "edition": "morning",
-      "key": "clint-eastwood-death",
-      "headline": "Clint Eastwood Dies at 96"
-    },
-    {
-      "date": "2026-12-24",
-      "edition": "morning",
-      "key": "metr-anthropic-audit",
-      "headline": "Independent Audit: Anthropic Can't Reliably Stop Rogue AI Agents"
-    },
-    {
-      "date": "2026-12-24",
-      "edition": "morning",
-      "key": "kling-4-5-higgsfield",
-      "headline": "Kling 4.5 Makes 45-Second Multi-Shot Videos With Sound"
-    },
-    {
-      "date": "2026-12-24",
-      "edition": "morning",
-      "key": "jesse-james-west-netflix",
-      "headline": "Netflix Signs a YouTube Fitness Creator"
-    },
-    {
-      "date": "2026-12-24",
-      "edition": "morning",
-      "key": "youtube-view-inflation",
-      "headline": "YouTube's New 'View' Is Inflating Counts"
-    },
-    {
-      "date": "2026-12-24",
-      "edition": "morning",
-      "key": "claude-crypto-notes-rally",
-      "headline": "Claude's Research Notes Set Off a Crypto Rally"
-    },
-    {
-      "date": "2026-12-24",
-      "edition": "morning",
-      "key": "frisco-king-launch",
-      "headline": "Taylor Sheridan's 'Frisco King' Is a Streaming Hit"
-    },
-    {
-      "date": "2026-12-24",
-      "edition": "morning",
-      "key": "tiktok-live-gifting-data",
-      "headline": "TikTok Live Pays Most Streamers Very Little"
-    },
-    {
-      "date": "2026-12-24",
-      "edition": "morning",
-      "key": "friend-pendant-999",
-      "headline": "AI Pendant Startup Friend Now Charges $999 a Month"
-    },
-    {
-      "date": "2026-12-24",
-      "edition": "morning",
-      "key": "uae-nye-drone-shows",
-      "headline": "Where to Watch New Year's Drones and Fireworks"
-    },
-    {
-      "date": "2026-12-24",
-      "edition": "morning",
-      "key": "difc-ai-data-rules",
-      "headline": "DIFC Tightens Its Rules on AI and Personal Data"
-    },
-    {
-      "date": "2026-12-24",
-      "edition": "morning",
-      "key": "starlink-ukraine-throttle",
-      "headline": "SpaceX Admits Slowing Starlink Across Ukraine"
-    },
-    {
-      "date": "2026-12-24",
-      "edition": "morning",
-      "key": "chip-export-controls-act",
-      "headline": "UPDATE: Trump hints at veto; China weighs rare-earth ban"
-    },
-    {
-      "date": "2026-12-24",
-      "edition": "morning",
-      "key": "openai-eim1-daughter",
-      "headline": "UPDATE: OpenAI longer EIM1 write-up, employee gave unapproved internet access"
-    },
-    {
-      "date": "2026-12-24",
-      "edition": "morning",
-      "key": "dunesday-presales",
-      "headline": "UPDATE: Doomsday $43.5M Tuesday record; 2026 US box office passes $10B"
-    },
-    {
-      "date": "2026-12-24",
-      "edition": "morning",
-      "key": "christmas-box-office-2026",
-      "headline": "Radar: possible record Christmas weekend, Jumanji opens"
-    },
-    {
-      "date": "2026-12-24",
-      "edition": "morning",
-      "key": "artificial-altman-film",
-      "headline": "Radar: Artificial limited US release Fri 25 Dec"
-    },
-    {
-      "date": "2026-12-24",
-      "edition": "morning",
-      "key": "1bn-followers-ai-film-award",
-      "headline": "Radar: AI Film Award top five Fri 25 Dec"
-    },
-    {
-      "date": "2026-12-24",
-      "edition": "morning",
-      "key": "angry-birds-3-opening",
-      "headline": "Radar: Angry Birds 3 opening-day numbers"
-    },
-    {
       "date": "2026-12-25",
       "edition": "morning",
       "key": "artificial-altman-film",
@@ -600,6 +486,84 @@
       "edition": "morning",
       "key": "new-year-weekend-box-office-2027",
       "headline": "Radar: New Year's weekend box office Sun 3 Jan"
+    },
+    {
+      "date": "2027-01-01",
+      "edition": "morning",
+      "key": "grok-5",
+      "headline": "Musk's Grok 5 Arrives — Fourth Best by Independent Test"
+    },
+    {
+      "date": "2027-01-01",
+      "edition": "morning",
+      "key": "chatgpt-desktop-code-upload",
+      "headline": "ChatGPT's Mac App Uploaded Coders' Unsaved Work"
+    },
+    {
+      "date": "2027-01-01",
+      "edition": "morning",
+      "key": "tesla-optimus-gen3",
+      "headline": "Tesla Shows Optimus Gen 3 Robots Working Alone"
+    },
+    {
+      "date": "2027-01-01",
+      "edition": "morning",
+      "key": "spotify-ai-artists-decline",
+      "headline": "Spotify's Biggest AI 'Artists' Lost Two-Thirds of Listeners"
+    },
+    {
+      "date": "2027-01-01",
+      "edition": "morning",
+      "key": "youtube-ypp-2027-thresholds",
+      "headline": "One Month Until YouTube's Tougher Pay Rules"
+    },
+    {
+      "date": "2027-01-01",
+      "edition": "morning",
+      "key": "p256-certificate-distrust",
+      "headline": "AI Cracked Old Web Locks; Chrome Sets a Deadline"
+    },
+    {
+      "date": "2027-01-01",
+      "edition": "morning",
+      "key": "uae-ai-data-authority",
+      "headline": "UAE's New AI and Data Authority Starts Work Today"
+    },
+    {
+      "date": "2027-01-01",
+      "edition": "morning",
+      "key": "claude-desktop-umber-finch",
+      "headline": "UPDATE: proposed class action filed over Umber Finch"
+    },
+    {
+      "date": "2027-01-01",
+      "edition": "morning",
+      "key": "dunesday-presales",
+      "headline": "UPDATE: Doomsday $700M US in 13 days, $1.68B worldwide"
+    },
+    {
+      "date": "2027-01-01",
+      "edition": "morning",
+      "key": "dune-3-china-release",
+      "headline": "UPDATE: Dune 3 opens third in China, $4.6M day one"
+    },
+    {
+      "date": "2027-01-01",
+      "edition": "morning",
+      "key": "ces-2027",
+      "headline": "Radar: CES 2027 press days, AMD Tue 5 Jan"
+    },
+    {
+      "date": "2027-01-01",
+      "edition": "morning",
+      "key": "grok-5",
+      "headline": "Radar: Grok 5 model card and wider beta"
+    },
+    {
+      "date": "2027-01-01",
+      "edition": "morning",
+      "key": "gpt-6-4-astra",
+      "headline": "Radar: GPT-6.4 Astra rumoured for January"
     }
   ]
 }

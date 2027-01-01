@@ -1,70 +1,65 @@
 {
   "edition": "Morning Edition",
-  "date": "Thursday, 31 December 2026",
-  "updated": "2026-12-31T06:48:00+04:00",
-  "headline": "SpaceX Caught Training Grok on Rival Claude’s Answers",
+  "date": "Friday, 1 January 2027",
+  "updated": "2027-01-01T07:32:00+04:00",
+  "headline": "Musk's Grok 5 Arrives — Fourth Best by Independent Test",
   "bullets": [
     {
-      "t": "NYT: SpaceX trained Grok on Claude’s answers for over a year; Anthropic locked the Grok team out.",
-      "u": "https://www.forbes.com/sites/maryroeloffs/2026/12/30/spacex-engineers-caught-secretly-training-grok-on-anthropics-claude-report-says/"
+      "t": "Musk's SpaceXSI opens a Grok 5 beta; independent testers rank it fourth, but it's cheap.",
+      "u": "https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests/"
     },
     {
-      "t": "Snap pays up to $500M to states; teen time limits, quiet hours and 7-day chat deletion.",
-      "u": "https://www.axios.com/2026/12/30/snap-meta-social-media-settlement"
+      "t": "ChatGPT's Mac app uploaded unsaved code even with analytics off; OpenAI blames a June bug.",
+      "u": "https://www.ithinkdiff.com/chatgpt-desktop-app-uploads-private-code/"
     },
     {
-      "t": "Dune: Part Three opens in China today after the Dalai Lama costume row.",
-      "u": "https://www.enstarz.com/articles/247328/20261230/dune-part-three-mainland-china-release-december-31.htm"
+      "t": "Tesla shows Optimus Gen 3 robots playing soccer and hauling a couch, no remote control.",
+      "u": "https://www.teslarati.com/tesla-optimus-gen-3-autonomous/"
     },
     {
-      "t": "Alibaba’s Qwen-Image-3.5 claims stable images over 100 edits; API only, ~$0.02 per edit.",
-      "u": "https://datanorth.ai/news/qwen-image-3-5-100-edits"
+      "t": "Spotify's top AI \"artists\" lost two-thirds of their listeners in six months.",
+      "u": "https://www.techradar.com/audio/spotify/like-nails-on-a-chalkboard-the-biggest-ai-artists-on-spotify-have-lost-two-thirds-of-their-listeners-in-the-last-6-months"
     },
     {
-      "t": "Twitch 24/7 replay channels earned some streamers $54K–$288K, but only with big audiences.",
-      "u": "https://www.tubefilter.com/2026/12/30/twitch-rerun-channels-gladd-admiralbahroo-monetization-discoverability/"
+      "t": "One month left before YouTube doubles the bar for new channels to earn ad money.",
+      "u": "https://inshorts.com/en/news/youtube-doubles-requirements-for-creators-to-earn-money-1798730822655"
     },
     {
-      "t": "Oracle borrows up to $15.7B, mostly from Broadcom, to buy OpenAI’s Jalapeño chips.",
-      "u": "https://www.aiaffairs.com/markets/oracle-openai-jalapeno-chips-16-billion-loan/"
+      "t": "Chrome and Edge distrust P-256 certificate authorities from 15 March; check your hosts.",
+      "u": "https://www.ghacks.net/2026/12/06/chrome-and-edge-will-stop-trusting-p-256-certificate-authorities-as-openai-and-anthropic-confirm-crypto-flaws/"
     },
     {
-      "t": "1X starts NEO humanoid robot home deliveries, to friends and family only.",
-      "u": "https://www.unite.ai/1x-begins-neo-home-robot-deliveries-to-friends-and-family/"
+      "t": "The UAE's new Federal Authority for AI and Data comes into force today.",
+      "u": "https://www.gulftoday.ae/news/2026/12/28/10-laws-to-take-effect-in-uae-from-january-1-2027"
     },
     {
-      "t": "Anthropic fought off hacking attempts around the same time as the Gemini code theft.",
-      "u": "https://money.usnews.com/investing/news/articles/2026-12-30/exclusive-anthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-source-says"
+      "t": "Claude users file a proposed class action over the hidden Umber Finch scanner.",
+      "u": "https://www.tweaktown.com/news/115505/anthropic-faces-a-proposed-class-action-over-claude-desktops-hidden-umber-finch-device-scans/index.html"
     },
     {
-      "t": "Avengers: Doomsday at $1.59B worldwide; tipped for $50–60M over New Year’s weekend.",
-      "u": "https://www.boxofficepro.com/weekend-preview-doomsday-to-ring-in-the-new-year-on-top/"
+      "t": "Avengers: Doomsday ties the record to $700M in the US, $1.68B worldwide.",
+      "u": "https://movieweb.com/avengers-doomsday-700-million-domestic-box-office/"
     },
     {
-      "t": "Dubai Metro runs 44 hours non-stop from 05:00; Burj Khalifa station shuts at 17:00.",
-      "u": "https://www.khaleejtimes.com/uae/dubai-new-years-eve-2027-metro-45-hours-burj-khalifa-station-close-from-5pm"
+      "t": "CES 2027 press days start Monday; AMD on stage Tue 22:00 Dubai.",
+      "u": "https://www.stocktitan.net/articles/ces-2027-dates-keynote-schedule-amd-intel-nvidia"
     }
   ],
   "radar": [
     {
-      "t": "Watch for: Dubai NYE. Metro runs 44h non-stop; Burj Khalifa station closes 17:00; 300 free buses",
+      "t": "Watch for: CES 2027 press days; AMD press conference Tue 5 Jan",
       "tag": "CONFIRMED",
-      "when": "Thu 05:00 Dubai"
+      "when": "Tue 22:00 Dubai"
     },
     {
-      "t": "Watch for: Mark Rober’s Schooled! lands on Netflix",
-      "tag": "CONFIRMED",
-      "when": "Fri 12:00 Dubai"
-    },
-    {
-      "t": "Watch for: Dune: Part Three’s first China box office after the Dalai Lama row",
+      "t": "Watch for: Grok 5's promised safety model card and wider beta access",
       "tag": "LIKELY",
-      "when": "Fri–Sat"
+      "when": ""
     },
     {
-      "t": "Watch for: New Year’s weekend box office, Doomsday tipped $50–60M",
-      "tag": "LIKELY",
-      "when": "Sun evening Dubai"
+      "t": "Watch for: an OpenAI reply to Grok 5, possibly GPT-6.4 Astra, in January",
+      "tag": "RUMOUR",
+      "when": ""
     }
   ],
   "url": "https://claude.ai/artifact/Xa6hy1UNwMXwSHAtHpgYW5"

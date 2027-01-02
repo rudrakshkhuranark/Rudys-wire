@@ -1,65 +1,65 @@
 {
   "edition": "Morning Edition",
-  "date": "Friday, 1 January 2027",
-  "updated": "2027-01-01T07:32:00+04:00",
-  "headline": "Musk's Grok 5 Arrives — Fourth Best by Independent Test",
+  "date": "Saturday, 2 January 2027",
+  "updated": "2027-01-02T07:20:07+04:00",
+  "headline": "Iran War Returns: UAE Missile Alert, Emirates Halts Check-In",
   "bullets": [
     {
-      "t": "Musk's SpaceXSI opens a Grok 5 beta; independent testers rank it fourth, but it's cheap.",
-      "u": "https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests/"
+      "t": "US and Israel strike Iran; UAE missile alert at 4:23am, all-clear 11 minutes later",
+      "u": "https://www.khaleejtimes.com/uae/uae-missile-alert-january-2-2027-after-137-days-us-israel-iran-renewed-hostilities"
     },
     {
-      "t": "ChatGPT's Mac app uploaded unsaved code even with analytics off; OpenAI blames a June bug.",
-      "u": "https://www.ithinkdiff.com/chatgpt-desktop-app-uploads-private-code/"
+      "t": "Emirates suspends check-in for Dubai departures; don't go to the airport yet",
+      "u": "https://www.khaleejtimes.com/business/aviation/emirates-suspends-check-in-flights-departing-dubai-january-2"
     },
     {
-      "t": "Tesla shows Optimus Gen 3 robots playing soccer and hauling a couch, no remote control.",
-      "u": "https://www.teslarati.com/tesla-optimus-gen-3-autonomous/"
+      "t": "UK advises against all but essential travel to the UAE",
+      "u": "https://gov.uk/foreign-travel-advice/united-arab-emirates"
     },
     {
-      "t": "Spotify's top AI \"artists\" lost two-thirds of their listeners in six months.",
-      "u": "https://www.techradar.com/audio/spotify/like-nails-on-a-chalkboard-the-biggest-ai-artists-on-spotify-have-lost-two-thirds-of-their-listeners-in-the-last-6-months"
+      "t": "Incoming House Speaker Jeffries calls for a pause on advanced AI",
+      "u": "https://www.yahoo.com/news/politics/articles/jeffries-calls-pause-advanced-ai-225520508.html"
     },
     {
-      "t": "One month left before YouTube doubles the bar for new channels to earn ad money.",
-      "u": "https://inshorts.com/en/news/youtube-doubles-requirements-for-creators-to-earn-money-1798730822655"
+      "t": "Claude sent chat titles to fraud firm Sift for 2.5 years; restart your app",
+      "u": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html"
     },
     {
-      "t": "Chrome and Edge distrust P-256 certificate authorities from 15 March; check your hosts.",
-      "u": "https://www.ghacks.net/2026/12/06/chrome-and-edge-will-stop-trusting-p-256-certificate-authorities-as-openai-and-anthropic-confirm-crypto-flaws/"
+      "t": "Hackers accessed some Plaud AI recorder users' recordings and transcripts",
+      "u": "https://9to5google.com/2027/01/01/plaud-says-data-breach-compromised-user-recordings-and-ai-transcripts/"
     },
     {
-      "t": "The UAE's new Federal Authority for AI and Data comes into force today.",
-      "u": "https://www.gulftoday.ae/news/2026/12/28/10-laws-to-take-effect-in-uae-from-january-1-2027"
+      "t": "2026 US box office ends at $10.6B, best since 2019",
+      "u": "https://deadline.com/2027/01/2026-box-office-u-s-final-1237261234/"
     },
     {
-      "t": "Claude users file a proposed class action over the hidden Umber Finch scanner.",
-      "u": "https://www.tweaktown.com/news/115505/anthropic-faces-a-proposed-class-action-over-claude-desktops-hidden-umber-finch-device-scans/index.html"
+      "t": "Musk's promised full-length AI Odyssey film missed its year-end deadline",
+      "u": "https://tbreak.com/musks-ai-odyssey-promise-deadline-no/"
     },
     {
-      "t": "Avengers: Doomsday ties the record to $700M in the US, $1.68B worldwide.",
-      "u": "https://movieweb.com/avengers-doomsday-700-million-domestic-box-office/"
+      "t": "Dubai's free AED 2.5M AI agents contest closes registration this month",
+      "u": "https://tbreak.com/create-ai-agents-championship-dubai/"
     },
     {
-      "t": "CES 2027 press days start Monday; AMD on stage Tue 22:00 Dubai.",
-      "u": "https://www.stocktitan.net/articles/ces-2027-dates-keynote-schedule-amd-intel-nvidia"
+      "t": "California now makes big platforms label AI-made photos and videos",
+      "u": "https://fstoppers.com/legal/california-law-makes-big-platforms-show-if-photos-metadata-says-camera-or-ai-906345"
     }
   ],
   "radar": [
     {
-      "t": "Watch for: CES 2027 press days; AMD press conference Tue 5 Jan",
-      "tag": "CONFIRMED",
-      "when": "Tue 22:00 Dubai"
-    },
-    {
-      "t": "Watch for: Grok 5's promised safety model card and wider beta access",
+      "t": "Watch for: more Iranian missile and drone fire toward the Gulf, and more UAE alerts",
       "tag": "LIKELY",
-      "when": ""
+      "when": "Today"
     },
     {
-      "t": "Watch for: an OpenAI reply to Grok 5, possibly GPT-6.4 Astra, in January",
-      "tag": "RUMOUR",
-      "when": ""
+      "t": "Watch for: Emirates and Dubai Airports saying when departures restart",
+      "tag": "CONFIRMED",
+      "when": "Sat, Dubai time"
+    },
+    {
+      "t": "Watch for: Jeffries takes the Speaker's gavel as Democrats take the House",
+      "tag": "LIKELY",
+      "when": "Coming days"
     }
   ],
   "url": "https://claude.ai/artifact/Xa6hy1UNwMXwSHAtHpgYW5"

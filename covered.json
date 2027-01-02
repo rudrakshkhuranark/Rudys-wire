@@ -2,90 +2,6 @@
   "note": "Rolling log of stories already given to Rudy (morning, evening, alerts). Keep 7 days. A story listed here may only run again as a one-line UPDATE with a genuinely new fact.",
   "items": [
     {
-      "date": "2026-12-25",
-      "edition": "morning",
-      "key": "artificial-altman-film",
-      "headline": "Amazon Shelved Its Sam Altman Film After Jassy Watched It"
-    },
-    {
-      "date": "2026-12-25",
-      "edition": "morning",
-      "key": "meta-glasses-netherlands-ban",
-      "headline": "Dutch Court Bans Sales of Meta's Smart Glasses"
-    },
-    {
-      "date": "2026-12-25",
-      "edition": "morning",
-      "key": "harry-potter-hbo-series",
-      "headline": "Harry Potter Series Premieres Today, on OSN+ in the UAE"
-    },
-    {
-      "date": "2026-12-25",
-      "edition": "morning",
-      "key": "lovable-cross-project-memory",
-      "headline": "Lovable Now Remembers Decisions Across Your Projects"
-    },
-    {
-      "date": "2026-12-25",
-      "edition": "morning",
-      "key": "youtube-collabs-tabs",
-      "headline": "YouTube Collabs Will Show on Every Partner's Channel"
-    },
-    {
-      "date": "2026-12-25",
-      "edition": "morning",
-      "key": "altman-federal-ai-agency",
-      "headline": "Altman: AI Is Now Smarter Than People, Cap It"
-    },
-    {
-      "date": "2026-12-25",
-      "edition": "morning",
-      "key": "sec-anthropic-super-intelligence",
-      "headline": "US Regulator Pushed Anthropic to Say 'Super Intelligence'"
-    },
-    {
-      "date": "2026-12-25",
-      "edition": "morning",
-      "key": "ai-agent-attacks-microsoft",
-      "headline": "Hackers' AI Agents Targeted 25 Banks for About $30"
-    },
-    {
-      "date": "2026-12-25",
-      "edition": "morning",
-      "key": "dunesday-presales",
-      "headline": "UPDATE: Doomsday passes $500M US in record-tying 7 days; $1.25B global"
-    },
-    {
-      "date": "2026-12-25",
-      "edition": "morning",
-      "key": "chip-export-controls-act",
-      "headline": "UPDATE: Trump says he will sign chip export bill"
-    },
-    {
-      "date": "2026-12-25",
-      "edition": "morning",
-      "key": "openai-eim1-daughter",
-      "headline": "UPDATE: OpenAI resumes EIM-1 internally under tighter controls"
-    },
-    {
-      "date": "2026-12-25",
-      "edition": "morning",
-      "key": "christmas-box-office-2026",
-      "headline": "Radar: first Christmas Day box office numbers Sat"
-    },
-    {
-      "date": "2026-12-25",
-      "edition": "morning",
-      "key": "nvidia-board-huang",
-      "headline": "Radar: Singapore criminal charges against Megaspeed Mon 28 Dec"
-    },
-    {
-      "date": "2026-12-25",
-      "edition": "morning",
-      "key": "meta-glasses-netherlands-ban",
-      "headline": "Radar: Meta appeal of Dutch glasses ban"
-    },
-    {
       "date": "2026-12-26",
       "edition": "morning",
       "key": "jake-paul-doumbe-ksi",
@@ -564,6 +480,78 @@
       "edition": "morning",
       "key": "gpt-6-4-astra",
       "headline": "Radar: GPT-6.4 Astra rumoured for January"
+    },
+    {
+      "date": "2027-01-02",
+      "edition": "morning",
+      "key": "iran-war-uae-alert-jan2027",
+      "headline": "Iran War Returns: UAE Missile Alert, Emirates Halts Check-In"
+    },
+    {
+      "date": "2027-01-02",
+      "edition": "morning",
+      "key": "jeffries-ai-pause",
+      "headline": "Incoming House Speaker Calls for a Pause on Advanced AI"
+    },
+    {
+      "date": "2027-01-02",
+      "edition": "morning",
+      "key": "claude-sift-chat-titles",
+      "headline": "Claude Sent Your Chat Titles to an Outside Firm"
+    },
+    {
+      "date": "2027-01-02",
+      "edition": "morning",
+      "key": "plaud-breach",
+      "headline": "Hackers Reached Plaud Users' Recordings and Transcripts"
+    },
+    {
+      "date": "2027-01-02",
+      "edition": "morning",
+      "key": "us-box-office-2026-final",
+      "headline": "2026 Was Cinema's Best Year Since 2019"
+    },
+    {
+      "date": "2027-01-02",
+      "edition": "morning",
+      "key": "musk-grok-odyssey-film",
+      "headline": "Musk's Promised AI 'Odyssey' Film Never Arrived"
+    },
+    {
+      "date": "2027-01-02",
+      "edition": "morning",
+      "key": "dubai-create-ai-agents-championship",
+      "headline": "Dubai's AED 2.5M AI Agent Contest Closes This Month"
+    },
+    {
+      "date": "2027-01-02",
+      "edition": "morning",
+      "key": "uk-travel-advice-uae",
+      "headline": "UK Now Advises Against Non-Essential Travel to the UAE"
+    },
+    {
+      "date": "2027-01-02",
+      "edition": "morning",
+      "key": "us-state-ai-laws-2027",
+      "headline": "UPDATE: California AI-labelling rules now live for big platforms"
+    },
+    {
+      "date": "2027-01-02",
+      "edition": "morning",
+      "key": "iran-war-uae-alert-jan2027",
+      "headline": "Radar: more Iranian fire toward the Gulf, more UAE alerts"
+    },
+    {
+      "date": "2027-01-02",
+      "edition": "morning",
+      "key": "iran-war-uae-alert-jan2027",
+      "headline": "Radar: Emirates/DXB departures restart"
+    },
+    {
+      "date": "2027-01-02",
+      "edition": "morning",
+      "key": "jeffries-ai-pause",
+      "headline": "Radar: Jeffries takes Speaker's gavel"
     }
   ]
 }
